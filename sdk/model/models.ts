@@ -105,6 +105,7 @@ export * from './allocationEventReverseRequest';
 export * from './allocationEventRoundingResidual';
 export * from './allocationEventTransfer';
 export * from './allocationEventTransferConsideration';
+export * from './allocationEventTransferee';
 export * from './allocationEventUnbookRequest';
 export * from './allocationEventUseOfProceeds';
 export * from './allocationGroup';
@@ -732,6 +733,8 @@ export * from './eligibleCollateralSchedule';
 export * from './eligibleCollateralScheduleRequest';
 export * from './emptyModelOptions';
 export * from './emptyModelOptionsAllOf';
+export * from './entitlementLeg';
+export * from './entitlementLegRequest';
 export * from './entityIdentifier';
 export * from './entityResolver';
 export * from './equalisationTerms';
@@ -879,6 +882,12 @@ export * from './fundDistributionEvent';
 export * from './fundDistributionEventAllOf';
 export * from './fundEstimateValuationPoint';
 export * from './fundEstimateValuationPointAllOf';
+export * from './fundGroupReportOutput';
+export * from './fundGroupReportResult';
+export * from './fundGroupReportValuationPoint';
+export * from './fundGroupTrialBalance';
+export * from './fundGroupTrialBalanceRequest';
+export * from './fundGroupTrialBalanceResponse';
 export * from './fundIdList';
 export * from './fundIdListAllOf';
 export * from './fundInstrument';
@@ -1034,6 +1043,10 @@ export * from './holdingAdjustment';
 export * from './holdingAdjustmentWithDate';
 export * from './holdingContext';
 export * from './holdingContributor';
+export * from './holdingEntitlement';
+export * from './holdingEntitlementEntity';
+export * from './holdingEntitlementRequest';
+export * from './holdingEntitlementsResponse';
 export * from './holdingIdsRequest';
 export * from './holdingPricingInfo';
 export * from './holdingPropertyDelta';
@@ -1047,6 +1060,8 @@ export * from './identifierDefinition';
 export * from './identifierForResolution';
 export * from './identifierPartSchema';
 export * from './ignoredDistributionTag';
+export * from './increaseInValueEvent';
+export * from './increaseInValueEventAllOf';
 export * from './indexConvention';
 export * from './indexModelOptions';
 export * from './indexModelOptionsAllOf';
@@ -1409,6 +1424,7 @@ export * from './pagedResourceListOfGetSubscriptionResponse';
 export * from './pagedResourceListOfGroupReconciliationComparisonResult';
 export * from './pagedResourceListOfGroupReconciliationComparisonRuleset';
 export * from './pagedResourceListOfGroupReconciliationDefinition';
+export * from './pagedResourceListOfHoldingEntitlement';
 export * from './pagedResourceListOfIdentifierDefinition';
 export * from './pagedResourceListOfInstrument';
 export * from './pagedResourceListOfInstrumentEventHolder';
@@ -1964,6 +1980,7 @@ export * from './returnMetric';
 export * from './returnZeroPvOptions';
 export * from './returnsEntity';
 export * from './returnsMetric';
+export * from './returnsMetricWindow';
 export * from './revaluationProblem';
 export * from './reverseStockSplitEvent';
 export * from './reverseStockSplitEventAllOf';
@@ -2613,6 +2630,7 @@ import { AllocationEventReverseRequest } from './allocationEventReverseRequest';
 import { AllocationEventRoundingResidual } from './allocationEventRoundingResidual';
 import { AllocationEventTransfer } from './allocationEventTransfer';
 import { AllocationEventTransferConsideration } from './allocationEventTransferConsideration';
+import { AllocationEventTransferee } from './allocationEventTransferee';
 import { AllocationEventUnbookRequest } from './allocationEventUnbookRequest';
 import { AllocationEventUseOfProceeds } from './allocationEventUseOfProceeds';
 import { AllocationGroup } from './allocationGroup';
@@ -3240,6 +3258,8 @@ import { EligibleCollateralSchedule } from './eligibleCollateralSchedule';
 import { EligibleCollateralScheduleRequest } from './eligibleCollateralScheduleRequest';
 import { EmptyModelOptions } from './emptyModelOptions';
 import { EmptyModelOptionsAllOf } from './emptyModelOptionsAllOf';
+import { EntitlementLeg } from './entitlementLeg';
+import { EntitlementLegRequest } from './entitlementLegRequest';
 import { EntityIdentifier } from './entityIdentifier';
 import { EntityResolver } from './entityResolver';
 import { EqualisationTerms } from './equalisationTerms';
@@ -3387,6 +3407,12 @@ import { FundDistributionEvent } from './fundDistributionEvent';
 import { FundDistributionEventAllOf } from './fundDistributionEventAllOf';
 import { FundEstimateValuationPoint } from './fundEstimateValuationPoint';
 import { FundEstimateValuationPointAllOf } from './fundEstimateValuationPointAllOf';
+import { FundGroupReportOutput } from './fundGroupReportOutput';
+import { FundGroupReportResult } from './fundGroupReportResult';
+import { FundGroupReportValuationPoint } from './fundGroupReportValuationPoint';
+import { FundGroupTrialBalance } from './fundGroupTrialBalance';
+import { FundGroupTrialBalanceRequest } from './fundGroupTrialBalanceRequest';
+import { FundGroupTrialBalanceResponse } from './fundGroupTrialBalanceResponse';
 import { FundIdList } from './fundIdList';
 import { FundIdListAllOf } from './fundIdListAllOf';
 import { FundInstrument } from './fundInstrument';
@@ -3542,6 +3568,10 @@ import { HoldingAdjustment } from './holdingAdjustment';
 import { HoldingAdjustmentWithDate } from './holdingAdjustmentWithDate';
 import { HoldingContext } from './holdingContext';
 import { HoldingContributor } from './holdingContributor';
+import { HoldingEntitlement } from './holdingEntitlement';
+import { HoldingEntitlementEntity } from './holdingEntitlementEntity';
+import { HoldingEntitlementRequest } from './holdingEntitlementRequest';
+import { HoldingEntitlementsResponse } from './holdingEntitlementsResponse';
 import { HoldingIdsRequest } from './holdingIdsRequest';
 import { HoldingPricingInfo } from './holdingPricingInfo';
 import { HoldingPropertyDelta } from './holdingPropertyDelta';
@@ -3555,6 +3585,8 @@ import { IdentifierDefinition } from './identifierDefinition';
 import { IdentifierForResolution } from './identifierForResolution';
 import { IdentifierPartSchema } from './identifierPartSchema';
 import { IgnoredDistributionTag } from './ignoredDistributionTag';
+import { IncreaseInValueEvent } from './increaseInValueEvent';
+import { IncreaseInValueEventAllOf } from './increaseInValueEventAllOf';
 import { IndexConvention } from './indexConvention';
 import { IndexModelOptions } from './indexModelOptions';
 import { IndexModelOptionsAllOf } from './indexModelOptionsAllOf';
@@ -3917,6 +3949,7 @@ import { PagedResourceListOfGetSubscriptionResponse } from './pagedResourceListO
 import { PagedResourceListOfGroupReconciliationComparisonResult } from './pagedResourceListOfGroupReconciliationComparisonResult';
 import { PagedResourceListOfGroupReconciliationComparisonRuleset } from './pagedResourceListOfGroupReconciliationComparisonRuleset';
 import { PagedResourceListOfGroupReconciliationDefinition } from './pagedResourceListOfGroupReconciliationDefinition';
+import { PagedResourceListOfHoldingEntitlement } from './pagedResourceListOfHoldingEntitlement';
 import { PagedResourceListOfIdentifierDefinition } from './pagedResourceListOfIdentifierDefinition';
 import { PagedResourceListOfInstrument } from './pagedResourceListOfInstrument';
 import { PagedResourceListOfInstrumentEventHolder } from './pagedResourceListOfInstrumentEventHolder';
@@ -4472,6 +4505,7 @@ import { ReturnMetric } from './returnMetric';
 import { ReturnZeroPvOptions } from './returnZeroPvOptions';
 import { ReturnsEntity } from './returnsEntity';
 import { ReturnsMetric } from './returnsMetric';
+import { ReturnsMetricWindow } from './returnsMetricWindow';
 import { RevaluationProblem } from './revaluationProblem';
 import { ReverseStockSplitEvent } from './reverseStockSplitEvent';
 import { ReverseStockSplitEventAllOf } from './reverseStockSplitEventAllOf';
@@ -5435,6 +5469,8 @@ let enumsMap: {[index: string]: any} = {
         "IUnitDefinitionDto.SchemaEnum": IUnitDefinitionDto.SchemaEnum,
         "IdentifierDefinition.DomainEnum": IdentifierDefinition.DomainEnum,
         "IdentifierDefinition.LifeTimeEnum": IdentifierDefinition.LifeTimeEnum,
+        "IncreaseInValueEvent.InstrumentEventTypeEnum": IncreaseInValueEvent.InstrumentEventTypeEnum,
+        "IncreaseInValueEventAllOf.InstrumentEventTypeEnum": IncreaseInValueEventAllOf.InstrumentEventTypeEnum,
         "IndexModelOptions.PortfolioScalingEnum": IndexModelOptions.PortfolioScalingEnum,
         "IndexModelOptions.ModelOptionsTypeEnum": IndexModelOptions.ModelOptionsTypeEnum,
         "IndexModelOptionsAllOf.PortfolioScalingEnum": IndexModelOptionsAllOf.PortfolioScalingEnum,
@@ -5971,6 +6007,7 @@ let typeMap: {[index: string]: any} = {
     "AllocationEventRoundingResidual": AllocationEventRoundingResidual,
     "AllocationEventTransfer": AllocationEventTransfer,
     "AllocationEventTransferConsideration": AllocationEventTransferConsideration,
+    "AllocationEventTransferee": AllocationEventTransferee,
     "AllocationEventUnbookRequest": AllocationEventUnbookRequest,
     "AllocationEventUseOfProceeds": AllocationEventUseOfProceeds,
     "AllocationGroup": AllocationGroup,
@@ -6584,6 +6621,8 @@ let typeMap: {[index: string]: any} = {
     "EligibleCollateralScheduleRequest": EligibleCollateralScheduleRequest,
     "EmptyModelOptions": EmptyModelOptions,
     "EmptyModelOptionsAllOf": EmptyModelOptionsAllOf,
+    "EntitlementLeg": EntitlementLeg,
+    "EntitlementLegRequest": EntitlementLegRequest,
     "EntityIdentifier": EntityIdentifier,
     "EntityResolver": EntityResolver,
     "EqualisationTerms": EqualisationTerms,
@@ -6729,6 +6768,12 @@ let typeMap: {[index: string]: any} = {
     "FundDistributionEventAllOf": FundDistributionEventAllOf,
     "FundEstimateValuationPoint": FundEstimateValuationPoint,
     "FundEstimateValuationPointAllOf": FundEstimateValuationPointAllOf,
+    "FundGroupReportOutput": FundGroupReportOutput,
+    "FundGroupReportResult": FundGroupReportResult,
+    "FundGroupReportValuationPoint": FundGroupReportValuationPoint,
+    "FundGroupTrialBalance": FundGroupTrialBalance,
+    "FundGroupTrialBalanceRequest": FundGroupTrialBalanceRequest,
+    "FundGroupTrialBalanceResponse": FundGroupTrialBalanceResponse,
     "FundIdList": FundIdList,
     "FundIdListAllOf": FundIdListAllOf,
     "FundInstrument": FundInstrument,
@@ -6883,6 +6928,10 @@ let typeMap: {[index: string]: any} = {
     "HoldingAdjustmentWithDate": HoldingAdjustmentWithDate,
     "HoldingContext": HoldingContext,
     "HoldingContributor": HoldingContributor,
+    "HoldingEntitlement": HoldingEntitlement,
+    "HoldingEntitlementEntity": HoldingEntitlementEntity,
+    "HoldingEntitlementRequest": HoldingEntitlementRequest,
+    "HoldingEntitlementsResponse": HoldingEntitlementsResponse,
     "HoldingIdsRequest": HoldingIdsRequest,
     "HoldingPricingInfo": HoldingPricingInfo,
     "HoldingPropertyDelta": HoldingPropertyDelta,
@@ -6896,6 +6945,8 @@ let typeMap: {[index: string]: any} = {
     "IdentifierForResolution": IdentifierForResolution,
     "IdentifierPartSchema": IdentifierPartSchema,
     "IgnoredDistributionTag": IgnoredDistributionTag,
+    "IncreaseInValueEvent": IncreaseInValueEvent,
+    "IncreaseInValueEventAllOf": IncreaseInValueEventAllOf,
     "IndexConvention": IndexConvention,
     "IndexModelOptions": IndexModelOptions,
     "IndexModelOptionsAllOf": IndexModelOptionsAllOf,
@@ -7242,6 +7293,7 @@ let typeMap: {[index: string]: any} = {
     "PagedResourceListOfGroupReconciliationComparisonResult": PagedResourceListOfGroupReconciliationComparisonResult,
     "PagedResourceListOfGroupReconciliationComparisonRuleset": PagedResourceListOfGroupReconciliationComparisonRuleset,
     "PagedResourceListOfGroupReconciliationDefinition": PagedResourceListOfGroupReconciliationDefinition,
+    "PagedResourceListOfHoldingEntitlement": PagedResourceListOfHoldingEntitlement,
     "PagedResourceListOfIdentifierDefinition": PagedResourceListOfIdentifierDefinition,
     "PagedResourceListOfInstrument": PagedResourceListOfInstrument,
     "PagedResourceListOfInstrumentEventHolder": PagedResourceListOfInstrumentEventHolder,
@@ -7779,6 +7831,7 @@ let typeMap: {[index: string]: any} = {
     "ReturnZeroPvOptions": ReturnZeroPvOptions,
     "ReturnsEntity": ReturnsEntity,
     "ReturnsMetric": ReturnsMetric,
+    "ReturnsMetricWindow": ReturnsMetricWindow,
     "RevaluationProblem": RevaluationProblem,
     "ReverseStockSplitEvent": ReverseStockSplitEvent,
     "ReverseStockSplitEventAllOf": ReverseStockSplitEventAllOf,

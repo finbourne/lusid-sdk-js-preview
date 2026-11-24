@@ -37,6 +37,7 @@ import {EntityResolversApi} from './api/entityResolversApi';
 import {ExecutionsApi} from './api/executionsApi';
 import {FeeTypesApi} from './api/feeTypesApi';
 import {FundConfigurationApi} from './api/fundConfigurationApi';
+import {FundGroupsApi} from './api/fundGroupsApi';
 import {FundsApi} from './api/fundsApi';
 import {FundStructuresApi} from './api/fundStructuresApi';
 import {FundValuationTemplatesApi} from './api/fundValuationTemplatesApi';
@@ -142,6 +143,7 @@ export class Api {
     public executions:  ExecutionsApi
     public feeTypes:  FeeTypesApi
     public fundConfiguration:  FundConfigurationApi
+    public fundGroups:  FundGroupsApi
     public funds:  FundsApi
     public fundStructures:  FundStructuresApi
     public fundValuationTemplates:  FundValuationTemplatesApi
