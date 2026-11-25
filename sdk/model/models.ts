@@ -406,6 +406,7 @@ export * from './collateralAllocationOverride';
 export * from './collateralFundingTerms';
 export * from './collateralInstrument';
 export * from './collateralOptimisationTerms';
+export * from './collateralSubstitutionConstituent';
 export * from './commodityCalendarSchedule';
 export * from './commodityCalendarScheduleAllOf';
 export * from './commodityCalendarSwap';
@@ -794,9 +795,14 @@ export * from './facilityDrawEventAllOf';
 export * from './facilityInterestEvent';
 export * from './facilityInterestEventAllOf';
 export * from './facilityLimitChange';
+export * from './facilityPayableCheck';
+export * from './facilityPayableDifference';
+export * from './facilityPayableLine';
 export * from './facilityRepaymentEvent';
 export * from './facilityRepaymentEventAllOf';
 export * from './facilityRequest';
+export * from './facilityReseedFlow';
+export * from './facilityReseedResult';
 export * from './fee';
 export * from './feeAccrual';
 export * from './feeCalculationRequest';
@@ -826,6 +832,7 @@ export * from './filteredPortfolioIdList';
 export * from './filteredPortfolioIdListAllOf';
 export * from './finalisedValuationPoint';
 export * from './finalisedValuationPointAllOf';
+export * from './fixedBusinessDayLookbackActivityWindow';
 export * from './fixedLeg';
 export * from './fixedLegAllOf';
 export * from './fixedLegAllOfOverrides';
@@ -844,6 +851,8 @@ export * from './flexibleRepoCashFlowEvent';
 export * from './flexibleRepoCashFlowEventAllOf';
 export * from './flexibleRepoCollateralEvent';
 export * from './flexibleRepoCollateralEventAllOf';
+export * from './flexibleRepoCollateralSubstitutionEvent';
+export * from './flexibleRepoCollateralSubstitutionEventAllOf';
 export * from './flexibleRepoFullClosureEvent';
 export * from './flexibleRepoFullClosureEventAllOf';
 export * from './flexibleRepoInterestPaymentEvent';
@@ -1210,7 +1219,10 @@ export * from './lusidUniqueId';
 export * from './lusidValidationProblemDetails';
 export * from './managementFeeLine';
 export * from './managementFeeOffset';
+export * from './managementFeePrepaidSplit';
 export * from './managementFeeRequest';
+export * from './managementFeeResplitRequest';
+export * from './managementFeeResplitResult';
 export * from './managementFeeResult';
 export * from './managementFeeTotals';
 export * from './mappedString';
@@ -1719,6 +1731,7 @@ export * from './recActivityWindow';
 export * from './recAgedResult';
 export * from './recApprovalDecision';
 export * from './recAsAtPolicy';
+export * from './recBusinessDayLookbackSide';
 export * from './recClosedExceptionCounts';
 export * from './recClosedPeriodReference';
 export * from './recClosedPeriods';
@@ -1780,6 +1793,7 @@ export * from './recRunLog';
 export * from './recRunLogEntry';
 export * from './recSubmission';
 export * from './recSupersededRun';
+export * from './recTimeOfDay';
 export * from './recUserComment';
 export * from './recallableCapitalExpiryEvent';
 export * from './recallableCapitalExpiryEventAllOf';
@@ -2469,6 +2483,7 @@ export * from './volCubeOptionsAllOf';
 export * from './volSurfaceShiftDefinition';
 export * from './volSurfaceShiftDefinitionAllOf';
 export * from './volSurfaceShiftMode';
+export * from './volatilityMetric';
 export * from './volatilitySwap';
 export * from './volatilitySwapAllOf';
 export * from './warning';
@@ -2931,6 +2946,7 @@ import { CollateralAllocationOverride } from './collateralAllocationOverride';
 import { CollateralFundingTerms } from './collateralFundingTerms';
 import { CollateralInstrument } from './collateralInstrument';
 import { CollateralOptimisationTerms } from './collateralOptimisationTerms';
+import { CollateralSubstitutionConstituent } from './collateralSubstitutionConstituent';
 import { CommodityCalendarSchedule } from './commodityCalendarSchedule';
 import { CommodityCalendarScheduleAllOf } from './commodityCalendarScheduleAllOf';
 import { CommodityCalendarSwap } from './commodityCalendarSwap';
@@ -3319,9 +3335,14 @@ import { FacilityDrawEventAllOf } from './facilityDrawEventAllOf';
 import { FacilityInterestEvent } from './facilityInterestEvent';
 import { FacilityInterestEventAllOf } from './facilityInterestEventAllOf';
 import { FacilityLimitChange } from './facilityLimitChange';
+import { FacilityPayableCheck } from './facilityPayableCheck';
+import { FacilityPayableDifference } from './facilityPayableDifference';
+import { FacilityPayableLine } from './facilityPayableLine';
 import { FacilityRepaymentEvent } from './facilityRepaymentEvent';
 import { FacilityRepaymentEventAllOf } from './facilityRepaymentEventAllOf';
 import { FacilityRequest } from './facilityRequest';
+import { FacilityReseedFlow } from './facilityReseedFlow';
+import { FacilityReseedResult } from './facilityReseedResult';
 import { Fee } from './fee';
 import { FeeAccrual } from './feeAccrual';
 import { FeeCalculationRequest } from './feeCalculationRequest';
@@ -3351,6 +3372,7 @@ import { FilteredPortfolioIdList } from './filteredPortfolioIdList';
 import { FilteredPortfolioIdListAllOf } from './filteredPortfolioIdListAllOf';
 import { FinalisedValuationPoint } from './finalisedValuationPoint';
 import { FinalisedValuationPointAllOf } from './finalisedValuationPointAllOf';
+import { FixedBusinessDayLookbackActivityWindow } from './fixedBusinessDayLookbackActivityWindow';
 import { FixedLeg } from './fixedLeg';
 import { FixedLegAllOf } from './fixedLegAllOf';
 import { FixedLegAllOfOverrides } from './fixedLegAllOfOverrides';
@@ -3369,6 +3391,8 @@ import { FlexibleRepoCashFlowEvent } from './flexibleRepoCashFlowEvent';
 import { FlexibleRepoCashFlowEventAllOf } from './flexibleRepoCashFlowEventAllOf';
 import { FlexibleRepoCollateralEvent } from './flexibleRepoCollateralEvent';
 import { FlexibleRepoCollateralEventAllOf } from './flexibleRepoCollateralEventAllOf';
+import { FlexibleRepoCollateralSubstitutionEvent } from './flexibleRepoCollateralSubstitutionEvent';
+import { FlexibleRepoCollateralSubstitutionEventAllOf } from './flexibleRepoCollateralSubstitutionEventAllOf';
 import { FlexibleRepoFullClosureEvent } from './flexibleRepoFullClosureEvent';
 import { FlexibleRepoFullClosureEventAllOf } from './flexibleRepoFullClosureEventAllOf';
 import { FlexibleRepoInterestPaymentEvent } from './flexibleRepoInterestPaymentEvent';
@@ -3735,7 +3759,10 @@ import { LusidUniqueId } from './lusidUniqueId';
 import { LusidValidationProblemDetails } from './lusidValidationProblemDetails';
 import { ManagementFeeLine } from './managementFeeLine';
 import { ManagementFeeOffset } from './managementFeeOffset';
+import { ManagementFeePrepaidSplit } from './managementFeePrepaidSplit';
 import { ManagementFeeRequest } from './managementFeeRequest';
+import { ManagementFeeResplitRequest } from './managementFeeResplitRequest';
+import { ManagementFeeResplitResult } from './managementFeeResplitResult';
 import { ManagementFeeResult } from './managementFeeResult';
 import { ManagementFeeTotals } from './managementFeeTotals';
 import { MappedString } from './mappedString';
@@ -4244,6 +4271,7 @@ import { RecActivityWindow } from './recActivityWindow';
 import { RecAgedResult } from './recAgedResult';
 import { RecApprovalDecision } from './recApprovalDecision';
 import { RecAsAtPolicy } from './recAsAtPolicy';
+import { RecBusinessDayLookbackSide } from './recBusinessDayLookbackSide';
 import { RecClosedExceptionCounts } from './recClosedExceptionCounts';
 import { RecClosedPeriodReference } from './recClosedPeriodReference';
 import { RecClosedPeriods } from './recClosedPeriods';
@@ -4305,6 +4333,7 @@ import { RecRunLog } from './recRunLog';
 import { RecRunLogEntry } from './recRunLogEntry';
 import { RecSubmission } from './recSubmission';
 import { RecSupersededRun } from './recSupersededRun';
+import { RecTimeOfDay } from './recTimeOfDay';
 import { RecUserComment } from './recUserComment';
 import { RecallableCapitalExpiryEvent } from './recallableCapitalExpiryEvent';
 import { RecallableCapitalExpiryEventAllOf } from './recallableCapitalExpiryEventAllOf';
@@ -4994,6 +5023,7 @@ import { VolCubeOptionsAllOf } from './volCubeOptionsAllOf';
 import { VolSurfaceShiftDefinition } from './volSurfaceShiftDefinition';
 import { VolSurfaceShiftDefinitionAllOf } from './volSurfaceShiftDefinitionAllOf';
 import { VolSurfaceShiftMode } from './volSurfaceShiftMode';
+import { VolatilityMetric } from './volatilityMetric';
 import { VolatilitySwap } from './volatilitySwap';
 import { VolatilitySwapAllOf } from './volatilitySwapAllOf';
 import { Warning } from './warning';
@@ -5370,6 +5400,8 @@ let enumsMap: {[index: string]: any} = {
         "FlexibleRepoCashFlowEventAllOf.InstrumentEventTypeEnum": FlexibleRepoCashFlowEventAllOf.InstrumentEventTypeEnum,
         "FlexibleRepoCollateralEvent.InstrumentEventTypeEnum": FlexibleRepoCollateralEvent.InstrumentEventTypeEnum,
         "FlexibleRepoCollateralEventAllOf.InstrumentEventTypeEnum": FlexibleRepoCollateralEventAllOf.InstrumentEventTypeEnum,
+        "FlexibleRepoCollateralSubstitutionEvent.InstrumentEventTypeEnum": FlexibleRepoCollateralSubstitutionEvent.InstrumentEventTypeEnum,
+        "FlexibleRepoCollateralSubstitutionEventAllOf.InstrumentEventTypeEnum": FlexibleRepoCollateralSubstitutionEventAllOf.InstrumentEventTypeEnum,
         "FlexibleRepoFullClosureEvent.InstrumentEventTypeEnum": FlexibleRepoFullClosureEvent.InstrumentEventTypeEnum,
         "FlexibleRepoFullClosureEventAllOf.InstrumentEventTypeEnum": FlexibleRepoFullClosureEventAllOf.InstrumentEventTypeEnum,
         "FlexibleRepoInterestPaymentEvent.InstrumentEventTypeEnum": FlexibleRepoInterestPaymentEvent.InstrumentEventTypeEnum,
@@ -6305,6 +6337,7 @@ let typeMap: {[index: string]: any} = {
     "CollateralFundingTerms": CollateralFundingTerms,
     "CollateralInstrument": CollateralInstrument,
     "CollateralOptimisationTerms": CollateralOptimisationTerms,
+    "CollateralSubstitutionConstituent": CollateralSubstitutionConstituent,
     "CommodityCalendarSchedule": CommodityCalendarSchedule,
     "CommodityCalendarScheduleAllOf": CommodityCalendarScheduleAllOf,
     "CommodityCalendarSwap": CommodityCalendarSwap,
@@ -6682,9 +6715,14 @@ let typeMap: {[index: string]: any} = {
     "FacilityInterestEvent": FacilityInterestEvent,
     "FacilityInterestEventAllOf": FacilityInterestEventAllOf,
     "FacilityLimitChange": FacilityLimitChange,
+    "FacilityPayableCheck": FacilityPayableCheck,
+    "FacilityPayableDifference": FacilityPayableDifference,
+    "FacilityPayableLine": FacilityPayableLine,
     "FacilityRepaymentEvent": FacilityRepaymentEvent,
     "FacilityRepaymentEventAllOf": FacilityRepaymentEventAllOf,
     "FacilityRequest": FacilityRequest,
+    "FacilityReseedFlow": FacilityReseedFlow,
+    "FacilityReseedResult": FacilityReseedResult,
     "Fee": Fee,
     "FeeAccrual": FeeAccrual,
     "FeeCalculationRequest": FeeCalculationRequest,
@@ -6714,6 +6752,7 @@ let typeMap: {[index: string]: any} = {
     "FilteredPortfolioIdListAllOf": FilteredPortfolioIdListAllOf,
     "FinalisedValuationPoint": FinalisedValuationPoint,
     "FinalisedValuationPointAllOf": FinalisedValuationPointAllOf,
+    "FixedBusinessDayLookbackActivityWindow": FixedBusinessDayLookbackActivityWindow,
     "FixedLeg": FixedLeg,
     "FixedLegAllOf": FixedLegAllOf,
     "FixedLegAllOfOverrides": FixedLegAllOfOverrides,
@@ -6732,6 +6771,8 @@ let typeMap: {[index: string]: any} = {
     "FlexibleRepoCashFlowEventAllOf": FlexibleRepoCashFlowEventAllOf,
     "FlexibleRepoCollateralEvent": FlexibleRepoCollateralEvent,
     "FlexibleRepoCollateralEventAllOf": FlexibleRepoCollateralEventAllOf,
+    "FlexibleRepoCollateralSubstitutionEvent": FlexibleRepoCollateralSubstitutionEvent,
+    "FlexibleRepoCollateralSubstitutionEventAllOf": FlexibleRepoCollateralSubstitutionEventAllOf,
     "FlexibleRepoFullClosureEvent": FlexibleRepoFullClosureEvent,
     "FlexibleRepoFullClosureEventAllOf": FlexibleRepoFullClosureEventAllOf,
     "FlexibleRepoInterestPaymentEvent": FlexibleRepoInterestPaymentEvent,
@@ -7092,7 +7133,10 @@ let typeMap: {[index: string]: any} = {
     "LusidValidationProblemDetails": LusidValidationProblemDetails,
     "ManagementFeeLine": ManagementFeeLine,
     "ManagementFeeOffset": ManagementFeeOffset,
+    "ManagementFeePrepaidSplit": ManagementFeePrepaidSplit,
     "ManagementFeeRequest": ManagementFeeRequest,
+    "ManagementFeeResplitRequest": ManagementFeeResplitRequest,
+    "ManagementFeeResplitResult": ManagementFeeResplitResult,
     "ManagementFeeResult": ManagementFeeResult,
     "ManagementFeeTotals": ManagementFeeTotals,
     "MappedString": MappedString,
@@ -7575,6 +7619,7 @@ let typeMap: {[index: string]: any} = {
     "RecAgedResult": RecAgedResult,
     "RecApprovalDecision": RecApprovalDecision,
     "RecAsAtPolicy": RecAsAtPolicy,
+    "RecBusinessDayLookbackSide": RecBusinessDayLookbackSide,
     "RecClosedExceptionCounts": RecClosedExceptionCounts,
     "RecClosedPeriodReference": RecClosedPeriodReference,
     "RecClosedPeriods": RecClosedPeriods,
@@ -7636,6 +7681,7 @@ let typeMap: {[index: string]: any} = {
     "RecRunLogEntry": RecRunLogEntry,
     "RecSubmission": RecSubmission,
     "RecSupersededRun": RecSupersededRun,
+    "RecTimeOfDay": RecTimeOfDay,
     "RecUserComment": RecUserComment,
     "RecallableCapitalExpiryEvent": RecallableCapitalExpiryEvent,
     "RecallableCapitalExpiryEventAllOf": RecallableCapitalExpiryEventAllOf,
@@ -8304,6 +8350,7 @@ let typeMap: {[index: string]: any} = {
     "VolCubeOptionsAllOf": VolCubeOptionsAllOf,
     "VolSurfaceShiftDefinition": VolSurfaceShiftDefinition,
     "VolSurfaceShiftDefinitionAllOf": VolSurfaceShiftDefinitionAllOf,
+    "VolatilityMetric": VolatilityMetric,
     "VolatilitySwap": VolatilitySwap,
     "VolatilitySwapAllOf": VolatilitySwapAllOf,
     "Warning": Warning,
