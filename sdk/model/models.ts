@@ -891,12 +891,6 @@ export * from './fundDistributionEvent';
 export * from './fundDistributionEventAllOf';
 export * from './fundEstimateValuationPoint';
 export * from './fundEstimateValuationPointAllOf';
-export * from './fundGroupReportOutput';
-export * from './fundGroupReportResult';
-export * from './fundGroupReportValuationPoint';
-export * from './fundGroupTrialBalance';
-export * from './fundGroupTrialBalanceRequest';
-export * from './fundGroupTrialBalanceResponse';
 export * from './fundIdList';
 export * from './fundIdListAllOf';
 export * from './fundInstrument';
@@ -1470,6 +1464,7 @@ export * from './pagedResourceListOfRecDefinition';
 export * from './pagedResourceListOfRecInstance';
 export * from './pagedResourceListOfRecResult';
 export * from './pagedResourceListOfRecResultSet';
+export * from './pagedResourceListOfRecResultStreakMember';
 export * from './pagedResourceListOfReconciliation';
 export * from './pagedResourceListOfReferenceListResponse';
 export * from './pagedResourceListOfRelationalDataPointResponse';
@@ -1781,6 +1776,7 @@ export * from './recResultSet';
 export * from './recResultSetApprovalDecisionRequest';
 export * from './recResultSettlementActivityItem';
 export * from './recResultStreak';
+export * from './recResultStreakMember';
 export * from './recResultStreakPredecessor';
 export * from './recResultSubStreak';
 export * from './recResultTransactionItem';
@@ -3431,12 +3427,6 @@ import { FundDistributionEvent } from './fundDistributionEvent';
 import { FundDistributionEventAllOf } from './fundDistributionEventAllOf';
 import { FundEstimateValuationPoint } from './fundEstimateValuationPoint';
 import { FundEstimateValuationPointAllOf } from './fundEstimateValuationPointAllOf';
-import { FundGroupReportOutput } from './fundGroupReportOutput';
-import { FundGroupReportResult } from './fundGroupReportResult';
-import { FundGroupReportValuationPoint } from './fundGroupReportValuationPoint';
-import { FundGroupTrialBalance } from './fundGroupTrialBalance';
-import { FundGroupTrialBalanceRequest } from './fundGroupTrialBalanceRequest';
-import { FundGroupTrialBalanceResponse } from './fundGroupTrialBalanceResponse';
 import { FundIdList } from './fundIdList';
 import { FundIdListAllOf } from './fundIdListAllOf';
 import { FundInstrument } from './fundInstrument';
@@ -4010,6 +4000,7 @@ import { PagedResourceListOfRecDefinition } from './pagedResourceListOfRecDefini
 import { PagedResourceListOfRecInstance } from './pagedResourceListOfRecInstance';
 import { PagedResourceListOfRecResult } from './pagedResourceListOfRecResult';
 import { PagedResourceListOfRecResultSet } from './pagedResourceListOfRecResultSet';
+import { PagedResourceListOfRecResultStreakMember } from './pagedResourceListOfRecResultStreakMember';
 import { PagedResourceListOfReconciliation } from './pagedResourceListOfReconciliation';
 import { PagedResourceListOfReferenceListResponse } from './pagedResourceListOfReferenceListResponse';
 import { PagedResourceListOfRelationalDataPointResponse } from './pagedResourceListOfRelationalDataPointResponse';
@@ -4321,6 +4312,7 @@ import { RecResultSet } from './recResultSet';
 import { RecResultSetApprovalDecisionRequest } from './recResultSetApprovalDecisionRequest';
 import { RecResultSettlementActivityItem } from './recResultSettlementActivityItem';
 import { RecResultStreak } from './recResultStreak';
+import { RecResultStreakMember } from './recResultStreakMember';
 import { RecResultStreakPredecessor } from './recResultStreakPredecessor';
 import { RecResultSubStreak } from './recResultSubStreak';
 import { RecResultTransactionItem } from './recResultTransactionItem';
@@ -6809,12 +6801,6 @@ let typeMap: {[index: string]: any} = {
     "FundDistributionEventAllOf": FundDistributionEventAllOf,
     "FundEstimateValuationPoint": FundEstimateValuationPoint,
     "FundEstimateValuationPointAllOf": FundEstimateValuationPointAllOf,
-    "FundGroupReportOutput": FundGroupReportOutput,
-    "FundGroupReportResult": FundGroupReportResult,
-    "FundGroupReportValuationPoint": FundGroupReportValuationPoint,
-    "FundGroupTrialBalance": FundGroupTrialBalance,
-    "FundGroupTrialBalanceRequest": FundGroupTrialBalanceRequest,
-    "FundGroupTrialBalanceResponse": FundGroupTrialBalanceResponse,
     "FundIdList": FundIdList,
     "FundIdListAllOf": FundIdListAllOf,
     "FundInstrument": FundInstrument,
@@ -7371,6 +7357,7 @@ let typeMap: {[index: string]: any} = {
     "PagedResourceListOfRecInstance": PagedResourceListOfRecInstance,
     "PagedResourceListOfRecResult": PagedResourceListOfRecResult,
     "PagedResourceListOfRecResultSet": PagedResourceListOfRecResultSet,
+    "PagedResourceListOfRecResultStreakMember": PagedResourceListOfRecResultStreakMember,
     "PagedResourceListOfReconciliation": PagedResourceListOfReconciliation,
     "PagedResourceListOfReferenceListResponse": PagedResourceListOfReferenceListResponse,
     "PagedResourceListOfRelationalDataPointResponse": PagedResourceListOfRelationalDataPointResponse,
@@ -7669,6 +7656,7 @@ let typeMap: {[index: string]: any} = {
     "RecResultSetApprovalDecisionRequest": RecResultSetApprovalDecisionRequest,
     "RecResultSettlementActivityItem": RecResultSettlementActivityItem,
     "RecResultStreak": RecResultStreak,
+    "RecResultStreakMember": RecResultStreakMember,
     "RecResultStreakPredecessor": RecResultStreakPredecessor,
     "RecResultSubStreak": RecResultSubStreak,
     "RecResultTransactionItem": RecResultTransactionItem,

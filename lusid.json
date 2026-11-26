@@ -9,7 +9,7 @@
       "url": "https://www.finbourne.com",
       "email": "info@finbourne.com"
     },
-    "version": "2.0.1761",
+    "version": "2.0.1762",
     "x-logo": {
       "url": "https://www.lusid.com/app/assets/logo_white.png",
       "backgroundColor": "#415464"
@@ -68596,219 +68596,6 @@
         "x-fbn-apistatus": "EarlyAccess"
       }
     },
-    "/api/fundgroups/{scope}/{code}/trialbalance/$query": {
-      "post": {
-        "tags": [
-          "Fund Groups"
-        ],
-        "summary": "[EARLY ACCESS] GetFundGroupTrialBalance: Get the Trial Balance for a group of Funds.",
-        "description": "Runs the Trial Balance once for every Fund in a fund group, where the group is a reference list of type\r\nFundIdList or FilteredFundIdList identified by the scope and code. LUSID chooses the Valuation Point for\r\neach Fund and NAV type from the run type, and each returned row carries the Fund, NAV type and Valuation Point\r\nit came from. A Fund that could not be reported, because no Valuation Point matches the run type or the NAV type\r\nis missing, is listed in fundResults alongside the rows. A Fund in a FundIdList that the caller is not entitled\r\nto read is listed there too; a FilteredFundIdList only ever contains the Funds the caller can read.\r\n            \r\nRows are ordered by Fund scope, then Fund code, then NAV type code, then as GetValuationPointTrialBalance orders\r\nthem, so the order is stable across pages.",
-        "operationId": "GetFundGroupTrialBalance",
-        "parameters": [
-          {
-            "name": "scope",
-            "in": "path",
-            "description": "The scope of the reference list that defines the fund group.",
-            "required": true,
-            "schema": {
-              "maxLength": 64,
-              "minLength": 1,
-              "pattern": "^[a-zA-Z0-9\\-_]+$",
-              "type": "string"
-            }
-          },
-          {
-            "name": "code",
-            "in": "path",
-            "description": "The code of the reference list that defines the fund group. Together with the scope this uniquely identifies the reference list.",
-            "required": true,
-            "schema": {
-              "maxLength": 64,
-              "minLength": 1,
-              "pattern": "^[a-zA-Z0-9\\-_]+$",
-              "type": "string"
-            }
-          },
-          {
-            "name": "asAt",
-            "in": "query",
-            "description": "The asAt datetime at which to retrieve the Trial Balances and resolve the fund group.\r\n             Defaults to returning the latest version if not specified.",
-            "schema": {
-              "type": "string",
-              "format": "date-time"
-            },
-            "x-nullable": true
-          },
-          {
-            "name": "filter",
-            "in": "query",
-            "description": "Expression to filter the rows by, using the same fields as GetValuationPointTrialBalance.\r\n             For more information about filtering results, see https://support.lusid.com/docs/filtering-information-retrieved-from-lusid.",
-            "schema": {
-              "maxLength": 16384,
-              "minLength": 0,
-              "pattern": "^[\\s\\S]*$",
-              "type": "string"
-            }
-          },
-          {
-            "name": "limit",
-            "in": "query",
-            "description": "When paginating, limit the number of returned rows to this number.\r\n             Defaults to 100 if not specified.",
-            "schema": {
-              "maximum": 5000,
-              "minimum": 1,
-              "type": "integer",
-              "format": "int32"
-            },
-            "x-nullable": true
-          },
-          {
-            "name": "page",
-            "in": "query",
-            "description": "The pagination token to use to continue listing rows.\r\n             This token is returned from the previous call.\r\n             If a pagination token is provided, the filter, request body and asAt fields\r\n             must not have changed since the original request.",
-            "schema": {
-              "maxLength": 500,
-              "minLength": 1,
-              "pattern": "^[a-zA-Z0-9\\+/]*={0,3}$",
-              "type": "string"
-            }
-          },
-          {
-            "name": "propertyKeys",
-            "in": "query",
-            "description": "A list of property keys from the 'Instrument', 'Transaction', 'Portfolio', 'Account', 'LegalEntity' or 'CustodianAccount'\r\n             domain to decorate onto each row's TrialBalance.",
-            "schema": {
-              "type": "array",
-              "items": {
-                "type": "string",
-                "description": "The key that uniquely identifies the property. It has the format {domain}/{scope}/{code}."
-              }
-            },
-            "x-nullable": true
-          }
-        ],
-        "requestBody": {
-          "description": "The run type, dates, NAV type and Trial Balance options.",
-          "content": {
-            "application/json-patch+json": {
-              "schema": {
-                "$ref": "#/components/schemas/FundGroupTrialBalanceRequest"
-              },
-              "example": {
-                "runType": "LatestApprovedNav",
-                "effectiveAt": "2024-06-30T00:00:00.0000000+00:00",
-                "output": {
-                  "mode": "NonConsolidated"
-                },
-                "generalLedgerProfileCode": "GeneralLedgerProfileCode",
-                "excludeCleardownModule": false
-              }
-            },
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/FundGroupTrialBalanceRequest"
-              },
-              "example": {
-                "runType": "LatestApprovedNav",
-                "effectiveAt": "2024-06-30T00:00:00.0000000+00:00",
-                "output": {
-                  "mode": "NonConsolidated"
-                },
-                "generalLedgerProfileCode": "GeneralLedgerProfileCode",
-                "excludeCleardownModule": false
-              }
-            },
-            "text/json": {
-              "schema": {
-                "$ref": "#/components/schemas/FundGroupTrialBalanceRequest"
-              },
-              "example": {
-                "runType": "LatestApprovedNav",
-                "effectiveAt": "2024-06-30T00:00:00.0000000+00:00",
-                "output": {
-                  "mode": "NonConsolidated"
-                },
-                "generalLedgerProfileCode": "GeneralLedgerProfileCode",
-                "excludeCleardownModule": false
-              }
-            },
-            "application/*+json": {
-              "schema": {
-                "$ref": "#/components/schemas/FundGroupTrialBalanceRequest"
-              },
-              "example": {
-                "runType": "LatestApprovedNav",
-                "effectiveAt": "2024-06-30T00:00:00.0000000+00:00",
-                "output": {
-                  "mode": "NonConsolidated"
-                },
-                "generalLedgerProfileCode": "GeneralLedgerProfileCode",
-                "excludeCleardownModule": false
-              }
-            }
-          },
-          "required": true
-        },
-        "responses": {
-          "200": {
-            "description": "The Trial Balance rows of the Funds in the group, with the outcome for each Fund and NAV type.",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "$ref": "#/components/schemas/FundGroupTrialBalanceResponse"
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/FundGroupTrialBalanceResponse"
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/FundGroupTrialBalanceResponse"
-                }
-              }
-            }
-          },
-          "400": {
-            "description": "The details of the input related failure",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "$ref": "#/components/schemas/LusidValidationProblemDetails"
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/LusidValidationProblemDetails"
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/LusidValidationProblemDetails"
-                }
-              }
-            }
-          },
-          "default": {
-            "description": "Error response",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/LusidProblemDetails"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "oauth2": []
-          }
-        ],
-        "x-fbn-apistatus": "EarlyAccess"
-      }
-    },
     "/api/funds": {
       "get": {
         "tags": [
@@ -75653,7 +75440,7 @@
         "tags": [
           "Funds"
         ],
-        "summary": "[EXPERIMENTAL] CreateFacility: [EXPERIMENTAL] CreateFacility: Create a Facility.",
+        "summary": "[EARLY ACCESS] CreateFacility: [EARLY ACCESS] CreateFacility: Create a Facility.",
         "description": "Create the given Facility against a Fund.",
         "operationId": "CreateFacility",
         "parameters": [
@@ -75845,13 +75632,13 @@
             "oauth2": []
           }
         ],
-        "x-fbn-apistatus": "Experimental"
+        "x-fbn-apistatus": "EarlyAccess"
       },
       "get": {
         "tags": [
           "Funds"
         ],
-        "summary": "[EXPERIMENTAL] ListFacilities: [EXPERIMENTAL] ListFacilities: List Facilities for a specified Fund.",
+        "summary": "[EARLY ACCESS] ListFacilities: [EARLY ACCESS] ListFacilities: List Facilities for a specified Fund.",
         "description": "List all the Facilities matching a particular criteria.",
         "operationId": "ListFacilities",
         "parameters": [
@@ -76053,7 +75840,7 @@
             "oauth2": []
           }
         ],
-        "x-fbn-apistatus": "Experimental"
+        "x-fbn-apistatus": "EarlyAccess"
       }
     },
     "/api/funds/{scope}/{code}/facilities/{facilityCode}": {
@@ -76061,7 +75848,7 @@
         "tags": [
           "Funds"
         ],
-        "summary": "[EXPERIMENTAL] GetFacility: [EXPERIMENTAL] GetFacility: Get a Facility for a specified Fund.",
+        "summary": "[EARLY ACCESS] GetFacility: [EARLY ACCESS] GetFacility: Get a Facility for a specified Fund.",
         "description": "Retrieve a Facility for a specified Fund.",
         "operationId": "GetFacility",
         "parameters": [
@@ -76178,13 +75965,13 @@
             "oauth2": []
           }
         ],
-        "x-fbn-apistatus": "Experimental"
+        "x-fbn-apistatus": "EarlyAccess"
       },
       "put": {
         "tags": [
           "Funds"
         ],
-        "summary": "[EXPERIMENTAL] UpdateFacility: [EXPERIMENTAL] UpdateFacility: Update a Facility.",
+        "summary": "[EARLY ACCESS] UpdateFacility: [EARLY ACCESS] UpdateFacility: Update a Facility.",
         "description": "Replace the definition of a Facility of a Fund. The code, the Fund and the currency cannot change. Lowering\r\nthe limit below what is already drawn is accepted and the response carries a warning: the draws already\r\nbooked stand, and further draws are refused until the Facility is repaid within its limit.",
         "operationId": "UpdateFacility",
         "parameters": [
@@ -76388,13 +76175,13 @@
             "oauth2": []
           }
         ],
-        "x-fbn-apistatus": "Experimental"
+        "x-fbn-apistatus": "EarlyAccess"
       },
       "delete": {
         "tags": [
           "Funds"
         ],
-        "summary": "[EXPERIMENTAL] DeleteFacility: [EXPERIMENTAL] DeleteFacility: Delete a Facility.",
+        "summary": "[EARLY ACCESS] DeleteFacility: [EARLY ACCESS] DeleteFacility: Delete a Facility.",
         "description": "Delete the given Facility.",
         "operationId": "DeleteFacility",
         "parameters": [
@@ -76501,7 +76288,7 @@
             "oauth2": []
           }
         ],
-        "x-fbn-apistatus": "Experimental"
+        "x-fbn-apistatus": "EarlyAccess"
       }
     },
     "/api/funds/{scope}/{code}/facilities/{facilityCode}/$reseed": {
@@ -76509,7 +76296,7 @@
         "tags": [
           "Funds"
         ],
-        "summary": "[EXPERIMENTAL] ReseedFacilityBalance: [EXPERIMENTAL] ReseedFacilityBalance: Re-seed a Facility's balance from its booked draws and repayments.",
+        "summary": "[EARLY ACCESS] ReseedFacilityBalance: [EARLY ACCESS] ReseedFacilityBalance: Re-seed a Facility's balance from its booked draws and repayments.",
         "description": "Rebuild the balance a Facility's limit is judged on from the draws and repayments booked on it: DealFundings\r\ndrawn from it and capital calls repaying it, in Booked or Booking status, on allocation maps whose\r\nstructureMemberId is the Fund, and FacilityDrawEvents and FacilityRepaymentEvents in the sources of the Fund's\r\nportfolios. Afterwards the balance is the booked draws and repayments. Running it again writes nothing. A\r\nFacility with nothing booked on it is seeded with 0. Draws and repayments still in Booking status count, and\r\nare named in a FacilityBookingInProgress warning.\r\nA draw or repayment written at the same time makes the re-seed fail as a concurrent modification; retry it.\r\nA draw or repayment naming the Facility on an allocation map whose structureMemberId is not a fund cannot be\r\nattributed, and the re-seed is refused with 409 FacilityFlowsUnattributable naming them; nothing is written,\r\nand draws, repayments, FacilityInterestEvents and FacilityCommitmentFeeEvents on the Facility are refused the\r\nsame way until the maps are fixed and the Facility is re-seeded.\r\nWith dryRun, nothing is written: the response says what a re-seed would write, or lists the draws and\r\nrepayments that cannot be attributed. Requires the Fund's update entitlement, except for a dry run.",
         "operationId": "ReseedFacilityBalance",
         "parameters": [
@@ -76616,7 +76403,7 @@
             "oauth2": []
           }
         ],
-        "x-fbn-apistatus": "Experimental"
+        "x-fbn-apistatus": "EarlyAccess"
       }
     },
     "/api/funds/{scope}/{code}/fees": {
@@ -81995,7 +81782,7 @@
         "tags": [
           "Funds"
         ],
-        "summary": "[EXPERIMENTAL] GetRegistryForFund: [EXPERIMENTAL] GetRegistryForFund: Get the registry of a Fund.",
+        "summary": "[EARLY ACCESS] GetRegistryForFund: [EARLY ACCESS] GetRegistryForFund: Get the registry of a Fund.",
         "description": "Get the register lines of a Fund at the given effective and asAt datetimes: the registry lines of its\r\ntransaction portfolios, each tagged with the portfolio it sits in, with their units, cost and capital\r\nbalances. Registry lines are never holdings, so they do not appear in the holdings of the Fund.",
         "operationId": "GetRegistryForFund",
         "parameters": [
@@ -82303,7 +82090,7 @@
             "oauth2": []
           }
         ],
-        "x-fbn-apistatus": "Experimental"
+        "x-fbn-apistatus": "EarlyAccess"
       }
     },
     "/api/funds/{scope}/{code}/series": {
@@ -191277,6 +191064,179 @@
         "x-fbn-apistatus": "Experimental"
       }
     },
+    "/api/recs/results/{instanceIdType}/{instanceIdValue}/{id}/streak": {
+      "get": {
+        "tags": [
+          "Recs"
+        ],
+        "summary": "[EXPERIMENTAL] GetRecResultStreak: GetRecResultStreak",
+        "description": "List every member of a rec result's streak, the result itself included, read from the stored predecessor links. Each member is a full result, tagged with the streaks it shares with the requested result and where it sits relative to it.",
+        "operationId": "GetRecResultStreak",
+        "parameters": [
+          {
+            "name": "instanceIdType",
+            "in": "path",
+            "description": "How the instance was created: \"WorkflowServiceTaskId\" or \"Manual\". Available values: WorkflowServiceTaskId, Manual.",
+            "required": true,
+            "schema": {
+              "maxLength": 64,
+              "minLength": 1,
+              "type": "string"
+            }
+          },
+          {
+            "name": "instanceIdValue",
+            "in": "path",
+            "description": "The unique identifier of the rec instance.",
+            "required": true,
+            "schema": {
+              "maxLength": 36,
+              "minLength": 36,
+              "pattern": "^[a-zA-Z0-9\\-]+$",
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "description": "The id of the rec result, e.g. \"Holding-break-3\".",
+            "required": true,
+            "schema": {
+              "maxLength": 64,
+              "minLength": 1,
+              "type": "string"
+            }
+          },
+          {
+            "name": "asAt",
+            "in": "query",
+            "description": "The asAt datetime at which to read the streak and its members. Defaults to latest if not specified.",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "x-nullable": true
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "description": "The pagination token to use to continue listing members from a previous call. If a pagination token is provided the filter, sortBy and asAt fields must not have changed since the original request.",
+            "schema": {
+              "maxLength": 500,
+              "minLength": 1,
+              "pattern": "^[a-zA-Z0-9\\+/]*={0,3}$",
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "When paginating, limit the number of returned members to this many. Defaults to 100 if not specified.",
+            "schema": {
+              "maximum": 5000,
+              "minimum": 1,
+              "type": "integer",
+              "format": "int32"
+            },
+            "x-nullable": true
+          },
+          {
+            "name": "filter",
+            "in": "query",
+            "description": "Expression to filter the members, on relation, streakTypes and any field under result. Read more about filtering results from LUSID here https://support.lusid.com/filtering-results-from-lusid.",
+            "schema": {
+              "maxLength": 16384,
+              "minLength": 0,
+              "pattern": "^[\\s\\S]*$",
+              "type": "string"
+            }
+          },
+          {
+            "name": "sortBy",
+            "in": "query",
+            "description": "A list of field names suffixed by \" ASC\" or \" DESC\". Defaults to result.asAtInstantiated DESC, newest instance first.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "x-nullable": true
+          },
+          {
+            "name": "propertyKeys",
+            "in": "query",
+            "description": "The property keys to decorate onto each member's result. The keys its matching ruleset populates always come back, so list only others here.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "The key that uniquely identifies the property. It has the format {domain}/{scope}/{code}."
+              }
+            },
+            "x-nullable": true
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The members of the rec result's streak.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/PagedResourceListOfRecResultStreakMember"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PagedResourceListOfRecResultStreakMember"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PagedResourceListOfRecResultStreakMember"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "The details of the input related failure",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/LusidValidationProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LusidValidationProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LusidValidationProblemDetails"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LusidProblemDetails"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          }
+        ],
+        "x-fbn-apistatus": "Experimental"
+      }
+    },
     "/api/recs/resultsets": {
       "get": {
         "tags": [
@@ -241554,7 +241514,7 @@
         "tags": [
           "Transaction Portfolios"
         ],
-        "summary": "[EXPERIMENTAL] GetRegistry: [EXPERIMENTAL] GetRegistry: Get the registry of a transaction portfolio.",
+        "summary": "[EARLY ACCESS] GetRegistry: [EARLY ACCESS] GetRegistry: Get the registry of a transaction portfolio.",
         "description": "Get the registry lines of a transaction portfolio at the given effective and asAt datetimes: the partner\r\nregister lines that transaction types flagged 'Registry' apply to, with their units, cost and capital\r\nbalances. Registry lines are never holdings, so they do not appear in the holdings of the portfolio.",
         "operationId": "GetRegistry",
         "parameters": [
@@ -241851,7 +241811,7 @@
             "oauth2": []
           }
         ],
-        "x-fbn-apistatus": "Experimental"
+        "x-fbn-apistatus": "EarlyAccess"
       }
     },
     "/api/transactionportfolios/{scope}/{code}/settlementinstructions": {
@@ -306723,219 +306683,6 @@
           }
         ]
       },
-      "FundGroupReportOutput": {
-        "type": "object",
-        "properties": {
-          "mode": {
-            "type": "string",
-            "description": "Available values: NonConsolidated (each fund's rows returned as they are, tagged with the fund and valuation point). Consolidated is not yet supported. Defaults to NonConsolidated. Available values: NonConsolidated, Consolidated.",
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
-      "FundGroupReportResult": {
-        "type": "object",
-        "properties": {
-          "fundId": {
-            "$ref": "#/components/schemas/ResourceId"
-          },
-          "navTypeCode": {
-            "type": "string",
-            "description": "The code of the NAV type the row, or result, was produced for.",
-            "nullable": true
-          },
-          "status": {
-            "type": "string",
-            "description": "Whether the fund was reported. Available values: Succeeded, Failed.",
-            "nullable": true
-          },
-          "valuationPoints": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/FundGroupReportValuationPoint"
-            },
-            "description": "The valuation points reported for the fund and NAV type, oldest first. Empty when it failed.",
-            "nullable": true
-          },
-          "error": {
-            "$ref": "#/components/schemas/ErrorDetail"
-          }
-        },
-        "additionalProperties": false
-      },
-      "FundGroupReportValuationPoint": {
-        "type": "object",
-        "properties": {
-          "diaryEntryCode": {
-            "type": "string",
-            "description": "The code of the valuation point the row was produced for.",
-            "nullable": true
-          },
-          "status": {
-            "type": "string",
-            "description": "The status of the valuation point the row was produced for, such as Final or Estimate.",
-            "nullable": true
-          },
-          "effectiveEnd": {
-            "type": "string",
-            "description": "The effective end date of the valuation point the row was produced for.",
-            "format": "date-time"
-          }
-        },
-        "additionalProperties": false
-      },
-      "FundGroupTrialBalance": {
-        "type": "object",
-        "properties": {
-          "fundId": {
-            "$ref": "#/components/schemas/ResourceId"
-          },
-          "navTypeCode": {
-            "type": "string",
-            "description": "The code of the NAV type the row, or result, was produced for.",
-            "nullable": true
-          },
-          "diaryEntryCode": {
-            "type": "string",
-            "description": "The code of the valuation point the row was produced for.",
-            "nullable": true
-          },
-          "valuationPointStatus": {
-            "type": "string",
-            "description": "The status of the valuation point the row was produced for, such as Final or Estimate.",
-            "nullable": true
-          },
-          "effectiveEnd": {
-            "type": "string",
-            "description": "The effective end date of the valuation point the row was produced for.",
-            "format": "date-time"
-          },
-          "trialBalance": {
-            "$ref": "#/components/schemas/TrialBalance"
-          }
-        },
-        "additionalProperties": false
-      },
-      "FundGroupTrialBalanceRequest": {
-        "required": [
-          "runType"
-        ],
-        "type": "object",
-        "properties": {
-          "runType": {
-            "minLength": 1,
-            "type": "string",
-            "description": "How the valuation point is chosen for each fund and NAV type. Available values: LatestApprovedNav (the latest Final valuation point on or before effectiveAt), LatestNav (the latest Final, Estimate or Candidate valuation point on or before effectiveAt), DateRange (every valuation point ending between start and end). AdHoc is not supported for the trial balance. Available values: LatestApprovedNav, LatestNav, AdHoc, DateRange."
-          },
-          "effectiveAt": {
-            "type": "string",
-            "description": "The date, or cut label, the valuation point is chosen for: the latest valuation point whose effective end is on or before this instant. Required for LatestApprovedNav and LatestNav; ignored for DateRange.",
-            "format": "dateorcutlabel",
-            "nullable": true
-          },
-          "start": {
-            "type": "string",
-            "description": "The first effective end date, or cut label, a DateRange run includes. Required for DateRange.",
-            "format": "dateorcutlabel",
-            "nullable": true
-          },
-          "end": {
-            "type": "string",
-            "description": "The last effective end date, or cut label, a DateRange run includes. Required for DateRange.",
-            "format": "dateorcutlabel",
-            "nullable": true
-          },
-          "navTypeCode": {
-            "maxLength": 64,
-            "minLength": 1,
-            "pattern": "^[a-zA-Z0-9\\-_]+$",
-            "type": "string",
-            "description": "When provided, every fund in the group is reported on this NAV type and a fund without it is reported as a failure. Otherwise each fund's NAV type comes from the reference list's NAV type codes hint, or its primary NAV type.",
-            "nullable": true
-          },
-          "statuses": {
-            "type": "array",
-            "items": {
-              "type": "string"
-            },
-            "description": "Narrows the valuation point statuses a LatestNav or DateRange run considers. Defaults to all three. Available values: Final, Estimate, Candidate.",
-            "nullable": true
-          },
-          "output": {
-            "$ref": "#/components/schemas/FundGroupReportOutput"
-          },
-          "generalLedgerProfileCode": {
-            "maxLength": 64,
-            "minLength": 1,
-            "pattern": "^[a-zA-Z0-9\\-_]+$",
-            "type": "string",
-            "description": "The optional code of a General Ledger Profile used to decorate the rows with levels; it must exist in each fund's chart of accounts.",
-            "nullable": true
-          },
-          "excludeCleardownModule": {
-            "type": "boolean",
-            "description": "If this is set to true, no Cleardown Module will be applied to the Trial Balances. Defaults to false."
-          },
-          "variant": {
-            "maxLength": 64,
-            "minLength": 1,
-            "pattern": "^[a-zA-Z0-9\\-_]+$",
-            "type": "string",
-            "description": "The optional valuation point variant to report for each fund.",
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
-      "FundGroupTrialBalanceResponse": {
-        "required": [
-          "values",
-          "version"
-        ],
-        "type": "object",
-        "properties": {
-          "fundResults": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/FundGroupReportResult"
-            },
-            "description": "One entry per fund and NAV type in the group: the valuation points reported, or the reason nothing was reported for it.",
-            "nullable": true
-          },
-          "version": {
-            "$ref": "#/components/schemas/Version"
-          },
-          "values": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/FundGroupTrialBalance"
-            }
-          },
-          "href": {
-            "type": "string",
-            "description": "The specific Uniform Resource Identifier (URI) for this resource at the requested effective and asAt datetime.",
-            "format": "uri",
-            "nullable": true
-          },
-          "nextPage": {
-            "type": "string",
-            "nullable": true
-          },
-          "previousPage": {
-            "type": "string",
-            "nullable": true
-          },
-          "links": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/Link"
-            },
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
       "FundIdList": {
         "allOf": [
           {
@@ -334000,6 +333747,41 @@
         },
         "additionalProperties": false
       },
+      "PagedResourceListOfRecResultStreakMember": {
+        "required": [
+          "values"
+        ],
+        "type": "object",
+        "properties": {
+          "nextPage": {
+            "type": "string",
+            "nullable": true
+          },
+          "previousPage": {
+            "type": "string",
+            "nullable": true
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RecResultStreakMember"
+            }
+          },
+          "href": {
+            "type": "string",
+            "format": "uri",
+            "nullable": true
+          },
+          "links": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Link"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
       "PagedResourceListOfReferenceListResponse": {
         "required": [
           "values"
@@ -349474,6 +349256,34 @@
         },
         "additionalProperties": false,
         "description": "The run of consecutive instances, ending at this result, in which the same result was produced, with its\r\ndifference and open sub-streaks."
+      },
+      "RecResultStreakMember": {
+        "required": [
+          "relation",
+          "result",
+          "streakTypes"
+        ],
+        "type": "object",
+        "properties": {
+          "result": {
+            "$ref": "#/components/schemas/RecResult"
+          },
+          "streakTypes": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Which streaks the member shares with the requested result: always Core; Difference when every link between them has unchanged aggregate rule differences; Open when it, the requested result and every member between them have an open exception. The requested result is always Difference. Available values: Core, Difference, Open."
+          },
+          "relation": {
+            "minLength": 1,
+            "type": "string",
+            "description": "Where the member sits relative to the requested result: Predecessor in an earlier instance, Requested for the result itself, Successor in a later instance. Available values: Predecessor, Requested, Successor."
+          }
+        },
+        "additionalProperties": false,
+        "description": "A member of a result's streak, tagged relative to the requested result."
       },
       "RecResultStreakPredecessor": {
         "required": [
@@ -379163,10 +378973,6 @@
       "description": "Methods to create and manage FundConfiguration entities."
     },
     {
-      "name": "Fund Groups",
-      "description": "Endpoints for reporting on groups of Funds."
-    },
-    {
       "name": "Fund Structures",
       "description": "Methods to create and manage Fund Structure entities."
     },
@@ -379465,7 +379271,6 @@
       "Executions",
       "Fee Types",
       "Fund Configuration",
-      "Fund Groups",
       "Fund Structures",
       "Fund Valuation Templates",
       "Funds",
