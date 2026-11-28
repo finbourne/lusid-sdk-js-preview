@@ -432,6 +432,7 @@ export * from './complexMarketDataActivityAdjustmentAllOf';
 export * from './complexMarketDataActivityAllOf';
 export * from './complexMarketDataId';
 export * from './complianceBreachedOrderInfo';
+export * from './complianceBreakdownGroupCounts';
 export * from './complianceComparison';
 export * from './complianceComparisonOperand';
 export * from './complianceGroupKey';
@@ -444,6 +445,8 @@ export * from './complianceRuleBreakdownRequest';
 export * from './complianceRuleBreakdownWithContributions';
 export * from './complianceRuleContribution';
 export * from './complianceRuleEntity';
+export * from './complianceRuleGroupV3Response';
+export * from './complianceRulePortfolioResult';
 export * from './complianceRuleResponse';
 export * from './complianceRuleResult';
 export * from './complianceRuleResultDetail';
@@ -650,6 +653,8 @@ export * from './decimalListAllOf';
 export * from './decimalListComplianceParameter';
 export * from './decoratedComplianceRunSummary';
 export * from './decoratedComplianceRunSummaryRequest';
+export * from './decreaseInValueEvent';
+export * from './decreaseInValueEventAllOf';
 export * from './deemedDisposalDefinition';
 export * from './deemedDisposalDefinitionRequest';
 export * from './deleteAccountsResponse';
@@ -688,6 +693,7 @@ export * from './dialectId';
 export * from './dialectSchema';
 export * from './diaryEntry';
 export * from './diaryEntryRequest';
+export * from './dilutionOfNavMeasurement';
 export * from './directionSpreads';
 export * from './discountFactorCurveData';
 export * from './discountFactorCurveDataAllOf';
@@ -1211,6 +1217,7 @@ export * from './lusidProblemDetails';
 export * from './lusidTradeTicket';
 export * from './lusidUniqueId';
 export * from './lusidValidationProblemDetails';
+export * from './managementFeeCurrencyTotals';
 export * from './managementFeeLine';
 export * from './managementFeeOffset';
 export * from './managementFeePrepaidSplit';
@@ -1313,6 +1320,8 @@ export * from './newInstrument';
 export * from './nextValueInSequenceResponse';
 export * from './noticeConvention';
 export * from './numericComparisonType';
+export * from './oddLotSalePurchaseEvent';
+export * from './oddLotSalePurchaseEventAllOf';
 export * from './opaqueDependency';
 export * from './opaqueDependencyAllOf';
 export * from './opaqueMarketData';
@@ -1639,6 +1648,7 @@ export * from './pricingMethodologyAudit';
 export * from './pricingMethodologyEngineProposal';
 export * from './pricingMethodologyOverride';
 export * from './pricingMethodologyOverrideRequest';
+export * from './pricingMethodologyOverrideTier';
 export * from './pricingMethodologyResult';
 export * from './pricingModel';
 export * from './pricingOptions';
@@ -1692,6 +1702,7 @@ export * from './queryFundCashStatementParameters';
 export * from './queryInstrumentEventsRequest';
 export * from './queryRelationalDatasetRequest';
 export * from './queryTradeTicketsRequest';
+export * from './queryWithholdingTaxClaimsRequest';
 export * from './queryableKey';
 export * from './queryableKeysForMetricsRequest';
 export * from './queryableKeysForMetricsResponse';
@@ -1955,6 +1966,7 @@ export * from './resourceListOfTransactionType';
 export * from './resourceListOfTransfer';
 export * from './resourceListOfValueType';
 export * from './resourceListOfVirtualTransactionOverrideRecord';
+export * from './resourceListOfWithholdingTaxClaim';
 export * from './resourceListWithPostBodiesOfSettlementActivityToSettlementActivityQuery';
 export * from './resourceListWithWarningsOfFundPartner';
 export * from './resourceListWithWarningsOfPartnerCapitalAccount';
@@ -2121,6 +2133,9 @@ export * from './stringComparisonType';
 export * from './stringComplianceParameter';
 export * from './stringList';
 export * from './stringListComplianceParameter';
+export * from './stringMapList';
+export * from './stringMapListAllOf';
+export * from './stringMapPair';
 export * from './stripBond';
 export * from './stripBondAllOf';
 export * from './stripBondCashflowEvent';
@@ -2355,6 +2370,7 @@ export * from './upsertAddressKeyAliasRequest';
 export * from './upsertCdsFlowConventionsRequest';
 export * from './upsertCollateralAgreementRequest';
 export * from './upsertComplexMarketDataRequest';
+export * from './upsertComplianceRuleGroupV3Request';
 export * from './upsertComplianceRuleRequest';
 export * from './upsertComplianceRuleV3Request';
 export * from './upsertComplianceRunSummaryRequest';
@@ -2494,6 +2510,7 @@ export * from './wholeLoanFacility';
 export * from './wholeLoanFacilityAllOf';
 export * from './whtParameters';
 export * from './withholdingTaxAlternativeMatch';
+export * from './withholdingTaxClaim';
 export * from './withholdingTaxConfiguration';
 export * from './withholdingTaxDataset';
 export * from './withholdingTaxDatasetDefinitions';
@@ -2968,6 +2985,7 @@ import { ComplexMarketDataActivityAdjustmentAllOf } from './complexMarketDataAct
 import { ComplexMarketDataActivityAllOf } from './complexMarketDataActivityAllOf';
 import { ComplexMarketDataId } from './complexMarketDataId';
 import { ComplianceBreachedOrderInfo } from './complianceBreachedOrderInfo';
+import { ComplianceBreakdownGroupCounts } from './complianceBreakdownGroupCounts';
 import { ComplianceComparison } from './complianceComparison';
 import { ComplianceComparisonOperand } from './complianceComparisonOperand';
 import { ComplianceGroupKey } from './complianceGroupKey';
@@ -2980,6 +2998,8 @@ import { ComplianceRuleBreakdownRequest } from './complianceRuleBreakdownRequest
 import { ComplianceRuleBreakdownWithContributions } from './complianceRuleBreakdownWithContributions';
 import { ComplianceRuleContribution } from './complianceRuleContribution';
 import { ComplianceRuleEntity } from './complianceRuleEntity';
+import { ComplianceRuleGroupV3Response } from './complianceRuleGroupV3Response';
+import { ComplianceRulePortfolioResult } from './complianceRulePortfolioResult';
 import { ComplianceRuleResponse } from './complianceRuleResponse';
 import { ComplianceRuleResult } from './complianceRuleResult';
 import { ComplianceRuleResultDetail } from './complianceRuleResultDetail';
@@ -3186,6 +3206,8 @@ import { DecimalListAllOf } from './decimalListAllOf';
 import { DecimalListComplianceParameter } from './decimalListComplianceParameter';
 import { DecoratedComplianceRunSummary } from './decoratedComplianceRunSummary';
 import { DecoratedComplianceRunSummaryRequest } from './decoratedComplianceRunSummaryRequest';
+import { DecreaseInValueEvent } from './decreaseInValueEvent';
+import { DecreaseInValueEventAllOf } from './decreaseInValueEventAllOf';
 import { DeemedDisposalDefinition } from './deemedDisposalDefinition';
 import { DeemedDisposalDefinitionRequest } from './deemedDisposalDefinitionRequest';
 import { DeleteAccountsResponse } from './deleteAccountsResponse';
@@ -3224,6 +3246,7 @@ import { DialectId } from './dialectId';
 import { DialectSchema } from './dialectSchema';
 import { DiaryEntry } from './diaryEntry';
 import { DiaryEntryRequest } from './diaryEntryRequest';
+import { DilutionOfNavMeasurement } from './dilutionOfNavMeasurement';
 import { DirectionSpreads } from './directionSpreads';
 import { DiscountFactorCurveData } from './discountFactorCurveData';
 import { DiscountFactorCurveDataAllOf } from './discountFactorCurveDataAllOf';
@@ -3747,6 +3770,7 @@ import { LusidProblemDetails } from './lusidProblemDetails';
 import { LusidTradeTicket } from './lusidTradeTicket';
 import { LusidUniqueId } from './lusidUniqueId';
 import { LusidValidationProblemDetails } from './lusidValidationProblemDetails';
+import { ManagementFeeCurrencyTotals } from './managementFeeCurrencyTotals';
 import { ManagementFeeLine } from './managementFeeLine';
 import { ManagementFeeOffset } from './managementFeeOffset';
 import { ManagementFeePrepaidSplit } from './managementFeePrepaidSplit';
@@ -3849,6 +3873,8 @@ import { NewInstrument } from './newInstrument';
 import { NextValueInSequenceResponse } from './nextValueInSequenceResponse';
 import { NoticeConvention } from './noticeConvention';
 import { NumericComparisonType } from './numericComparisonType';
+import { OddLotSalePurchaseEvent } from './oddLotSalePurchaseEvent';
+import { OddLotSalePurchaseEventAllOf } from './oddLotSalePurchaseEventAllOf';
 import { OpaqueDependency } from './opaqueDependency';
 import { OpaqueDependencyAllOf } from './opaqueDependencyAllOf';
 import { OpaqueMarketData } from './opaqueMarketData';
@@ -4175,6 +4201,7 @@ import { PricingMethodologyAudit } from './pricingMethodologyAudit';
 import { PricingMethodologyEngineProposal } from './pricingMethodologyEngineProposal';
 import { PricingMethodologyOverride } from './pricingMethodologyOverride';
 import { PricingMethodologyOverrideRequest } from './pricingMethodologyOverrideRequest';
+import { PricingMethodologyOverrideTier } from './pricingMethodologyOverrideTier';
 import { PricingMethodologyResult } from './pricingMethodologyResult';
 import { PricingModel } from './pricingModel';
 import { PricingOptions } from './pricingOptions';
@@ -4228,6 +4255,7 @@ import { QueryFundCashStatementParameters } from './queryFundCashStatementParame
 import { QueryInstrumentEventsRequest } from './queryInstrumentEventsRequest';
 import { QueryRelationalDatasetRequest } from './queryRelationalDatasetRequest';
 import { QueryTradeTicketsRequest } from './queryTradeTicketsRequest';
+import { QueryWithholdingTaxClaimsRequest } from './queryWithholdingTaxClaimsRequest';
 import { QueryableKey } from './queryableKey';
 import { QueryableKeysForMetricsRequest } from './queryableKeysForMetricsRequest';
 import { QueryableKeysForMetricsResponse } from './queryableKeysForMetricsResponse';
@@ -4491,6 +4519,7 @@ import { ResourceListOfTransactionType } from './resourceListOfTransactionType';
 import { ResourceListOfTransfer } from './resourceListOfTransfer';
 import { ResourceListOfValueType } from './resourceListOfValueType';
 import { ResourceListOfVirtualTransactionOverrideRecord } from './resourceListOfVirtualTransactionOverrideRecord';
+import { ResourceListOfWithholdingTaxClaim } from './resourceListOfWithholdingTaxClaim';
 import { ResourceListWithPostBodiesOfSettlementActivityToSettlementActivityQuery } from './resourceListWithPostBodiesOfSettlementActivityToSettlementActivityQuery';
 import { ResourceListWithWarningsOfFundPartner } from './resourceListWithWarningsOfFundPartner';
 import { ResourceListWithWarningsOfPartnerCapitalAccount } from './resourceListWithWarningsOfPartnerCapitalAccount';
@@ -4657,6 +4686,9 @@ import { StringComparisonType } from './stringComparisonType';
 import { StringComplianceParameter } from './stringComplianceParameter';
 import { StringList } from './stringList';
 import { StringListComplianceParameter } from './stringListComplianceParameter';
+import { StringMapList } from './stringMapList';
+import { StringMapListAllOf } from './stringMapListAllOf';
+import { StringMapPair } from './stringMapPair';
 import { StripBond } from './stripBond';
 import { StripBondAllOf } from './stripBondAllOf';
 import { StripBondCashflowEvent } from './stripBondCashflowEvent';
@@ -4891,6 +4923,7 @@ import { UpsertAddressKeyAliasRequest } from './upsertAddressKeyAliasRequest';
 import { UpsertCdsFlowConventionsRequest } from './upsertCdsFlowConventionsRequest';
 import { UpsertCollateralAgreementRequest } from './upsertCollateralAgreementRequest';
 import { UpsertComplexMarketDataRequest } from './upsertComplexMarketDataRequest';
+import { UpsertComplianceRuleGroupV3Request } from './upsertComplianceRuleGroupV3Request';
 import { UpsertComplianceRuleRequest } from './upsertComplianceRuleRequest';
 import { UpsertComplianceRuleV3Request } from './upsertComplianceRuleV3Request';
 import { UpsertComplianceRunSummaryRequest } from './upsertComplianceRunSummaryRequest';
@@ -5030,6 +5063,7 @@ import { WholeLoanFacility } from './wholeLoanFacility';
 import { WholeLoanFacilityAllOf } from './wholeLoanFacilityAllOf';
 import { WhtParameters } from './whtParameters';
 import { WithholdingTaxAlternativeMatch } from './withholdingTaxAlternativeMatch';
+import { WithholdingTaxClaim } from './withholdingTaxClaim';
 import { WithholdingTaxConfiguration } from './withholdingTaxConfiguration';
 import { WithholdingTaxDataset } from './withholdingTaxDataset';
 import { WithholdingTaxDatasetDefinitions } from './withholdingTaxDatasetDefinitions';
@@ -5290,6 +5324,8 @@ let enumsMap: {[index: string]: any} = {
         "DecimalList.ReferenceListTypeEnum": DecimalList.ReferenceListTypeEnum,
         "DecimalListAllOf.ReferenceListTypeEnum": DecimalListAllOf.ReferenceListTypeEnum,
         "DecimalListComplianceParameter.ComplianceParameterTypeEnum": DecimalListComplianceParameter.ComplianceParameterTypeEnum,
+        "DecreaseInValueEvent.InstrumentEventTypeEnum": DecreaseInValueEvent.InstrumentEventTypeEnum,
+        "DecreaseInValueEventAllOf.InstrumentEventTypeEnum": DecreaseInValueEventAllOf.InstrumentEventTypeEnum,
         "DeleteModes": DeleteModes,
         "DelistingEvent.InstrumentEventTypeEnum": DelistingEvent.InstrumentEventTypeEnum,
         "DelistingEventAllOf.InstrumentEventTypeEnum": DelistingEventAllOf.InstrumentEventTypeEnum,
@@ -5629,6 +5665,8 @@ let enumsMap: {[index: string]: any} = {
         "NavReportEventAllOf.InstrumentEventTypeEnum": NavReportEventAllOf.InstrumentEventTypeEnum,
         "NavTypeSelection": NavTypeSelection,
         "NumericComparisonType": NumericComparisonType,
+        "OddLotSalePurchaseEvent.InstrumentEventTypeEnum": OddLotSalePurchaseEvent.InstrumentEventTypeEnum,
+        "OddLotSalePurchaseEventAllOf.InstrumentEventTypeEnum": OddLotSalePurchaseEventAllOf.InstrumentEventTypeEnum,
         "OpaqueDependency.DependencyTypeEnum": OpaqueDependency.DependencyTypeEnum,
         "OpaqueDependencyAllOf.DependencyTypeEnum": OpaqueDependencyAllOf.DependencyTypeEnum,
         "OpaqueMarketData.MarketDataTypeEnum": OpaqueMarketData.MarketDataTypeEnum,
@@ -5851,6 +5889,8 @@ let enumsMap: {[index: string]: any} = {
         "StringComplianceParameter.ComplianceParameterTypeEnum": StringComplianceParameter.ComplianceParameterTypeEnum,
         "StringList.ReferenceListTypeEnum": StringList.ReferenceListTypeEnum,
         "StringListComplianceParameter.ComplianceParameterTypeEnum": StringListComplianceParameter.ComplianceParameterTypeEnum,
+        "StringMapList.ReferenceListTypeEnum": StringMapList.ReferenceListTypeEnum,
+        "StringMapListAllOf.ReferenceListTypeEnum": StringMapListAllOf.ReferenceListTypeEnum,
         "StripBond.InstrumentTypeEnum": StripBond.InstrumentTypeEnum,
         "StripBondAllOf.InstrumentTypeEnum": StripBondAllOf.InstrumentTypeEnum,
         "StripBondCashflowEvent.InstrumentEventTypeEnum": StripBondCashflowEvent.InstrumentEventTypeEnum,
@@ -6355,6 +6395,7 @@ let typeMap: {[index: string]: any} = {
     "ComplexMarketDataActivityAllOf": ComplexMarketDataActivityAllOf,
     "ComplexMarketDataId": ComplexMarketDataId,
     "ComplianceBreachedOrderInfo": ComplianceBreachedOrderInfo,
+    "ComplianceBreakdownGroupCounts": ComplianceBreakdownGroupCounts,
     "ComplianceComparison": ComplianceComparison,
     "ComplianceComparisonOperand": ComplianceComparisonOperand,
     "ComplianceGroupKey": ComplianceGroupKey,
@@ -6366,6 +6407,8 @@ let typeMap: {[index: string]: any} = {
     "ComplianceRuleBreakdownWithContributions": ComplianceRuleBreakdownWithContributions,
     "ComplianceRuleContribution": ComplianceRuleContribution,
     "ComplianceRuleEntity": ComplianceRuleEntity,
+    "ComplianceRuleGroupV3Response": ComplianceRuleGroupV3Response,
+    "ComplianceRulePortfolioResult": ComplianceRulePortfolioResult,
     "ComplianceRuleResponse": ComplianceRuleResponse,
     "ComplianceRuleResult": ComplianceRuleResult,
     "ComplianceRuleResultDetail": ComplianceRuleResultDetail,
@@ -6565,6 +6608,8 @@ let typeMap: {[index: string]: any} = {
     "DecimalListComplianceParameter": DecimalListComplianceParameter,
     "DecoratedComplianceRunSummary": DecoratedComplianceRunSummary,
     "DecoratedComplianceRunSummaryRequest": DecoratedComplianceRunSummaryRequest,
+    "DecreaseInValueEvent": DecreaseInValueEvent,
+    "DecreaseInValueEventAllOf": DecreaseInValueEventAllOf,
     "DeemedDisposalDefinition": DeemedDisposalDefinition,
     "DeemedDisposalDefinitionRequest": DeemedDisposalDefinitionRequest,
     "DeleteAccountsResponse": DeleteAccountsResponse,
@@ -6602,6 +6647,7 @@ let typeMap: {[index: string]: any} = {
     "DialectSchema": DialectSchema,
     "DiaryEntry": DiaryEntry,
     "DiaryEntryRequest": DiaryEntryRequest,
+    "DilutionOfNavMeasurement": DilutionOfNavMeasurement,
     "DirectionSpreads": DirectionSpreads,
     "DiscountFactorCurveData": DiscountFactorCurveData,
     "DiscountFactorCurveDataAllOf": DiscountFactorCurveDataAllOf,
@@ -7117,6 +7163,7 @@ let typeMap: {[index: string]: any} = {
     "LusidTradeTicket": LusidTradeTicket,
     "LusidUniqueId": LusidUniqueId,
     "LusidValidationProblemDetails": LusidValidationProblemDetails,
+    "ManagementFeeCurrencyTotals": ManagementFeeCurrencyTotals,
     "ManagementFeeLine": ManagementFeeLine,
     "ManagementFeeOffset": ManagementFeeOffset,
     "ManagementFeePrepaidSplit": ManagementFeePrepaidSplit,
@@ -7209,6 +7256,8 @@ let typeMap: {[index: string]: any} = {
     "NewInstrument": NewInstrument,
     "NextValueInSequenceResponse": NextValueInSequenceResponse,
     "NoticeConvention": NoticeConvention,
+    "OddLotSalePurchaseEvent": OddLotSalePurchaseEvent,
+    "OddLotSalePurchaseEventAllOf": OddLotSalePurchaseEventAllOf,
     "OpaqueDependency": OpaqueDependency,
     "OpaqueDependencyAllOf": OpaqueDependencyAllOf,
     "OpaqueMarketData": OpaqueMarketData,
@@ -7528,6 +7577,7 @@ let typeMap: {[index: string]: any} = {
     "PricingMethodologyEngineProposal": PricingMethodologyEngineProposal,
     "PricingMethodologyOverride": PricingMethodologyOverride,
     "PricingMethodologyOverrideRequest": PricingMethodologyOverrideRequest,
+    "PricingMethodologyOverrideTier": PricingMethodologyOverrideTier,
     "PricingMethodologyResult": PricingMethodologyResult,
     "PricingOptions": PricingOptions,
     "PrimarySchedule": PrimarySchedule,
@@ -7576,6 +7626,7 @@ let typeMap: {[index: string]: any} = {
     "QueryInstrumentEventsRequest": QueryInstrumentEventsRequest,
     "QueryRelationalDatasetRequest": QueryRelationalDatasetRequest,
     "QueryTradeTicketsRequest": QueryTradeTicketsRequest,
+    "QueryWithholdingTaxClaimsRequest": QueryWithholdingTaxClaimsRequest,
     "QueryableKey": QueryableKey,
     "QueryableKeysForMetricsRequest": QueryableKeysForMetricsRequest,
     "QueryableKeysForMetricsResponse": QueryableKeysForMetricsResponse,
@@ -7832,6 +7883,7 @@ let typeMap: {[index: string]: any} = {
     "ResourceListOfTransfer": ResourceListOfTransfer,
     "ResourceListOfValueType": ResourceListOfValueType,
     "ResourceListOfVirtualTransactionOverrideRecord": ResourceListOfVirtualTransactionOverrideRecord,
+    "ResourceListOfWithholdingTaxClaim": ResourceListOfWithholdingTaxClaim,
     "ResourceListWithPostBodiesOfSettlementActivityToSettlementActivityQuery": ResourceListWithPostBodiesOfSettlementActivityToSettlementActivityQuery,
     "ResourceListWithWarningsOfFundPartner": ResourceListWithWarningsOfFundPartner,
     "ResourceListWithWarningsOfPartnerCapitalAccount": ResourceListWithWarningsOfPartnerCapitalAccount,
@@ -7990,6 +8042,9 @@ let typeMap: {[index: string]: any} = {
     "StringComplianceParameter": StringComplianceParameter,
     "StringList": StringList,
     "StringListComplianceParameter": StringListComplianceParameter,
+    "StringMapList": StringMapList,
+    "StringMapListAllOf": StringMapListAllOf,
+    "StringMapPair": StringMapPair,
     "StripBond": StripBond,
     "StripBondAllOf": StripBondAllOf,
     "StripBondCashflowEvent": StripBondCashflowEvent,
@@ -8217,6 +8272,7 @@ let typeMap: {[index: string]: any} = {
     "UpsertCdsFlowConventionsRequest": UpsertCdsFlowConventionsRequest,
     "UpsertCollateralAgreementRequest": UpsertCollateralAgreementRequest,
     "UpsertComplexMarketDataRequest": UpsertComplexMarketDataRequest,
+    "UpsertComplianceRuleGroupV3Request": UpsertComplianceRuleGroupV3Request,
     "UpsertComplianceRuleRequest": UpsertComplianceRuleRequest,
     "UpsertComplianceRuleV3Request": UpsertComplianceRuleV3Request,
     "UpsertComplianceRunSummaryRequest": UpsertComplianceRunSummaryRequest,
@@ -8353,6 +8409,7 @@ let typeMap: {[index: string]: any} = {
     "WholeLoanFacilityAllOf": WholeLoanFacilityAllOf,
     "WhtParameters": WhtParameters,
     "WithholdingTaxAlternativeMatch": WithholdingTaxAlternativeMatch,
+    "WithholdingTaxClaim": WithholdingTaxClaim,
     "WithholdingTaxConfiguration": WithholdingTaxConfiguration,
     "WithholdingTaxDataset": WithholdingTaxDataset,
     "WithholdingTaxDatasetDefinitions": WithholdingTaxDatasetDefinitions,
