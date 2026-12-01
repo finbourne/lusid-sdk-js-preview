@@ -9,7 +9,7 @@
       "url": "https://www.finbourne.com",
       "email": "info@finbourne.com"
     },
-    "version": "2.0.1765",
+    "version": "2.0.1766",
     "x-logo": {
       "url": "https://www.lusid.com/app/assets/logo_white.png",
       "backgroundColor": "#415464"
@@ -7577,7 +7577,8 @@
                       "useOfProceeds": [],
                       "receipts": [],
                       "refundPayments": [],
-                      "transferees": []
+                      "transferees": [],
+                      "defaulters": []
                     }
                   ],
                   "links": []
@@ -7638,7 +7639,8 @@
                       "useOfProceeds": [],
                       "receipts": [],
                       "refundPayments": [],
-                      "transferees": []
+                      "transferees": [],
+                      "defaulters": []
                     }
                   ],
                   "links": []
@@ -7699,7 +7701,8 @@
                       "useOfProceeds": [],
                       "receipts": [],
                       "refundPayments": [],
-                      "transferees": []
+                      "transferees": [],
+                      "defaulters": []
                     }
                   ],
                   "links": []
@@ -7802,7 +7805,8 @@
                 ],
                 "components": [],
                 "transfers": [],
-                "useOfProceeds": []
+                "useOfProceeds": [],
+                "defaulters": []
               }
             },
             "application/json": {
@@ -7836,7 +7840,8 @@
                 ],
                 "components": [],
                 "transfers": [],
-                "useOfProceeds": []
+                "useOfProceeds": [],
+                "defaulters": []
               }
             },
             "text/json": {
@@ -7870,7 +7875,8 @@
                 ],
                 "components": [],
                 "transfers": [],
-                "useOfProceeds": []
+                "useOfProceeds": [],
+                "defaulters": []
               }
             },
             "application/*+json": {
@@ -7904,7 +7910,8 @@
                 ],
                 "components": [],
                 "transfers": [],
-                "useOfProceeds": []
+                "useOfProceeds": [],
+                "defaulters": []
               }
             }
           },
@@ -7967,7 +7974,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               },
               "application/json": {
@@ -8023,7 +8031,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               },
               "text/json": {
@@ -8079,7 +8088,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               }
             }
@@ -8233,7 +8243,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               },
               "application/json": {
@@ -8289,7 +8300,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               },
               "text/json": {
@@ -8345,7 +8357,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               }
             }
@@ -8455,7 +8468,8 @@
                 ],
                 "components": [],
                 "transfers": [],
-                "useOfProceeds": []
+                "useOfProceeds": [],
+                "defaulters": []
               }
             },
             "application/json": {
@@ -8489,7 +8503,8 @@
                 ],
                 "components": [],
                 "transfers": [],
-                "useOfProceeds": []
+                "useOfProceeds": [],
+                "defaulters": []
               }
             },
             "text/json": {
@@ -8523,7 +8538,8 @@
                 ],
                 "components": [],
                 "transfers": [],
-                "useOfProceeds": []
+                "useOfProceeds": [],
+                "defaulters": []
               }
             },
             "application/*+json": {
@@ -8557,7 +8573,8 @@
                 ],
                 "components": [],
                 "transfers": [],
-                "useOfProceeds": []
+                "useOfProceeds": [],
+                "defaulters": []
               }
             }
           },
@@ -8620,7 +8637,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               },
               "application/json": {
@@ -8676,7 +8694,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               },
               "text/json": {
@@ -8732,7 +8751,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               }
             }
@@ -9286,7 +9306,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               },
               "application/json": {
@@ -9342,7 +9363,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               },
               "text/json": {
@@ -9398,7 +9420,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               }
             }
@@ -9922,7 +9945,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               },
               "application/json": {
@@ -9978,7 +10002,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               },
               "text/json": {
@@ -10034,7 +10059,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               }
             }
@@ -10232,7 +10258,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               },
               "application/json": {
@@ -10288,7 +10315,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               },
               "text/json": {
@@ -10344,7 +10372,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               }
             }
@@ -10651,7 +10680,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               },
               "application/json": {
@@ -10707,7 +10737,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               },
               "text/json": {
@@ -10763,7 +10794,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               }
             }
@@ -10949,7 +10981,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               },
               "application/json": {
@@ -11005,7 +11038,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               },
               "text/json": {
@@ -11061,7 +11095,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               }
             }
@@ -11243,7 +11278,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               },
               "application/json": {
@@ -11299,7 +11335,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               },
               "text/json": {
@@ -11355,7 +11392,8 @@
                   "useOfProceeds": [],
                   "receipts": [],
                   "refundPayments": [],
-                  "transferees": []
+                  "transferees": [],
+                  "defaulters": []
                 }
               }
             }
@@ -267179,6 +267217,23 @@
             "description": "For a Transfer event, each transferee the booking gives a line: the line, and the investment account it is opened under. On a dry run, the account and line the booking would create; on a booking, what it created. Empty on every other event.",
             "nullable": true
           },
+          "defaultedEventId": {
+            "$ref": "#/components/schemas/ResourceId"
+          },
+          "defaulters": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AllocationEventDefaulter"
+            },
+            "description": "For a Default event, the commitment lines that defaulted on the call, each named once, with the amount it defaulted on or none for its whole outstanding on the call. Several defaulters on one call go in one Default. Each line that the call called and that does not default is overcalled for the shortfall pro rata to its commitment, held at its uncalled commitment and at the map's defaultOvercallCapPct; excused lines and lines with a zero share on the call take none.",
+            "nullable": true
+          },
+          "uncoveredShortfall": {
+            "type": "number",
+            "description": "For a Default event, the part of the shortfall that no line could be overcalled for, which stays with the defaulters. Zero when the overcall covers the shortfall; the whole shortfall when every line on the call defaults.",
+            "format": "double",
+            "nullable": true
+          },
           "links": {
             "type": "array",
             "items": {
@@ -267391,6 +267446,58 @@
         },
         "additionalProperties": false,
         "description": "The details of a DealFunding Allocation Event: the deal the vehicle funds, where the money came from and which\r\ninvestor records are excused from it."
+      },
+      "AllocationEventDefaulter": {
+        "type": "object",
+        "properties": {
+          "commitmentLineId": {
+            "type": "string",
+            "description": "The commitment line that defaulted. It must have been called on the defaulted call, have something outstanding on it, and not be defaulted on it already.",
+            "nullable": true
+          },
+          "amount": {
+            "type": "number",
+            "description": "The amount the line defaulted on, in the call currency: above zero and at most what the line still owes on the call. Absent means its whole outstanding.",
+            "format": "double",
+            "nullable": true
+          },
+          "investorRecordId": {
+            "type": "string",
+            "description": "The investor record that holds the line, as the call shared it.",
+            "nullable": true
+          },
+          "defaultedAmount": {
+            "type": "number",
+            "description": "What moved to the defaulted state on the call's receivables: still owed by the investor, but no longer counted as capital the fund expects.",
+            "format": "double",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false,
+        "description": "One line that defaulted on the call a Default names: what the request asked for and what moved to the defaulted state."
+      },
+      "AllocationEventDefaulterRequest": {
+        "required": [
+          "commitmentLineId"
+        ],
+        "type": "object",
+        "properties": {
+          "commitmentLineId": {
+            "maxLength": 64,
+            "minLength": 1,
+            "pattern": "^[a-zA-Z0-9\\-_]+$",
+            "type": "string",
+            "description": "The commitment line that defaulted. It must have been called on the defaulted call, have something outstanding on it, and not be defaulted on it already."
+          },
+          "amount": {
+            "type": "number",
+            "description": "The amount the line defaulted on, in the call currency: above zero and at most what the line still owes on the call. Absent means its whole outstanding.",
+            "format": "double",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false,
+        "description": "One line that defaulted on the call a Default names, as a request names it."
       },
       "AllocationEventEqualisation": {
         "required": [
@@ -268295,6 +268402,17 @@
             "type": "string",
             "description": "The date the postings settle. Defaults to the event date.",
             "format": "date-time",
+            "nullable": true
+          },
+          "defaultedEventId": {
+            "$ref": "#/components/schemas/ResourceId"
+          },
+          "defaulters": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AllocationEventDefaulterRequest"
+            },
+            "description": "For a Default event, the commitment lines that defaulted on the call, each named once, with the amount it defaulted on or none for its whole outstanding on the call. Several defaulters on one call go in one Default. Each line that the call called and that does not default is overcalled for the shortfall pro rata to its commitment, held at its uncalled commitment and at the map's defaultOvercallCapPct; excused lines and lines with a zero share on the call take none.",
             "nullable": true
           }
         },
@@ -269658,6 +269776,11 @@
           "refundPayable": {
             "type": "number",
             "description": "What the fund still owes the investor record back: receipts beyond what it owed, less the refunds paid out. Zero once the event is reversed, when the reversal's own refund takes over.",
+            "format": "double"
+          },
+          "defaulted": {
+            "type": "number",
+            "description": "What a booked Default on the call moved to the defaulted state: still owed by the investor record, but no longer counted in outstanding as capital the fund expects. The general ledger does not move.",
             "format": "double"
           }
         },

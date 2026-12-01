@@ -81,6 +81,8 @@ export * from './allocationEventBookingError';
 export * from './allocationEventBookingWarning';
 export * from './allocationEventComponent';
 export * from './allocationEventDealFunding';
+export * from './allocationEventDefaulter';
+export * from './allocationEventDefaulterRequest';
 export * from './allocationEventEqualisation';
 export * from './allocationEventEqualisationFeeCatchUp';
 export * from './allocationEventEqualisationMark';
@@ -2644,6 +2646,8 @@ import { AllocationEventBookingError } from './allocationEventBookingError';
 import { AllocationEventBookingWarning } from './allocationEventBookingWarning';
 import { AllocationEventComponent } from './allocationEventComponent';
 import { AllocationEventDealFunding } from './allocationEventDealFunding';
+import { AllocationEventDefaulter } from './allocationEventDefaulter';
+import { AllocationEventDefaulterRequest } from './allocationEventDefaulterRequest';
 import { AllocationEventEqualisation } from './allocationEventEqualisation';
 import { AllocationEventEqualisationFeeCatchUp } from './allocationEventEqualisationFeeCatchUp';
 import { AllocationEventEqualisationMark } from './allocationEventEqualisationMark';
@@ -6067,6 +6071,8 @@ let typeMap: {[index: string]: any} = {
     "AllocationEventBookingWarning": AllocationEventBookingWarning,
     "AllocationEventComponent": AllocationEventComponent,
     "AllocationEventDealFunding": AllocationEventDealFunding,
+    "AllocationEventDefaulter": AllocationEventDefaulter,
+    "AllocationEventDefaulterRequest": AllocationEventDefaulterRequest,
     "AllocationEventEqualisation": AllocationEventEqualisation,
     "AllocationEventEqualisationFeeCatchUp": AllocationEventEqualisationFeeCatchUp,
     "AllocationEventEqualisationMark": AllocationEventEqualisationMark,
