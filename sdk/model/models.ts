@@ -207,6 +207,7 @@ export * from './batchUpsertPortfolioTransactionsResponse';
 export * from './batchUpsertPropertyDefinitionPropertiesResponse';
 export * from './batchUpsertRelationalDatasetsResponse';
 export * from './batchUpsertTransactionSettlementInstructionResponse';
+export * from './batchUpsertWithholdingTaxClaimDeadlinesResponse';
 export * from './batchUpsertWithholdingTaxDeMinimisCutOffsResponse';
 export * from './batchUpsertWithholdingTaxRatesResponse';
 export * from './block';
@@ -278,6 +279,7 @@ export * from './bucketSetShareClassDetails';
 export * from './bucketedCashFlowRequest';
 export * from './bucketedCashFlowResponse';
 export * from './bucketingSchedule';
+export * from './buildTransactionsForPortfoliosRequest';
 export * from './calculateOrderDatesRequest';
 export * from './calculateOrderDatesResponse';
 export * from './calculationInfo';
@@ -350,6 +352,8 @@ export * from './cashInterest';
 export * from './cashLadderRecord';
 export * from './cashOfferConstituent';
 export * from './cashOfferElection';
+export * from './cashOnAccountEvent';
+export * from './cashOnAccountEventAllOf';
 export * from './cashPerpetual';
 export * from './cashPerpetualAllOf';
 export * from './categorySettlementStatus';
@@ -394,6 +398,8 @@ export * from './cleardownModuleResponse';
 export * from './cleardownModuleRule';
 export * from './cleardownModuleRulesUpdatedResponse';
 export * from './client';
+export * from './closeComplianceBreachesV3Request';
+export * from './closeComplianceBreachesV3Response';
 export * from './closeEvent';
 export * from './closeEventAllOf';
 export * from './closePeriodDiaryEntryRequest';
@@ -409,6 +415,7 @@ export * from './collateralAllocationOverride';
 export * from './collateralFundingTerms';
 export * from './collateralInstrument';
 export * from './collateralOptimisationTerms';
+export * from './collateralSubstitution';
 export * from './collateralSubstitutionConstituent';
 export * from './commodityCalendarSchedule';
 export * from './commodityCalendarScheduleAllOf';
@@ -434,6 +441,8 @@ export * from './complexMarketDataActivityAdjustment';
 export * from './complexMarketDataActivityAdjustmentAllOf';
 export * from './complexMarketDataActivityAllOf';
 export * from './complexMarketDataId';
+export * from './complianceBreachV3Response';
+export * from './complianceBreachV3RunResponse';
 export * from './complianceBreachedOrderInfo';
 export * from './complianceBreakdownGroupCounts';
 export * from './complianceComparison';
@@ -473,6 +482,12 @@ export * from './complianceRuleV3RuleResult';
 export * from './complianceRunConfiguration';
 export * from './complianceRunInfo';
 export * from './complianceRunInfoV2';
+export * from './complianceRunV3Info';
+export * from './complianceRunV3MissingDataItem';
+export * from './complianceRunV3PortfolioGroupResult';
+export * from './complianceRunV3PortfolioOutcome';
+export * from './complianceRunV3PortfolioResultInfo';
+export * from './complianceRunV3PortfolioRuleResult';
 export * from './complianceRunV3Response';
 export * from './complianceStep';
 export * from './complianceStepRequest';
@@ -579,6 +594,7 @@ export * from './createTransferRequest';
 export * from './createTransferResponse';
 export * from './createUnitDefinition';
 export * from './createValuationPointRequest';
+export * from './createWithholdingTaxClaimDeadlineDatasetRequest';
 export * from './createWithholdingTaxDataset';
 export * from './createWithholdingTaxDatasetDefinitionsRequest';
 export * from './createWithholdingTaxDeMinimisCutOffDatasetRequest';
@@ -674,6 +690,7 @@ export * from './deleteRelationshipRequest';
 export * from './deleteTransferAgencyOrderRequest';
 export * from './deleteTransferAgencyOrderResult';
 export * from './deleteTransferAgencyOrdersResponse';
+export * from './deleteWithholdingTaxClaimDeadlineRequest';
 export * from './deleteWithholdingTaxDeMinimisCutOffRequest';
 export * from './deleteWithholdingTaxRateRequest';
 export * from './deletedEntityResponse';
@@ -882,6 +899,8 @@ export * from './forwardRateAgreement';
 export * from './forwardRateAgreementAllOf';
 export * from './fractionalUnitsTrueUpConfiguration';
 export * from './fromRecipe';
+export * from './fullCallEvent';
+export * from './fullCallEventAllOf';
 export * from './fund';
 export * from './fundA2BDataRecord';
 export * from './fundA2BMovementRecord';
@@ -1321,6 +1340,8 @@ export * from './navSettlementConfigurationCategory';
 export * from './navType';
 export * from './navTypeCatchUp';
 export * from './navTypeDefinition';
+export * from './navTypeFallback';
+export * from './navTypeHoldingsRequest';
 export * from './navTypeSelection';
 export * from './nettingRecommendation';
 export * from './newInstrument';
@@ -1414,9 +1435,13 @@ export * from './pagedResourceListOfCleardownModuleResponse';
 export * from './pagedResourceListOfCleardownModuleRule';
 export * from './pagedResourceListOfClosedPeriod';
 export * from './pagedResourceListOfCollateralAgreement';
+export * from './pagedResourceListOfCollateralSubstitution';
+export * from './pagedResourceListOfComplianceBreachV3Response';
 export * from './pagedResourceListOfComplianceRuleResponse';
 export * from './pagedResourceListOfComplianceRuleV3Response';
 export * from './pagedResourceListOfComplianceRunInfoV2';
+export * from './pagedResourceListOfComplianceRunV3Info';
+export * from './pagedResourceListOfComplianceRunV3PortfolioResultInfo';
 export * from './pagedResourceListOfComplianceTemplate';
 export * from './pagedResourceListOfCorporateActionSource';
 export * from './pagedResourceListOfCurrencyGroupResponse';
@@ -1507,6 +1532,8 @@ export * from './pagedResourceListOfWorkspace';
 export * from './pagedResourceListOfWorkspaceItem';
 export * from './pariPassuEvent';
 export * from './pariPassuEventAllOf';
+export * from './partialCallEvent';
+export * from './partialCallEventAllOf';
 export * from './partialClosureConstituent';
 export * from './partialDefeasanceEvent';
 export * from './partialDefeasanceEventAllOf';
@@ -1665,6 +1692,11 @@ export * from './priorityIssueEvent';
 export * from './priorityIssueEventAllOf';
 export * from './processedCommand';
 export * from './processingGroup';
+export * from './processingGroupExtraNavPoint';
+export * from './processingGroupMemberOverride';
+export * from './processingGroupNavPoint';
+export * from './processingGroupNavPointMember';
+export * from './processingGroupNavPoints';
 export * from './processingGroupNextScheduledDetails';
 export * from './processingGroupRequest';
 export * from './processingGroupSchedule';
@@ -2063,6 +2095,10 @@ export * from './seriesDefinitionRequest';
 export * from './seriesIdentifierField';
 export * from './serviceApiEndpoints';
 export * from './setAmortisationRulesRequest';
+export * from './setExternalDealingEstimatesCompletenessRequest';
+export * from './setExternalDealingEstimatesCompletenessResponse';
+export * from './setHoldingsForNavTypesRequest';
+export * from './setHoldingsForNavTypesResponse';
 export * from './setLegalEntityIdentifiersRequest';
 export * from './setLegalEntityPropertiesRequest';
 export * from './setPersonIdentifiersRequest';
@@ -2449,6 +2485,7 @@ export * from './upsertTranslationScriptRequest';
 export * from './upsertValuationAddressKeyTemplateRequest';
 export * from './upsertValuationPointRequest';
 export * from './upsertVirtualTransactionOverrideResponse';
+export * from './upsertWithholdingTaxClaimDeadlineRequest';
 export * from './upsertWithholdingTaxConfigurationRequest';
 export * from './upsertWithholdingTaxDeMinimisCutOffRequest';
 export * from './upsertWithholdingTaxRateRequest';
@@ -2522,6 +2559,7 @@ export * from './wholeLoanFacilityAllOf';
 export * from './whtParameters';
 export * from './withholdingTaxAlternativeMatch';
 export * from './withholdingTaxClaim';
+export * from './withholdingTaxClaimDeadline';
 export * from './withholdingTaxConfiguration';
 export * from './withholdingTaxDataset';
 export * from './withholdingTaxDatasetDefinitions';
@@ -2772,6 +2810,7 @@ import { BatchUpsertPortfolioTransactionsResponse } from './batchUpsertPortfolio
 import { BatchUpsertPropertyDefinitionPropertiesResponse } from './batchUpsertPropertyDefinitionPropertiesResponse';
 import { BatchUpsertRelationalDatasetsResponse } from './batchUpsertRelationalDatasetsResponse';
 import { BatchUpsertTransactionSettlementInstructionResponse } from './batchUpsertTransactionSettlementInstructionResponse';
+import { BatchUpsertWithholdingTaxClaimDeadlinesResponse } from './batchUpsertWithholdingTaxClaimDeadlinesResponse';
 import { BatchUpsertWithholdingTaxDeMinimisCutOffsResponse } from './batchUpsertWithholdingTaxDeMinimisCutOffsResponse';
 import { BatchUpsertWithholdingTaxRatesResponse } from './batchUpsertWithholdingTaxRatesResponse';
 import { Block } from './block';
@@ -2843,6 +2882,7 @@ import { BucketSetShareClassDetails } from './bucketSetShareClassDetails';
 import { BucketedCashFlowRequest } from './bucketedCashFlowRequest';
 import { BucketedCashFlowResponse } from './bucketedCashFlowResponse';
 import { BucketingSchedule } from './bucketingSchedule';
+import { BuildTransactionsForPortfoliosRequest } from './buildTransactionsForPortfoliosRequest';
 import { CalculateOrderDatesRequest } from './calculateOrderDatesRequest';
 import { CalculateOrderDatesResponse } from './calculateOrderDatesResponse';
 import { CalculationInfo } from './calculationInfo';
@@ -2915,6 +2955,8 @@ import { CashInterest } from './cashInterest';
 import { CashLadderRecord } from './cashLadderRecord';
 import { CashOfferConstituent } from './cashOfferConstituent';
 import { CashOfferElection } from './cashOfferElection';
+import { CashOnAccountEvent } from './cashOnAccountEvent';
+import { CashOnAccountEventAllOf } from './cashOnAccountEventAllOf';
 import { CashPerpetual } from './cashPerpetual';
 import { CashPerpetualAllOf } from './cashPerpetualAllOf';
 import { CategorySettlementStatus } from './categorySettlementStatus';
@@ -2959,6 +3001,8 @@ import { CleardownModuleResponse } from './cleardownModuleResponse';
 import { CleardownModuleRule } from './cleardownModuleRule';
 import { CleardownModuleRulesUpdatedResponse } from './cleardownModuleRulesUpdatedResponse';
 import { Client } from './client';
+import { CloseComplianceBreachesV3Request } from './closeComplianceBreachesV3Request';
+import { CloseComplianceBreachesV3Response } from './closeComplianceBreachesV3Response';
 import { CloseEvent } from './closeEvent';
 import { CloseEventAllOf } from './closeEventAllOf';
 import { ClosePeriodDiaryEntryRequest } from './closePeriodDiaryEntryRequest';
@@ -2974,6 +3018,7 @@ import { CollateralAllocationOverride } from './collateralAllocationOverride';
 import { CollateralFundingTerms } from './collateralFundingTerms';
 import { CollateralInstrument } from './collateralInstrument';
 import { CollateralOptimisationTerms } from './collateralOptimisationTerms';
+import { CollateralSubstitution } from './collateralSubstitution';
 import { CollateralSubstitutionConstituent } from './collateralSubstitutionConstituent';
 import { CommodityCalendarSchedule } from './commodityCalendarSchedule';
 import { CommodityCalendarScheduleAllOf } from './commodityCalendarScheduleAllOf';
@@ -2999,6 +3044,8 @@ import { ComplexMarketDataActivityAdjustment } from './complexMarketDataActivity
 import { ComplexMarketDataActivityAdjustmentAllOf } from './complexMarketDataActivityAdjustmentAllOf';
 import { ComplexMarketDataActivityAllOf } from './complexMarketDataActivityAllOf';
 import { ComplexMarketDataId } from './complexMarketDataId';
+import { ComplianceBreachV3Response } from './complianceBreachV3Response';
+import { ComplianceBreachV3RunResponse } from './complianceBreachV3RunResponse';
 import { ComplianceBreachedOrderInfo } from './complianceBreachedOrderInfo';
 import { ComplianceBreakdownGroupCounts } from './complianceBreakdownGroupCounts';
 import { ComplianceComparison } from './complianceComparison';
@@ -3038,6 +3085,12 @@ import { ComplianceRuleV3RuleResult } from './complianceRuleV3RuleResult';
 import { ComplianceRunConfiguration } from './complianceRunConfiguration';
 import { ComplianceRunInfo } from './complianceRunInfo';
 import { ComplianceRunInfoV2 } from './complianceRunInfoV2';
+import { ComplianceRunV3Info } from './complianceRunV3Info';
+import { ComplianceRunV3MissingDataItem } from './complianceRunV3MissingDataItem';
+import { ComplianceRunV3PortfolioGroupResult } from './complianceRunV3PortfolioGroupResult';
+import { ComplianceRunV3PortfolioOutcome } from './complianceRunV3PortfolioOutcome';
+import { ComplianceRunV3PortfolioResultInfo } from './complianceRunV3PortfolioResultInfo';
+import { ComplianceRunV3PortfolioRuleResult } from './complianceRunV3PortfolioRuleResult';
 import { ComplianceRunV3Response } from './complianceRunV3Response';
 import { ComplianceStep } from './complianceStep';
 import { ComplianceStepRequest } from './complianceStepRequest';
@@ -3144,6 +3197,7 @@ import { CreateTransferRequest } from './createTransferRequest';
 import { CreateTransferResponse } from './createTransferResponse';
 import { CreateUnitDefinition } from './createUnitDefinition';
 import { CreateValuationPointRequest } from './createValuationPointRequest';
+import { CreateWithholdingTaxClaimDeadlineDatasetRequest } from './createWithholdingTaxClaimDeadlineDatasetRequest';
 import { CreateWithholdingTaxDataset } from './createWithholdingTaxDataset';
 import { CreateWithholdingTaxDatasetDefinitionsRequest } from './createWithholdingTaxDatasetDefinitionsRequest';
 import { CreateWithholdingTaxDeMinimisCutOffDatasetRequest } from './createWithholdingTaxDeMinimisCutOffDatasetRequest';
@@ -3239,6 +3293,7 @@ import { DeleteRelationshipRequest } from './deleteRelationshipRequest';
 import { DeleteTransferAgencyOrderRequest } from './deleteTransferAgencyOrderRequest';
 import { DeleteTransferAgencyOrderResult } from './deleteTransferAgencyOrderResult';
 import { DeleteTransferAgencyOrdersResponse } from './deleteTransferAgencyOrdersResponse';
+import { DeleteWithholdingTaxClaimDeadlineRequest } from './deleteWithholdingTaxClaimDeadlineRequest';
 import { DeleteWithholdingTaxDeMinimisCutOffRequest } from './deleteWithholdingTaxDeMinimisCutOffRequest';
 import { DeleteWithholdingTaxRateRequest } from './deleteWithholdingTaxRateRequest';
 import { DeletedEntityResponse } from './deletedEntityResponse';
@@ -3447,6 +3502,8 @@ import { ForwardRateAgreement } from './forwardRateAgreement';
 import { ForwardRateAgreementAllOf } from './forwardRateAgreementAllOf';
 import { FractionalUnitsTrueUpConfiguration } from './fractionalUnitsTrueUpConfiguration';
 import { FromRecipe } from './fromRecipe';
+import { FullCallEvent } from './fullCallEvent';
+import { FullCallEventAllOf } from './fullCallEventAllOf';
 import { Fund } from './fund';
 import { FundA2BDataRecord } from './fundA2BDataRecord';
 import { FundA2BMovementRecord } from './fundA2BMovementRecord';
@@ -3886,6 +3943,8 @@ import { NavSettlementConfigurationCategory } from './navSettlementConfiguration
 import { NavType } from './navType';
 import { NavTypeCatchUp } from './navTypeCatchUp';
 import { NavTypeDefinition } from './navTypeDefinition';
+import { NavTypeFallback } from './navTypeFallback';
+import { NavTypeHoldingsRequest } from './navTypeHoldingsRequest';
 import { NavTypeSelection } from './navTypeSelection';
 import { NettingRecommendation } from './nettingRecommendation';
 import { NewInstrument } from './newInstrument';
@@ -3979,9 +4038,13 @@ import { PagedResourceListOfCleardownModuleResponse } from './pagedResourceListO
 import { PagedResourceListOfCleardownModuleRule } from './pagedResourceListOfCleardownModuleRule';
 import { PagedResourceListOfClosedPeriod } from './pagedResourceListOfClosedPeriod';
 import { PagedResourceListOfCollateralAgreement } from './pagedResourceListOfCollateralAgreement';
+import { PagedResourceListOfCollateralSubstitution } from './pagedResourceListOfCollateralSubstitution';
+import { PagedResourceListOfComplianceBreachV3Response } from './pagedResourceListOfComplianceBreachV3Response';
 import { PagedResourceListOfComplianceRuleResponse } from './pagedResourceListOfComplianceRuleResponse';
 import { PagedResourceListOfComplianceRuleV3Response } from './pagedResourceListOfComplianceRuleV3Response';
 import { PagedResourceListOfComplianceRunInfoV2 } from './pagedResourceListOfComplianceRunInfoV2';
+import { PagedResourceListOfComplianceRunV3Info } from './pagedResourceListOfComplianceRunV3Info';
+import { PagedResourceListOfComplianceRunV3PortfolioResultInfo } from './pagedResourceListOfComplianceRunV3PortfolioResultInfo';
 import { PagedResourceListOfComplianceTemplate } from './pagedResourceListOfComplianceTemplate';
 import { PagedResourceListOfCorporateActionSource } from './pagedResourceListOfCorporateActionSource';
 import { PagedResourceListOfCurrencyGroupResponse } from './pagedResourceListOfCurrencyGroupResponse';
@@ -4072,6 +4135,8 @@ import { PagedResourceListOfWorkspace } from './pagedResourceListOfWorkspace';
 import { PagedResourceListOfWorkspaceItem } from './pagedResourceListOfWorkspaceItem';
 import { PariPassuEvent } from './pariPassuEvent';
 import { PariPassuEventAllOf } from './pariPassuEventAllOf';
+import { PartialCallEvent } from './partialCallEvent';
+import { PartialCallEventAllOf } from './partialCallEventAllOf';
 import { PartialClosureConstituent } from './partialClosureConstituent';
 import { PartialDefeasanceEvent } from './partialDefeasanceEvent';
 import { PartialDefeasanceEventAllOf } from './partialDefeasanceEventAllOf';
@@ -4230,6 +4295,11 @@ import { PriorityIssueEvent } from './priorityIssueEvent';
 import { PriorityIssueEventAllOf } from './priorityIssueEventAllOf';
 import { ProcessedCommand } from './processedCommand';
 import { ProcessingGroup } from './processingGroup';
+import { ProcessingGroupExtraNavPoint } from './processingGroupExtraNavPoint';
+import { ProcessingGroupMemberOverride } from './processingGroupMemberOverride';
+import { ProcessingGroupNavPoint } from './processingGroupNavPoint';
+import { ProcessingGroupNavPointMember } from './processingGroupNavPointMember';
+import { ProcessingGroupNavPoints } from './processingGroupNavPoints';
 import { ProcessingGroupNextScheduledDetails } from './processingGroupNextScheduledDetails';
 import { ProcessingGroupRequest } from './processingGroupRequest';
 import { ProcessingGroupSchedule } from './processingGroupSchedule';
@@ -4628,6 +4698,10 @@ import { SeriesDefinitionRequest } from './seriesDefinitionRequest';
 import { SeriesIdentifierField } from './seriesIdentifierField';
 import { ServiceApiEndpoints } from './serviceApiEndpoints';
 import { SetAmortisationRulesRequest } from './setAmortisationRulesRequest';
+import { SetExternalDealingEstimatesCompletenessRequest } from './setExternalDealingEstimatesCompletenessRequest';
+import { SetExternalDealingEstimatesCompletenessResponse } from './setExternalDealingEstimatesCompletenessResponse';
+import { SetHoldingsForNavTypesRequest } from './setHoldingsForNavTypesRequest';
+import { SetHoldingsForNavTypesResponse } from './setHoldingsForNavTypesResponse';
 import { SetLegalEntityIdentifiersRequest } from './setLegalEntityIdentifiersRequest';
 import { SetLegalEntityPropertiesRequest } from './setLegalEntityPropertiesRequest';
 import { SetPersonIdentifiersRequest } from './setPersonIdentifiersRequest';
@@ -5014,6 +5088,7 @@ import { UpsertTranslationScriptRequest } from './upsertTranslationScriptRequest
 import { UpsertValuationAddressKeyTemplateRequest } from './upsertValuationAddressKeyTemplateRequest';
 import { UpsertValuationPointRequest } from './upsertValuationPointRequest';
 import { UpsertVirtualTransactionOverrideResponse } from './upsertVirtualTransactionOverrideResponse';
+import { UpsertWithholdingTaxClaimDeadlineRequest } from './upsertWithholdingTaxClaimDeadlineRequest';
 import { UpsertWithholdingTaxConfigurationRequest } from './upsertWithholdingTaxConfigurationRequest';
 import { UpsertWithholdingTaxDeMinimisCutOffRequest } from './upsertWithholdingTaxDeMinimisCutOffRequest';
 import { UpsertWithholdingTaxRateRequest } from './upsertWithholdingTaxRateRequest';
@@ -5087,6 +5162,7 @@ import { WholeLoanFacilityAllOf } from './wholeLoanFacilityAllOf';
 import { WhtParameters } from './whtParameters';
 import { WithholdingTaxAlternativeMatch } from './withholdingTaxAlternativeMatch';
 import { WithholdingTaxClaim } from './withholdingTaxClaim';
+import { WithholdingTaxClaimDeadline } from './withholdingTaxClaimDeadline';
 import { WithholdingTaxConfiguration } from './withholdingTaxConfiguration';
 import { WithholdingTaxDataset } from './withholdingTaxDataset';
 import { WithholdingTaxDatasetDefinitions } from './withholdingTaxDatasetDefinitions';
@@ -5243,6 +5319,8 @@ let enumsMap: {[index: string]: any} = {
         "CashFlowValueAllOf.ResultValueTypeEnum": CashFlowValueAllOf.ResultValueTypeEnum,
         "CashFlowValueSet.ResultValueTypeEnum": CashFlowValueSet.ResultValueTypeEnum,
         "CashFlowValueSetAllOf.ResultValueTypeEnum": CashFlowValueSetAllOf.ResultValueTypeEnum,
+        "CashOnAccountEvent.InstrumentEventTypeEnum": CashOnAccountEvent.InstrumentEventTypeEnum,
+        "CashOnAccountEventAllOf.InstrumentEventTypeEnum": CashOnAccountEventAllOf.InstrumentEventTypeEnum,
         "CashPerpetual.InstrumentTypeEnum": CashPerpetual.InstrumentTypeEnum,
         "CashPerpetualAllOf.InstrumentTypeEnum": CashPerpetualAllOf.InstrumentTypeEnum,
         "CdsCreditEvent.InstrumentEventTypeEnum": CdsCreditEvent.InstrumentEventTypeEnum,
@@ -5427,8 +5505,10 @@ let enumsMap: {[index: string]: any} = {
         "FilterStep.ComplianceStepTypeEnum": FilterStep.ComplianceStepTypeEnum,
         "FilterStepRequest.ComplianceStepTypeRequestEnum": FilterStepRequest.ComplianceStepTypeRequestEnum,
         "FilteredFundIdList.NavTypeSelectionEnum": FilteredFundIdList.NavTypeSelectionEnum,
+        "FilteredFundIdList.NavTypeFallbackEnum": FilteredFundIdList.NavTypeFallbackEnum,
         "FilteredFundIdList.ReferenceListTypeEnum": FilteredFundIdList.ReferenceListTypeEnum,
         "FilteredFundIdListAllOf.NavTypeSelectionEnum": FilteredFundIdListAllOf.NavTypeSelectionEnum,
+        "FilteredFundIdListAllOf.NavTypeFallbackEnum": FilteredFundIdListAllOf.NavTypeFallbackEnum,
         "FilteredFundIdListAllOf.ReferenceListTypeEnum": FilteredFundIdListAllOf.ReferenceListTypeEnum,
         "FilteredPortfolioIdList.ReferenceListTypeEnum": FilteredPortfolioIdList.ReferenceListTypeEnum,
         "FilteredPortfolioIdListAllOf.ReferenceListTypeEnum": FilteredPortfolioIdListAllOf.ReferenceListTypeEnum,
@@ -5466,6 +5546,8 @@ let enumsMap: {[index: string]: any} = {
         "FloatingLegAllOf.InstrumentTypeEnum": FloatingLegAllOf.InstrumentTypeEnum,
         "ForwardRateAgreement.InstrumentTypeEnum": ForwardRateAgreement.InstrumentTypeEnum,
         "ForwardRateAgreementAllOf.InstrumentTypeEnum": ForwardRateAgreementAllOf.InstrumentTypeEnum,
+        "FullCallEvent.InstrumentEventTypeEnum": FullCallEvent.InstrumentEventTypeEnum,
+        "FullCallEventAllOf.InstrumentEventTypeEnum": FullCallEventAllOf.InstrumentEventTypeEnum,
         "FundBookmark.EntryTypeEnum": FundBookmark.EntryTypeEnum,
         "FundBookmark.FundCalendarEntriesTypeEnum": FundBookmark.FundCalendarEntriesTypeEnum,
         "FundBookmarkAllOf.EntryTypeEnum": FundBookmarkAllOf.EntryTypeEnum,
@@ -5480,7 +5562,9 @@ let enumsMap: {[index: string]: any} = {
         "FundEstimateValuationPoint.FundCalendarEntriesTypeEnum": FundEstimateValuationPoint.FundCalendarEntriesTypeEnum,
         "FundEstimateValuationPointAllOf.EntryTypeEnum": FundEstimateValuationPointAllOf.EntryTypeEnum,
         "FundEstimateValuationPointAllOf.FundCalendarEntriesTypeEnum": FundEstimateValuationPointAllOf.FundCalendarEntriesTypeEnum,
+        "FundIdList.NavTypeFallbackEnum": FundIdList.NavTypeFallbackEnum,
         "FundIdList.ReferenceListTypeEnum": FundIdList.ReferenceListTypeEnum,
+        "FundIdListAllOf.NavTypeFallbackEnum": FundIdListAllOf.NavTypeFallbackEnum,
         "FundIdListAllOf.ReferenceListTypeEnum": FundIdListAllOf.ReferenceListTypeEnum,
         "FundShareClass.InstrumentTypeEnum": FundShareClass.InstrumentTypeEnum,
         "FundShareClassAllOf.InstrumentTypeEnum": FundShareClassAllOf.InstrumentTypeEnum,
@@ -5687,6 +5771,7 @@ let enumsMap: {[index: string]: any} = {
         "NavActivityAdjustmentType": NavActivityAdjustmentType,
         "NavReportEvent.InstrumentEventTypeEnum": NavReportEvent.InstrumentEventTypeEnum,
         "NavReportEventAllOf.InstrumentEventTypeEnum": NavReportEventAllOf.InstrumentEventTypeEnum,
+        "NavTypeFallback": NavTypeFallback,
         "NavTypeSelection": NavTypeSelection,
         "NumericComparisonType": NumericComparisonType,
         "OddLotSalePurchaseEvent.InstrumentEventTypeEnum": OddLotSalePurchaseEvent.InstrumentEventTypeEnum,
@@ -5712,6 +5797,8 @@ let enumsMap: {[index: string]: any} = {
         "OutputTransaction.TransactionStatusEnum": OutputTransaction.TransactionStatusEnum,
         "PariPassuEvent.InstrumentEventTypeEnum": PariPassuEvent.InstrumentEventTypeEnum,
         "PariPassuEventAllOf.InstrumentEventTypeEnum": PariPassuEventAllOf.InstrumentEventTypeEnum,
+        "PartialCallEvent.InstrumentEventTypeEnum": PartialCallEvent.InstrumentEventTypeEnum,
+        "PartialCallEventAllOf.InstrumentEventTypeEnum": PartialCallEventAllOf.InstrumentEventTypeEnum,
         "PartialDefeasanceEvent.InstrumentEventTypeEnum": PartialDefeasanceEvent.InstrumentEventTypeEnum,
         "PartialDefeasanceEventAllOf.InstrumentEventTypeEnum": PartialDefeasanceEventAllOf.InstrumentEventTypeEnum,
         "PartialRedemptionWithoutReductionOfNominalValueEvent.InstrumentEventTypeEnum": PartialRedemptionWithoutReductionOfNominalValueEvent.InstrumentEventTypeEnum,
@@ -6195,6 +6282,7 @@ let typeMap: {[index: string]: any} = {
     "BatchUpsertPropertyDefinitionPropertiesResponse": BatchUpsertPropertyDefinitionPropertiesResponse,
     "BatchUpsertRelationalDatasetsResponse": BatchUpsertRelationalDatasetsResponse,
     "BatchUpsertTransactionSettlementInstructionResponse": BatchUpsertTransactionSettlementInstructionResponse,
+    "BatchUpsertWithholdingTaxClaimDeadlinesResponse": BatchUpsertWithholdingTaxClaimDeadlinesResponse,
     "BatchUpsertWithholdingTaxDeMinimisCutOffsResponse": BatchUpsertWithholdingTaxDeMinimisCutOffsResponse,
     "BatchUpsertWithholdingTaxRatesResponse": BatchUpsertWithholdingTaxRatesResponse,
     "Block": Block,
@@ -6266,6 +6354,7 @@ let typeMap: {[index: string]: any} = {
     "BucketedCashFlowRequest": BucketedCashFlowRequest,
     "BucketedCashFlowResponse": BucketedCashFlowResponse,
     "BucketingSchedule": BucketingSchedule,
+    "BuildTransactionsForPortfoliosRequest": BuildTransactionsForPortfoliosRequest,
     "CalculateOrderDatesRequest": CalculateOrderDatesRequest,
     "CalculateOrderDatesResponse": CalculateOrderDatesResponse,
     "CalculationInfo": CalculationInfo,
@@ -6338,6 +6427,8 @@ let typeMap: {[index: string]: any} = {
     "CashLadderRecord": CashLadderRecord,
     "CashOfferConstituent": CashOfferConstituent,
     "CashOfferElection": CashOfferElection,
+    "CashOnAccountEvent": CashOnAccountEvent,
+    "CashOnAccountEventAllOf": CashOnAccountEventAllOf,
     "CashPerpetual": CashPerpetual,
     "CashPerpetualAllOf": CashPerpetualAllOf,
     "CategorySettlementStatus": CategorySettlementStatus,
@@ -6381,6 +6472,8 @@ let typeMap: {[index: string]: any} = {
     "CleardownModuleRule": CleardownModuleRule,
     "CleardownModuleRulesUpdatedResponse": CleardownModuleRulesUpdatedResponse,
     "Client": Client,
+    "CloseComplianceBreachesV3Request": CloseComplianceBreachesV3Request,
+    "CloseComplianceBreachesV3Response": CloseComplianceBreachesV3Response,
     "CloseEvent": CloseEvent,
     "CloseEventAllOf": CloseEventAllOf,
     "ClosePeriodDiaryEntryRequest": ClosePeriodDiaryEntryRequest,
@@ -6396,6 +6489,7 @@ let typeMap: {[index: string]: any} = {
     "CollateralFundingTerms": CollateralFundingTerms,
     "CollateralInstrument": CollateralInstrument,
     "CollateralOptimisationTerms": CollateralOptimisationTerms,
+    "CollateralSubstitution": CollateralSubstitution,
     "CollateralSubstitutionConstituent": CollateralSubstitutionConstituent,
     "CommodityCalendarSchedule": CommodityCalendarSchedule,
     "CommodityCalendarScheduleAllOf": CommodityCalendarScheduleAllOf,
@@ -6421,6 +6515,8 @@ let typeMap: {[index: string]: any} = {
     "ComplexMarketDataActivityAdjustmentAllOf": ComplexMarketDataActivityAdjustmentAllOf,
     "ComplexMarketDataActivityAllOf": ComplexMarketDataActivityAllOf,
     "ComplexMarketDataId": ComplexMarketDataId,
+    "ComplianceBreachV3Response": ComplianceBreachV3Response,
+    "ComplianceBreachV3RunResponse": ComplianceBreachV3RunResponse,
     "ComplianceBreachedOrderInfo": ComplianceBreachedOrderInfo,
     "ComplianceBreakdownGroupCounts": ComplianceBreakdownGroupCounts,
     "ComplianceComparison": ComplianceComparison,
@@ -6459,6 +6555,12 @@ let typeMap: {[index: string]: any} = {
     "ComplianceRunConfiguration": ComplianceRunConfiguration,
     "ComplianceRunInfo": ComplianceRunInfo,
     "ComplianceRunInfoV2": ComplianceRunInfoV2,
+    "ComplianceRunV3Info": ComplianceRunV3Info,
+    "ComplianceRunV3MissingDataItem": ComplianceRunV3MissingDataItem,
+    "ComplianceRunV3PortfolioGroupResult": ComplianceRunV3PortfolioGroupResult,
+    "ComplianceRunV3PortfolioOutcome": ComplianceRunV3PortfolioOutcome,
+    "ComplianceRunV3PortfolioResultInfo": ComplianceRunV3PortfolioResultInfo,
+    "ComplianceRunV3PortfolioRuleResult": ComplianceRunV3PortfolioRuleResult,
     "ComplianceRunV3Response": ComplianceRunV3Response,
     "ComplianceStep": ComplianceStep,
     "ComplianceStepRequest": ComplianceStepRequest,
@@ -6563,6 +6665,7 @@ let typeMap: {[index: string]: any} = {
     "CreateTransferResponse": CreateTransferResponse,
     "CreateUnitDefinition": CreateUnitDefinition,
     "CreateValuationPointRequest": CreateValuationPointRequest,
+    "CreateWithholdingTaxClaimDeadlineDatasetRequest": CreateWithholdingTaxClaimDeadlineDatasetRequest,
     "CreateWithholdingTaxDataset": CreateWithholdingTaxDataset,
     "CreateWithholdingTaxDatasetDefinitionsRequest": CreateWithholdingTaxDatasetDefinitionsRequest,
     "CreateWithholdingTaxDeMinimisCutOffDatasetRequest": CreateWithholdingTaxDeMinimisCutOffDatasetRequest,
@@ -6652,6 +6755,7 @@ let typeMap: {[index: string]: any} = {
     "DeleteTransferAgencyOrderRequest": DeleteTransferAgencyOrderRequest,
     "DeleteTransferAgencyOrderResult": DeleteTransferAgencyOrderResult,
     "DeleteTransferAgencyOrdersResponse": DeleteTransferAgencyOrdersResponse,
+    "DeleteWithholdingTaxClaimDeadlineRequest": DeleteWithholdingTaxClaimDeadlineRequest,
     "DeleteWithholdingTaxDeMinimisCutOffRequest": DeleteWithholdingTaxDeMinimisCutOffRequest,
     "DeleteWithholdingTaxRateRequest": DeleteWithholdingTaxRateRequest,
     "DeletedEntityResponse": DeletedEntityResponse,
@@ -6858,6 +6962,8 @@ let typeMap: {[index: string]: any} = {
     "ForwardRateAgreementAllOf": ForwardRateAgreementAllOf,
     "FractionalUnitsTrueUpConfiguration": FractionalUnitsTrueUpConfiguration,
     "FromRecipe": FromRecipe,
+    "FullCallEvent": FullCallEvent,
+    "FullCallEventAllOf": FullCallEventAllOf,
     "Fund": Fund,
     "FundA2BDataRecord": FundA2BDataRecord,
     "FundA2BMovementRecord": FundA2BMovementRecord,
@@ -7283,6 +7389,7 @@ let typeMap: {[index: string]: any} = {
     "NavType": NavType,
     "NavTypeCatchUp": NavTypeCatchUp,
     "NavTypeDefinition": NavTypeDefinition,
+    "NavTypeHoldingsRequest": NavTypeHoldingsRequest,
     "NettingRecommendation": NettingRecommendation,
     "NewInstrument": NewInstrument,
     "NextValueInSequenceResponse": NextValueInSequenceResponse,
@@ -7371,9 +7478,13 @@ let typeMap: {[index: string]: any} = {
     "PagedResourceListOfCleardownModuleRule": PagedResourceListOfCleardownModuleRule,
     "PagedResourceListOfClosedPeriod": PagedResourceListOfClosedPeriod,
     "PagedResourceListOfCollateralAgreement": PagedResourceListOfCollateralAgreement,
+    "PagedResourceListOfCollateralSubstitution": PagedResourceListOfCollateralSubstitution,
+    "PagedResourceListOfComplianceBreachV3Response": PagedResourceListOfComplianceBreachV3Response,
     "PagedResourceListOfComplianceRuleResponse": PagedResourceListOfComplianceRuleResponse,
     "PagedResourceListOfComplianceRuleV3Response": PagedResourceListOfComplianceRuleV3Response,
     "PagedResourceListOfComplianceRunInfoV2": PagedResourceListOfComplianceRunInfoV2,
+    "PagedResourceListOfComplianceRunV3Info": PagedResourceListOfComplianceRunV3Info,
+    "PagedResourceListOfComplianceRunV3PortfolioResultInfo": PagedResourceListOfComplianceRunV3PortfolioResultInfo,
     "PagedResourceListOfComplianceTemplate": PagedResourceListOfComplianceTemplate,
     "PagedResourceListOfCorporateActionSource": PagedResourceListOfCorporateActionSource,
     "PagedResourceListOfCurrencyGroupResponse": PagedResourceListOfCurrencyGroupResponse,
@@ -7464,6 +7575,8 @@ let typeMap: {[index: string]: any} = {
     "PagedResourceListOfWorkspaceItem": PagedResourceListOfWorkspaceItem,
     "PariPassuEvent": PariPassuEvent,
     "PariPassuEventAllOf": PariPassuEventAllOf,
+    "PartialCallEvent": PartialCallEvent,
+    "PartialCallEventAllOf": PartialCallEventAllOf,
     "PartialClosureConstituent": PartialClosureConstituent,
     "PartialDefeasanceEvent": PartialDefeasanceEvent,
     "PartialDefeasanceEventAllOf": PartialDefeasanceEventAllOf,
@@ -7617,6 +7730,11 @@ let typeMap: {[index: string]: any} = {
     "PriorityIssueEventAllOf": PriorityIssueEventAllOf,
     "ProcessedCommand": ProcessedCommand,
     "ProcessingGroup": ProcessingGroup,
+    "ProcessingGroupExtraNavPoint": ProcessingGroupExtraNavPoint,
+    "ProcessingGroupMemberOverride": ProcessingGroupMemberOverride,
+    "ProcessingGroupNavPoint": ProcessingGroupNavPoint,
+    "ProcessingGroupNavPointMember": ProcessingGroupNavPointMember,
+    "ProcessingGroupNavPoints": ProcessingGroupNavPoints,
     "ProcessingGroupNextScheduledDetails": ProcessingGroupNextScheduledDetails,
     "ProcessingGroupRequest": ProcessingGroupRequest,
     "ProcessingGroupSchedule": ProcessingGroupSchedule,
@@ -7999,6 +8117,10 @@ let typeMap: {[index: string]: any} = {
     "SeriesIdentifierField": SeriesIdentifierField,
     "ServiceApiEndpoints": ServiceApiEndpoints,
     "SetAmortisationRulesRequest": SetAmortisationRulesRequest,
+    "SetExternalDealingEstimatesCompletenessRequest": SetExternalDealingEstimatesCompletenessRequest,
+    "SetExternalDealingEstimatesCompletenessResponse": SetExternalDealingEstimatesCompletenessResponse,
+    "SetHoldingsForNavTypesRequest": SetHoldingsForNavTypesRequest,
+    "SetHoldingsForNavTypesResponse": SetHoldingsForNavTypesResponse,
     "SetLegalEntityIdentifiersRequest": SetLegalEntityIdentifiersRequest,
     "SetLegalEntityPropertiesRequest": SetLegalEntityPropertiesRequest,
     "SetPersonIdentifiersRequest": SetPersonIdentifiersRequest,
@@ -8375,6 +8497,7 @@ let typeMap: {[index: string]: any} = {
     "UpsertValuationAddressKeyTemplateRequest": UpsertValuationAddressKeyTemplateRequest,
     "UpsertValuationPointRequest": UpsertValuationPointRequest,
     "UpsertVirtualTransactionOverrideResponse": UpsertVirtualTransactionOverrideResponse,
+    "UpsertWithholdingTaxClaimDeadlineRequest": UpsertWithholdingTaxClaimDeadlineRequest,
     "UpsertWithholdingTaxConfigurationRequest": UpsertWithholdingTaxConfigurationRequest,
     "UpsertWithholdingTaxDeMinimisCutOffRequest": UpsertWithholdingTaxDeMinimisCutOffRequest,
     "UpsertWithholdingTaxRateRequest": UpsertWithholdingTaxRateRequest,
@@ -8445,6 +8568,7 @@ let typeMap: {[index: string]: any} = {
     "WhtParameters": WhtParameters,
     "WithholdingTaxAlternativeMatch": WithholdingTaxAlternativeMatch,
     "WithholdingTaxClaim": WithholdingTaxClaim,
+    "WithholdingTaxClaimDeadline": WithholdingTaxClaimDeadline,
     "WithholdingTaxConfiguration": WithholdingTaxConfiguration,
     "WithholdingTaxDataset": WithholdingTaxDataset,
     "WithholdingTaxDatasetDefinitions": WithholdingTaxDatasetDefinitions,
