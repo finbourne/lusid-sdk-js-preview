@@ -170,6 +170,7 @@ export * from './appendMarketData';
 export * from './appendMarketDataType';
 export * from './applicableEntity';
 export * from './applicableEntityTypes';
+export * from './applicableHoldingEntitlement';
 export * from './applicableInstrumentEvent';
 export * from './appliedScenarioShift';
 export * from './apportionmentBreakdown';
@@ -404,6 +405,8 @@ export * from './closeEvent';
 export * from './closeEventAllOf';
 export * from './closePeriodDiaryEntryRequest';
 export * from './closedPeriod';
+export * from './closedPeriodCutOffs';
+export * from './closedPeriodVersion';
 export * from './collateral';
 export * from './collateralAgreement';
 export * from './collateralAgreementApplicability';
@@ -475,10 +478,8 @@ export * from './complianceRuleV3ComputedFilter';
 export * from './complianceRuleV3DecimalBound';
 export * from './complianceRuleV3DescribeResponse';
 export * from './complianceRuleV3FilterNode';
-export * from './complianceRuleV3GroupResult';
 export * from './complianceRuleV3Measure';
 export * from './complianceRuleV3Response';
-export * from './complianceRuleV3RuleResult';
 export * from './complianceRunConfiguration';
 export * from './complianceRunInfo';
 export * from './complianceRunInfoV2';
@@ -488,7 +489,6 @@ export * from './complianceRunV3PortfolioGroupResult';
 export * from './complianceRunV3PortfolioOutcome';
 export * from './complianceRunV3PortfolioResultInfo';
 export * from './complianceRunV3PortfolioRuleResult';
-export * from './complianceRunV3Response';
 export * from './complianceStep';
 export * from './complianceStepRequest';
 export * from './complianceStepType';
@@ -809,6 +809,7 @@ export * from './exoticInstrumentAllOf';
 export * from './expandedGroup';
 export * from './expiryEvent';
 export * from './expiryEventAllOf';
+export * from './expressionError';
 export * from './externalDealingEstimateAmount';
 export * from './externalDealingEstimateLine';
 export * from './externalDealingEstimateSource';
@@ -1015,6 +1016,7 @@ export * from './getCdsFlowConventionsResponse';
 export * from './getComplexMarketDataResponse';
 export * from './getCounterpartyAgreementResponse';
 export * from './getCreditSupportAnnexResponse';
+export * from './getCustodianAccountsByPortfolioIdsResponse';
 export * from './getDataMapResponse';
 export * from './getFlowConventionsResponse';
 export * from './getIndexConventionResponse';
@@ -1120,6 +1122,8 @@ export * from './inflationLinkedBond';
 export * from './inflationLinkedBondAllOf';
 export * from './inflationSwap';
 export * from './inflationSwapAllOf';
+export * from './informationNoticeEvent';
+export * from './informationNoticeEventAllOf';
 export * from './informationalErrorEvent';
 export * from './informationalErrorEventAllOf';
 export * from './informationalEvent';
@@ -1272,6 +1276,7 @@ export * from './marginRunOptimisation';
 export * from './marginRunRequest';
 export * from './marginRunShard';
 export * from './marginSettlementLag';
+export * from './markComplianceRunV3IncompleteRequest';
 export * from './markToMarketConventions';
 export * from './marketContext';
 export * from './marketContextSuppliers';
@@ -1603,6 +1608,7 @@ export * from './pikSchedule';
 export * from './pikScheduleAllOf';
 export * from './placeBlocksRequest';
 export * from './placement';
+export * from './placementAllocationsToSave';
 export * from './placementRequest';
 export * from './placementSetRequest';
 export * from './placementUpdateRequest';
@@ -1668,6 +1674,7 @@ export * from './preferredShareAllOf';
 export * from './preferredShareAllOfIdentifiers';
 export * from './premium';
 export * from './presentationConfiguration';
+export * from './previewAllocationsRequest';
 export * from './previewBlocksRequest';
 export * from './previousFundCalendarEntry';
 export * from './previousFundValuationPointData';
@@ -1700,6 +1707,7 @@ export * from './processingGroupNavPoints';
 export * from './processingGroupNextScheduledDetails';
 export * from './processingGroupRequest';
 export * from './processingGroupSchedule';
+export * from './processingGroupWorkflowLinkStatus';
 export * from './property';
 export * from './propertyDefinition';
 export * from './propertyDefinitionEntity';
@@ -1734,6 +1742,7 @@ export * from './qualifyingInvestmentsCrossing';
 export * from './qualifyingInvestmentsHistory';
 export * from './qualifyingInvestmentsObservation';
 export * from './quantityInstructed';
+export * from './queryApplicableHoldingEntitlementsRequest';
 export * from './queryApplicableInstrumentEventsRequest';
 export * from './queryBucketCashFlowDrillDownRequest';
 export * from './queryBucketedCashFlowsRequest';
@@ -1778,6 +1787,7 @@ export * from './recAgedResult';
 export * from './recApprovalDecision';
 export * from './recAsAtPolicy';
 export * from './recBusinessDayLookbackSide';
+export * from './recCapability';
 export * from './recClosedExceptionCounts';
 export * from './recClosedPeriodReference';
 export * from './recClosedPeriods';
@@ -1848,6 +1858,9 @@ export * from './recipeBlock';
 export * from './recipeComposer';
 export * from './recipeProvenance';
 export * from './recipeValue';
+export * from './recloseClosedPeriodRequest';
+export * from './recloseClosedPeriodResponse';
+export * from './reclosedClosedPeriod';
 export * from './recombineStep';
 export * from './recommendedSortBy';
 export * from './reconcileDateTimeRule';
@@ -1923,6 +1936,7 @@ export * from './resourceListOfAggregationQuery';
 export * from './resourceListOfAllocation';
 export * from './resourceListOfAllocationEventNotice';
 export * from './resourceListOfAllocationPaymentHold';
+export * from './resourceListOfApplicableHoldingEntitlement';
 export * from './resourceListOfApplicableInstrumentEvent';
 export * from './resourceListOfBlock';
 export * from './resourceListOfBlockAndOrders';
@@ -1932,6 +1946,7 @@ export * from './resourceListOfChangeHistory';
 export * from './resourceListOfChangeInterval';
 export * from './resourceListOfChangeIntervalWithOrderManagementDetail';
 export * from './resourceListOfClosedPeriod';
+export * from './resourceListOfClosedPeriodVersion';
 export * from './resourceListOfComplianceBreachedOrderInfo';
 export * from './resourceListOfComplianceRule';
 export * from './resourceListOfComplianceRuleResult';
@@ -2062,6 +2077,7 @@ export * from './rulesInterval';
 export * from './runCheckRequest';
 export * from './runCheckResponse';
 export * from './runComplianceV3Request';
+export * from './saveAllocationsRequest';
 export * from './scalingMethodology';
 export * from './scenarioDefinition';
 export * from './scenarioDiagnostics';
@@ -2113,6 +2129,7 @@ export * from './settlementActivity';
 export * from './settlementActivityQuery';
 export * from './settlementConfigurationCategory';
 export * from './settlementConfigurationMethodOverride';
+export * from './settlementConfigurationTolerance';
 export * from './settlementCycle';
 export * from './settlementFx';
 export * from './settlementInLieu';
@@ -2490,6 +2507,8 @@ export * from './upsertWithholdingTaxConfigurationRequest';
 export * from './upsertWithholdingTaxDeMinimisCutOffRequest';
 export * from './upsertWithholdingTaxRateRequest';
 export * from './user';
+export * from './validateExpressionRequest';
+export * from './validateExpressionResponse';
 export * from './valuationAddressKeyTemplate';
 export * from './valuationPoint';
 export * from './valuationPointDataQueryParameters';
@@ -2773,6 +2792,7 @@ import { AppendMarketData } from './appendMarketData';
 import { AppendMarketDataType } from './appendMarketDataType';
 import { ApplicableEntity } from './applicableEntity';
 import { ApplicableEntityTypes } from './applicableEntityTypes';
+import { ApplicableHoldingEntitlement } from './applicableHoldingEntitlement';
 import { ApplicableInstrumentEvent } from './applicableInstrumentEvent';
 import { AppliedScenarioShift } from './appliedScenarioShift';
 import { ApportionmentBreakdown } from './apportionmentBreakdown';
@@ -3007,6 +3027,8 @@ import { CloseEvent } from './closeEvent';
 import { CloseEventAllOf } from './closeEventAllOf';
 import { ClosePeriodDiaryEntryRequest } from './closePeriodDiaryEntryRequest';
 import { ClosedPeriod } from './closedPeriod';
+import { ClosedPeriodCutOffs } from './closedPeriodCutOffs';
+import { ClosedPeriodVersion } from './closedPeriodVersion';
 import { Collateral } from './collateral';
 import { CollateralAgreement } from './collateralAgreement';
 import { CollateralAgreementApplicability } from './collateralAgreementApplicability';
@@ -3078,10 +3100,8 @@ import { ComplianceRuleV3ComputedFilter } from './complianceRuleV3ComputedFilter
 import { ComplianceRuleV3DecimalBound } from './complianceRuleV3DecimalBound';
 import { ComplianceRuleV3DescribeResponse } from './complianceRuleV3DescribeResponse';
 import { ComplianceRuleV3FilterNode } from './complianceRuleV3FilterNode';
-import { ComplianceRuleV3GroupResult } from './complianceRuleV3GroupResult';
 import { ComplianceRuleV3Measure } from './complianceRuleV3Measure';
 import { ComplianceRuleV3Response } from './complianceRuleV3Response';
-import { ComplianceRuleV3RuleResult } from './complianceRuleV3RuleResult';
 import { ComplianceRunConfiguration } from './complianceRunConfiguration';
 import { ComplianceRunInfo } from './complianceRunInfo';
 import { ComplianceRunInfoV2 } from './complianceRunInfoV2';
@@ -3091,7 +3111,6 @@ import { ComplianceRunV3PortfolioGroupResult } from './complianceRunV3PortfolioG
 import { ComplianceRunV3PortfolioOutcome } from './complianceRunV3PortfolioOutcome';
 import { ComplianceRunV3PortfolioResultInfo } from './complianceRunV3PortfolioResultInfo';
 import { ComplianceRunV3PortfolioRuleResult } from './complianceRunV3PortfolioRuleResult';
-import { ComplianceRunV3Response } from './complianceRunV3Response';
 import { ComplianceStep } from './complianceStep';
 import { ComplianceStepRequest } from './complianceStepRequest';
 import { ComplianceStepType } from './complianceStepType';
@@ -3412,6 +3431,7 @@ import { ExoticInstrumentAllOf } from './exoticInstrumentAllOf';
 import { ExpandedGroup } from './expandedGroup';
 import { ExpiryEvent } from './expiryEvent';
 import { ExpiryEventAllOf } from './expiryEventAllOf';
+import { ExpressionError } from './expressionError';
 import { ExternalDealingEstimateAmount } from './externalDealingEstimateAmount';
 import { ExternalDealingEstimateLine } from './externalDealingEstimateLine';
 import { ExternalDealingEstimateSource } from './externalDealingEstimateSource';
@@ -3618,6 +3638,7 @@ import { GetCdsFlowConventionsResponse } from './getCdsFlowConventionsResponse';
 import { GetComplexMarketDataResponse } from './getComplexMarketDataResponse';
 import { GetCounterpartyAgreementResponse } from './getCounterpartyAgreementResponse';
 import { GetCreditSupportAnnexResponse } from './getCreditSupportAnnexResponse';
+import { GetCustodianAccountsByPortfolioIdsResponse } from './getCustodianAccountsByPortfolioIdsResponse';
 import { GetDataMapResponse } from './getDataMapResponse';
 import { GetFlowConventionsResponse } from './getFlowConventionsResponse';
 import { GetIndexConventionResponse } from './getIndexConventionResponse';
@@ -3723,6 +3744,8 @@ import { InflationLinkedBond } from './inflationLinkedBond';
 import { InflationLinkedBondAllOf } from './inflationLinkedBondAllOf';
 import { InflationSwap } from './inflationSwap';
 import { InflationSwapAllOf } from './inflationSwapAllOf';
+import { InformationNoticeEvent } from './informationNoticeEvent';
+import { InformationNoticeEventAllOf } from './informationNoticeEventAllOf';
 import { InformationalErrorEvent } from './informationalErrorEvent';
 import { InformationalErrorEventAllOf } from './informationalErrorEventAllOf';
 import { InformationalEvent } from './informationalEvent';
@@ -3875,6 +3898,7 @@ import { MarginRunOptimisation } from './marginRunOptimisation';
 import { MarginRunRequest } from './marginRunRequest';
 import { MarginRunShard } from './marginRunShard';
 import { MarginSettlementLag } from './marginSettlementLag';
+import { MarkComplianceRunV3IncompleteRequest } from './markComplianceRunV3IncompleteRequest';
 import { MarkToMarketConventions } from './markToMarketConventions';
 import { MarketContext } from './marketContext';
 import { MarketContextSuppliers } from './marketContextSuppliers';
@@ -4206,6 +4230,7 @@ import { PikSchedule } from './pikSchedule';
 import { PikScheduleAllOf } from './pikScheduleAllOf';
 import { PlaceBlocksRequest } from './placeBlocksRequest';
 import { Placement } from './placement';
+import { PlacementAllocationsToSave } from './placementAllocationsToSave';
 import { PlacementRequest } from './placementRequest';
 import { PlacementSetRequest } from './placementSetRequest';
 import { PlacementUpdateRequest } from './placementUpdateRequest';
@@ -4271,6 +4296,7 @@ import { PreferredShareAllOf } from './preferredShareAllOf';
 import { PreferredShareAllOfIdentifiers } from './preferredShareAllOfIdentifiers';
 import { Premium } from './premium';
 import { PresentationConfiguration } from './presentationConfiguration';
+import { PreviewAllocationsRequest } from './previewAllocationsRequest';
 import { PreviewBlocksRequest } from './previewBlocksRequest';
 import { PreviousFundCalendarEntry } from './previousFundCalendarEntry';
 import { PreviousFundValuationPointData } from './previousFundValuationPointData';
@@ -4303,6 +4329,7 @@ import { ProcessingGroupNavPoints } from './processingGroupNavPoints';
 import { ProcessingGroupNextScheduledDetails } from './processingGroupNextScheduledDetails';
 import { ProcessingGroupRequest } from './processingGroupRequest';
 import { ProcessingGroupSchedule } from './processingGroupSchedule';
+import { ProcessingGroupWorkflowLinkStatus } from './processingGroupWorkflowLinkStatus';
 import { Property } from './property';
 import { PropertyDefinition } from './propertyDefinition';
 import { PropertyDefinitionEntity } from './propertyDefinitionEntity';
@@ -4337,6 +4364,7 @@ import { QualifyingInvestmentsCrossing } from './qualifyingInvestmentsCrossing';
 import { QualifyingInvestmentsHistory } from './qualifyingInvestmentsHistory';
 import { QualifyingInvestmentsObservation } from './qualifyingInvestmentsObservation';
 import { QuantityInstructed } from './quantityInstructed';
+import { QueryApplicableHoldingEntitlementsRequest } from './queryApplicableHoldingEntitlementsRequest';
 import { QueryApplicableInstrumentEventsRequest } from './queryApplicableInstrumentEventsRequest';
 import { QueryBucketCashFlowDrillDownRequest } from './queryBucketCashFlowDrillDownRequest';
 import { QueryBucketedCashFlowsRequest } from './queryBucketedCashFlowsRequest';
@@ -4381,6 +4409,7 @@ import { RecAgedResult } from './recAgedResult';
 import { RecApprovalDecision } from './recApprovalDecision';
 import { RecAsAtPolicy } from './recAsAtPolicy';
 import { RecBusinessDayLookbackSide } from './recBusinessDayLookbackSide';
+import { RecCapability } from './recCapability';
 import { RecClosedExceptionCounts } from './recClosedExceptionCounts';
 import { RecClosedPeriodReference } from './recClosedPeriodReference';
 import { RecClosedPeriods } from './recClosedPeriods';
@@ -4451,6 +4480,9 @@ import { RecipeBlock } from './recipeBlock';
 import { RecipeComposer } from './recipeComposer';
 import { RecipeProvenance } from './recipeProvenance';
 import { RecipeValue } from './recipeValue';
+import { RecloseClosedPeriodRequest } from './recloseClosedPeriodRequest';
+import { RecloseClosedPeriodResponse } from './recloseClosedPeriodResponse';
+import { ReclosedClosedPeriod } from './reclosedClosedPeriod';
 import { RecombineStep } from './recombineStep';
 import { RecommendedSortBy } from './recommendedSortBy';
 import { ReconcileDateTimeRule } from './reconcileDateTimeRule';
@@ -4526,6 +4558,7 @@ import { ResourceListOfAggregationQuery } from './resourceListOfAggregationQuery
 import { ResourceListOfAllocation } from './resourceListOfAllocation';
 import { ResourceListOfAllocationEventNotice } from './resourceListOfAllocationEventNotice';
 import { ResourceListOfAllocationPaymentHold } from './resourceListOfAllocationPaymentHold';
+import { ResourceListOfApplicableHoldingEntitlement } from './resourceListOfApplicableHoldingEntitlement';
 import { ResourceListOfApplicableInstrumentEvent } from './resourceListOfApplicableInstrumentEvent';
 import { ResourceListOfBlock } from './resourceListOfBlock';
 import { ResourceListOfBlockAndOrders } from './resourceListOfBlockAndOrders';
@@ -4535,6 +4568,7 @@ import { ResourceListOfChangeHistory } from './resourceListOfChangeHistory';
 import { ResourceListOfChangeInterval } from './resourceListOfChangeInterval';
 import { ResourceListOfChangeIntervalWithOrderManagementDetail } from './resourceListOfChangeIntervalWithOrderManagementDetail';
 import { ResourceListOfClosedPeriod } from './resourceListOfClosedPeriod';
+import { ResourceListOfClosedPeriodVersion } from './resourceListOfClosedPeriodVersion';
 import { ResourceListOfComplianceBreachedOrderInfo } from './resourceListOfComplianceBreachedOrderInfo';
 import { ResourceListOfComplianceRule } from './resourceListOfComplianceRule';
 import { ResourceListOfComplianceRuleResult } from './resourceListOfComplianceRuleResult';
@@ -4665,6 +4699,7 @@ import { RulesInterval } from './rulesInterval';
 import { RunCheckRequest } from './runCheckRequest';
 import { RunCheckResponse } from './runCheckResponse';
 import { RunComplianceV3Request } from './runComplianceV3Request';
+import { SaveAllocationsRequest } from './saveAllocationsRequest';
 import { ScalingMethodology } from './scalingMethodology';
 import { ScenarioDefinition } from './scenarioDefinition';
 import { ScenarioDiagnostics } from './scenarioDiagnostics';
@@ -4716,6 +4751,7 @@ import { SettlementActivity } from './settlementActivity';
 import { SettlementActivityQuery } from './settlementActivityQuery';
 import { SettlementConfigurationCategory } from './settlementConfigurationCategory';
 import { SettlementConfigurationMethodOverride } from './settlementConfigurationMethodOverride';
+import { SettlementConfigurationTolerance } from './settlementConfigurationTolerance';
 import { SettlementCycle } from './settlementCycle';
 import { SettlementFx } from './settlementFx';
 import { SettlementInLieu } from './settlementInLieu';
@@ -5093,6 +5129,8 @@ import { UpsertWithholdingTaxConfigurationRequest } from './upsertWithholdingTax
 import { UpsertWithholdingTaxDeMinimisCutOffRequest } from './upsertWithholdingTaxDeMinimisCutOffRequest';
 import { UpsertWithholdingTaxRateRequest } from './upsertWithholdingTaxRateRequest';
 import { User } from './user';
+import { ValidateExpressionRequest } from './validateExpressionRequest';
+import { ValidateExpressionResponse } from './validateExpressionResponse';
 import { ValuationAddressKeyTemplate } from './valuationAddressKeyTemplate';
 import { ValuationPoint } from './valuationPoint';
 import { ValuationPointDataQueryParameters } from './valuationPointDataQueryParameters';
@@ -5667,6 +5705,8 @@ let enumsMap: {[index: string]: any} = {
         "InflationLinkedBondAllOf.InstrumentTypeEnum": InflationLinkedBondAllOf.InstrumentTypeEnum,
         "InflationSwap.InstrumentTypeEnum": InflationSwap.InstrumentTypeEnum,
         "InflationSwapAllOf.InstrumentTypeEnum": InflationSwapAllOf.InstrumentTypeEnum,
+        "InformationNoticeEvent.InstrumentEventTypeEnum": InformationNoticeEvent.InstrumentEventTypeEnum,
+        "InformationNoticeEventAllOf.InstrumentEventTypeEnum": InformationNoticeEventAllOf.InstrumentEventTypeEnum,
         "InformationalErrorEvent.InstrumentEventTypeEnum": InformationalErrorEvent.InstrumentEventTypeEnum,
         "InformationalErrorEventAllOf.InstrumentEventTypeEnum": InformationalErrorEventAllOf.InstrumentEventTypeEnum,
         "InformationalEvent.InstrumentEventTypeEnum": InformationalEvent.InstrumentEventTypeEnum,
@@ -6246,6 +6286,7 @@ let typeMap: {[index: string]: any} = {
     "AppendMarketData": AppendMarketData,
     "ApplicableEntity": ApplicableEntity,
     "ApplicableEntityTypes": ApplicableEntityTypes,
+    "ApplicableHoldingEntitlement": ApplicableHoldingEntitlement,
     "ApplicableInstrumentEvent": ApplicableInstrumentEvent,
     "AppliedScenarioShift": AppliedScenarioShift,
     "ApportionmentBreakdown": ApportionmentBreakdown,
@@ -6478,6 +6519,8 @@ let typeMap: {[index: string]: any} = {
     "CloseEventAllOf": CloseEventAllOf,
     "ClosePeriodDiaryEntryRequest": ClosePeriodDiaryEntryRequest,
     "ClosedPeriod": ClosedPeriod,
+    "ClosedPeriodCutOffs": ClosedPeriodCutOffs,
+    "ClosedPeriodVersion": ClosedPeriodVersion,
     "Collateral": Collateral,
     "CollateralAgreement": CollateralAgreement,
     "CollateralAgreementApplicability": CollateralAgreementApplicability,
@@ -6548,10 +6591,8 @@ let typeMap: {[index: string]: any} = {
     "ComplianceRuleV3DecimalBound": ComplianceRuleV3DecimalBound,
     "ComplianceRuleV3DescribeResponse": ComplianceRuleV3DescribeResponse,
     "ComplianceRuleV3FilterNode": ComplianceRuleV3FilterNode,
-    "ComplianceRuleV3GroupResult": ComplianceRuleV3GroupResult,
     "ComplianceRuleV3Measure": ComplianceRuleV3Measure,
     "ComplianceRuleV3Response": ComplianceRuleV3Response,
-    "ComplianceRuleV3RuleResult": ComplianceRuleV3RuleResult,
     "ComplianceRunConfiguration": ComplianceRunConfiguration,
     "ComplianceRunInfo": ComplianceRunInfo,
     "ComplianceRunInfoV2": ComplianceRunInfoV2,
@@ -6561,7 +6602,6 @@ let typeMap: {[index: string]: any} = {
     "ComplianceRunV3PortfolioOutcome": ComplianceRunV3PortfolioOutcome,
     "ComplianceRunV3PortfolioResultInfo": ComplianceRunV3PortfolioResultInfo,
     "ComplianceRunV3PortfolioRuleResult": ComplianceRunV3PortfolioRuleResult,
-    "ComplianceRunV3Response": ComplianceRunV3Response,
     "ComplianceStep": ComplianceStep,
     "ComplianceStepRequest": ComplianceStepRequest,
     "ComplianceSummaryRuleResult": ComplianceSummaryRuleResult,
@@ -6872,6 +6912,7 @@ let typeMap: {[index: string]: any} = {
     "ExpandedGroup": ExpandedGroup,
     "ExpiryEvent": ExpiryEvent,
     "ExpiryEventAllOf": ExpiryEventAllOf,
+    "ExpressionError": ExpressionError,
     "ExternalDealingEstimateAmount": ExternalDealingEstimateAmount,
     "ExternalDealingEstimateLine": ExternalDealingEstimateLine,
     "ExternalDealingEstimateSource": ExternalDealingEstimateSource,
@@ -7075,6 +7116,7 @@ let typeMap: {[index: string]: any} = {
     "GetComplexMarketDataResponse": GetComplexMarketDataResponse,
     "GetCounterpartyAgreementResponse": GetCounterpartyAgreementResponse,
     "GetCreditSupportAnnexResponse": GetCreditSupportAnnexResponse,
+    "GetCustodianAccountsByPortfolioIdsResponse": GetCustodianAccountsByPortfolioIdsResponse,
     "GetDataMapResponse": GetDataMapResponse,
     "GetFlowConventionsResponse": GetFlowConventionsResponse,
     "GetIndexConventionResponse": GetIndexConventionResponse,
@@ -7180,6 +7222,8 @@ let typeMap: {[index: string]: any} = {
     "InflationLinkedBondAllOf": InflationLinkedBondAllOf,
     "InflationSwap": InflationSwap,
     "InflationSwapAllOf": InflationSwapAllOf,
+    "InformationNoticeEvent": InformationNoticeEvent,
+    "InformationNoticeEventAllOf": InformationNoticeEventAllOf,
     "InformationalErrorEvent": InformationalErrorEvent,
     "InformationalErrorEventAllOf": InformationalErrorEventAllOf,
     "InformationalEvent": InformationalEvent,
@@ -7329,6 +7373,7 @@ let typeMap: {[index: string]: any} = {
     "MarginRunRequest": MarginRunRequest,
     "MarginRunShard": MarginRunShard,
     "MarginSettlementLag": MarginSettlementLag,
+    "MarkComplianceRunV3IncompleteRequest": MarkComplianceRunV3IncompleteRequest,
     "MarkToMarketConventions": MarkToMarketConventions,
     "MarketContext": MarketContext,
     "MarketContextSuppliers": MarketContextSuppliers,
@@ -7644,6 +7689,7 @@ let typeMap: {[index: string]: any} = {
     "PikScheduleAllOf": PikScheduleAllOf,
     "PlaceBlocksRequest": PlaceBlocksRequest,
     "Placement": Placement,
+    "PlacementAllocationsToSave": PlacementAllocationsToSave,
     "PlacementRequest": PlacementRequest,
     "PlacementSetRequest": PlacementSetRequest,
     "PlacementUpdateRequest": PlacementUpdateRequest,
@@ -7708,6 +7754,7 @@ let typeMap: {[index: string]: any} = {
     "PreferredShareAllOfIdentifiers": PreferredShareAllOfIdentifiers,
     "Premium": Premium,
     "PresentationConfiguration": PresentationConfiguration,
+    "PreviewAllocationsRequest": PreviewAllocationsRequest,
     "PreviewBlocksRequest": PreviewBlocksRequest,
     "PreviousFundCalendarEntry": PreviousFundCalendarEntry,
     "PreviousFundValuationPointData": PreviousFundValuationPointData,
@@ -7738,6 +7785,7 @@ let typeMap: {[index: string]: any} = {
     "ProcessingGroupNextScheduledDetails": ProcessingGroupNextScheduledDetails,
     "ProcessingGroupRequest": ProcessingGroupRequest,
     "ProcessingGroupSchedule": ProcessingGroupSchedule,
+    "ProcessingGroupWorkflowLinkStatus": ProcessingGroupWorkflowLinkStatus,
     "Property": Property,
     "PropertyDefinition": PropertyDefinition,
     "PropertyDefinitionEntity": PropertyDefinitionEntity,
@@ -7768,6 +7816,7 @@ let typeMap: {[index: string]: any} = {
     "QualifyingInvestmentsHistory": QualifyingInvestmentsHistory,
     "QualifyingInvestmentsObservation": QualifyingInvestmentsObservation,
     "QuantityInstructed": QuantityInstructed,
+    "QueryApplicableHoldingEntitlementsRequest": QueryApplicableHoldingEntitlementsRequest,
     "QueryApplicableInstrumentEventsRequest": QueryApplicableInstrumentEventsRequest,
     "QueryBucketCashFlowDrillDownRequest": QueryBucketCashFlowDrillDownRequest,
     "QueryBucketedCashFlowsRequest": QueryBucketedCashFlowsRequest,
@@ -7808,6 +7857,7 @@ let typeMap: {[index: string]: any} = {
     "RecApprovalDecision": RecApprovalDecision,
     "RecAsAtPolicy": RecAsAtPolicy,
     "RecBusinessDayLookbackSide": RecBusinessDayLookbackSide,
+    "RecCapability": RecCapability,
     "RecClosedExceptionCounts": RecClosedExceptionCounts,
     "RecClosedPeriodReference": RecClosedPeriodReference,
     "RecClosedPeriods": RecClosedPeriods,
@@ -7878,6 +7928,9 @@ let typeMap: {[index: string]: any} = {
     "RecipeComposer": RecipeComposer,
     "RecipeProvenance": RecipeProvenance,
     "RecipeValue": RecipeValue,
+    "RecloseClosedPeriodRequest": RecloseClosedPeriodRequest,
+    "RecloseClosedPeriodResponse": RecloseClosedPeriodResponse,
+    "ReclosedClosedPeriod": ReclosedClosedPeriod,
     "RecombineStep": RecombineStep,
     "RecommendedSortBy": RecommendedSortBy,
     "ReconcileDateTimeRule": ReconcileDateTimeRule,
@@ -7950,6 +8003,7 @@ let typeMap: {[index: string]: any} = {
     "ResourceListOfAllocation": ResourceListOfAllocation,
     "ResourceListOfAllocationEventNotice": ResourceListOfAllocationEventNotice,
     "ResourceListOfAllocationPaymentHold": ResourceListOfAllocationPaymentHold,
+    "ResourceListOfApplicableHoldingEntitlement": ResourceListOfApplicableHoldingEntitlement,
     "ResourceListOfApplicableInstrumentEvent": ResourceListOfApplicableInstrumentEvent,
     "ResourceListOfBlock": ResourceListOfBlock,
     "ResourceListOfBlockAndOrders": ResourceListOfBlockAndOrders,
@@ -7959,6 +8013,7 @@ let typeMap: {[index: string]: any} = {
     "ResourceListOfChangeInterval": ResourceListOfChangeInterval,
     "ResourceListOfChangeIntervalWithOrderManagementDetail": ResourceListOfChangeIntervalWithOrderManagementDetail,
     "ResourceListOfClosedPeriod": ResourceListOfClosedPeriod,
+    "ResourceListOfClosedPeriodVersion": ResourceListOfClosedPeriodVersion,
     "ResourceListOfComplianceBreachedOrderInfo": ResourceListOfComplianceBreachedOrderInfo,
     "ResourceListOfComplianceRule": ResourceListOfComplianceRule,
     "ResourceListOfComplianceRuleResult": ResourceListOfComplianceRuleResult,
@@ -8087,6 +8142,7 @@ let typeMap: {[index: string]: any} = {
     "RunCheckRequest": RunCheckRequest,
     "RunCheckResponse": RunCheckResponse,
     "RunComplianceV3Request": RunComplianceV3Request,
+    "SaveAllocationsRequest": SaveAllocationsRequest,
     "ScenarioDefinition": ScenarioDefinition,
     "ScenarioDiagnostics": ScenarioDiagnostics,
     "ScenarioPreviewAppliedShift": ScenarioPreviewAppliedShift,
@@ -8135,6 +8191,7 @@ let typeMap: {[index: string]: any} = {
     "SettlementActivityQuery": SettlementActivityQuery,
     "SettlementConfigurationCategory": SettlementConfigurationCategory,
     "SettlementConfigurationMethodOverride": SettlementConfigurationMethodOverride,
+    "SettlementConfigurationTolerance": SettlementConfigurationTolerance,
     "SettlementCycle": SettlementCycle,
     "SettlementFx": SettlementFx,
     "SettlementInLieu": SettlementInLieu,
@@ -8502,6 +8559,8 @@ let typeMap: {[index: string]: any} = {
     "UpsertWithholdingTaxDeMinimisCutOffRequest": UpsertWithholdingTaxDeMinimisCutOffRequest,
     "UpsertWithholdingTaxRateRequest": UpsertWithholdingTaxRateRequest,
     "User": User,
+    "ValidateExpressionRequest": ValidateExpressionRequest,
+    "ValidateExpressionResponse": ValidateExpressionResponse,
     "ValuationAddressKeyTemplate": ValuationAddressKeyTemplate,
     "ValuationPoint": ValuationPoint,
     "ValuationPointDataQueryParameters": ValuationPointDataQueryParameters,

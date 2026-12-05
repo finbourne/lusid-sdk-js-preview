@@ -35,6 +35,7 @@ import {EligibleCollateralSchedulesApi} from './api/eligibleCollateralSchedulesA
 import {EntitiesApi} from './api/entitiesApi';
 import {EntityResolversApi} from './api/entityResolversApi';
 import {ExecutionsApi} from './api/executionsApi';
+import {ExpressionsApi} from './api/expressionsApi';
 import {FeeTypesApi} from './api/feeTypesApi';
 import {FundConfigurationApi} from './api/fundConfigurationApi';
 import {FundsApi} from './api/fundsApi';
@@ -140,6 +141,7 @@ export class Api {
     public entities:  EntitiesApi
     public entityResolvers:  EntityResolversApi
     public executions:  ExecutionsApi
+    public expressions:  ExpressionsApi
     public feeTypes:  FeeTypesApi
     public fundConfiguration:  FundConfigurationApi
     public funds:  FundsApi
