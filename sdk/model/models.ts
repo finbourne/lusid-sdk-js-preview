@@ -34,6 +34,9 @@ export * from './actionId';
 export * from './addBusinessDaysToDateRequest';
 export * from './addBusinessDaysToDateResponse';
 export * from './additionalPayment';
+export * from './additionalRecipeFailure';
+export * from './additionalRecipeReference';
+export * from './additionalRecipeResultOfListAggregationBlock';
 export * from './addressDefinition';
 export * from './addressKeyAlias';
 export * from './addressKeyComplianceParameter';
@@ -1219,6 +1222,7 @@ export * from './lineageMember';
 export * from './link';
 export * from './liquidationPaymentEvent';
 export * from './liquidationPaymentEventAllOf';
+export * from './listAggregationBlock';
 export * from './listAggregationReconciliation';
 export * from './listAggregationResponse';
 export * from './listComplexMarketDataWithMetaDataResponse';
@@ -1845,7 +1849,6 @@ export * from './recReview';
 export * from './recReviewConfiguration';
 export * from './recReviewRequiredApproval';
 export * from './recReviewRequirementRule';
-export * from './recReviewSubmission';
 export * from './recRunLog';
 export * from './recRunLogEntry';
 export * from './recSubmission';
@@ -2156,6 +2159,9 @@ export * from './sideConfigurationData';
 export * from './sideConfigurationDataRequest';
 export * from './sideDefinition';
 export * from './sideDefinitionRequest';
+export * from './sideHoldingNotPriced';
+export * from './sideHoldingReadAtMid';
+export * from './sideMarketDataReadAtMid';
 export * from './sidesDefinitionRequest';
 export * from './simpleCashFlowLoan';
 export * from './simpleCashFlowLoanAllOf';
@@ -2656,6 +2662,9 @@ import { ActionId } from './actionId';
 import { AddBusinessDaysToDateRequest } from './addBusinessDaysToDateRequest';
 import { AddBusinessDaysToDateResponse } from './addBusinessDaysToDateResponse';
 import { AdditionalPayment } from './additionalPayment';
+import { AdditionalRecipeFailure } from './additionalRecipeFailure';
+import { AdditionalRecipeReference } from './additionalRecipeReference';
+import { AdditionalRecipeResultOfListAggregationBlock } from './additionalRecipeResultOfListAggregationBlock';
 import { AddressDefinition } from './addressDefinition';
 import { AddressKeyAlias } from './addressKeyAlias';
 import { AddressKeyComplianceParameter } from './addressKeyComplianceParameter';
@@ -3841,6 +3850,7 @@ import { LineageMember } from './lineageMember';
 import { Link } from './link';
 import { LiquidationPaymentEvent } from './liquidationPaymentEvent';
 import { LiquidationPaymentEventAllOf } from './liquidationPaymentEventAllOf';
+import { ListAggregationBlock } from './listAggregationBlock';
 import { ListAggregationReconciliation } from './listAggregationReconciliation';
 import { ListAggregationResponse } from './listAggregationResponse';
 import { ListComplexMarketDataWithMetaDataResponse } from './listComplexMarketDataWithMetaDataResponse';
@@ -4467,7 +4477,6 @@ import { RecReview } from './recReview';
 import { RecReviewConfiguration } from './recReviewConfiguration';
 import { RecReviewRequiredApproval } from './recReviewRequiredApproval';
 import { RecReviewRequirementRule } from './recReviewRequirementRule';
-import { RecReviewSubmission } from './recReviewSubmission';
 import { RecRunLog } from './recRunLog';
 import { RecRunLogEntry } from './recRunLogEntry';
 import { RecSubmission } from './recSubmission';
@@ -4778,6 +4787,9 @@ import { SideConfigurationData } from './sideConfigurationData';
 import { SideConfigurationDataRequest } from './sideConfigurationDataRequest';
 import { SideDefinition } from './sideDefinition';
 import { SideDefinitionRequest } from './sideDefinitionRequest';
+import { SideHoldingNotPriced } from './sideHoldingNotPriced';
+import { SideHoldingReadAtMid } from './sideHoldingReadAtMid';
+import { SideMarketDataReadAtMid } from './sideMarketDataReadAtMid';
 import { SidesDefinitionRequest } from './sidesDefinitionRequest';
 import { SimpleCashFlowLoan } from './simpleCashFlowLoan';
 import { SimpleCashFlowLoanAllOf } from './simpleCashFlowLoanAllOf';
@@ -6153,6 +6165,9 @@ let typeMap: {[index: string]: any} = {
     "AddBusinessDaysToDateRequest": AddBusinessDaysToDateRequest,
     "AddBusinessDaysToDateResponse": AddBusinessDaysToDateResponse,
     "AdditionalPayment": AdditionalPayment,
+    "AdditionalRecipeFailure": AdditionalRecipeFailure,
+    "AdditionalRecipeReference": AdditionalRecipeReference,
+    "AdditionalRecipeResultOfListAggregationBlock": AdditionalRecipeResultOfListAggregationBlock,
     "AddressDefinition": AddressDefinition,
     "AddressKeyAlias": AddressKeyAlias,
     "AddressKeyComplianceParameter": AddressKeyComplianceParameter,
@@ -7316,6 +7331,7 @@ let typeMap: {[index: string]: any} = {
     "Link": Link,
     "LiquidationPaymentEvent": LiquidationPaymentEvent,
     "LiquidationPaymentEventAllOf": LiquidationPaymentEventAllOf,
+    "ListAggregationBlock": ListAggregationBlock,
     "ListAggregationReconciliation": ListAggregationReconciliation,
     "ListAggregationResponse": ListAggregationResponse,
     "ListComplexMarketDataWithMetaDataResponse": ListComplexMarketDataWithMetaDataResponse,
@@ -7915,7 +7931,6 @@ let typeMap: {[index: string]: any} = {
     "RecReviewConfiguration": RecReviewConfiguration,
     "RecReviewRequiredApproval": RecReviewRequiredApproval,
     "RecReviewRequirementRule": RecReviewRequirementRule,
-    "RecReviewSubmission": RecReviewSubmission,
     "RecRunLog": RecRunLog,
     "RecRunLogEntry": RecRunLogEntry,
     "RecSubmission": RecSubmission,
@@ -8217,6 +8232,9 @@ let typeMap: {[index: string]: any} = {
     "SideConfigurationDataRequest": SideConfigurationDataRequest,
     "SideDefinition": SideDefinition,
     "SideDefinitionRequest": SideDefinitionRequest,
+    "SideHoldingNotPriced": SideHoldingNotPriced,
+    "SideHoldingReadAtMid": SideHoldingReadAtMid,
+    "SideMarketDataReadAtMid": SideMarketDataReadAtMid,
     "SidesDefinitionRequest": SidesDefinitionRequest,
     "SimpleCashFlowLoan": SimpleCashFlowLoan,
     "SimpleCashFlowLoanAllOf": SimpleCashFlowLoanAllOf,
