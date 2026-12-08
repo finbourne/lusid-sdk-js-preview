@@ -9,7 +9,7 @@
       "url": "https://www.finbourne.com",
       "email": "info@finbourne.com"
     },
-    "version": "2.0.1777",
+    "version": "2.0.1778",
     "x-logo": {
       "url": "https://www.lusid.com/app/assets/logo_white.png",
       "backgroundColor": "#415464"
@@ -71941,7 +71941,10 @@
                   }
                 },
                 "createInstrument": false,
-                "shareClasses": []
+                "shareClasses": [],
+                "timeZoneConventions": {
+                  "primaryTimeZone": "Europe/London"
+                }
               }
             },
             "application/json": {
@@ -72074,7 +72077,10 @@
                   }
                 },
                 "createInstrument": false,
-                "shareClasses": []
+                "shareClasses": [],
+                "timeZoneConventions": {
+                  "primaryTimeZone": "Europe/London"
+                }
               }
             },
             "text/json": {
@@ -72207,7 +72213,10 @@
                   }
                 },
                 "createInstrument": false,
-                "shareClasses": []
+                "shareClasses": [],
+                "timeZoneConventions": {
+                  "primaryTimeZone": "Europe/London"
+                }
               }
             },
             "application/*+json": {
@@ -72340,7 +72349,10 @@
                   }
                 },
                 "createInstrument": false,
-                "shareClasses": []
+                "shareClasses": [],
+                "timeZoneConventions": {
+                  "primaryTimeZone": "Europe/London"
+                }
               }
             }
           },
@@ -72503,7 +72515,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               },
               "application/json": {
@@ -72659,7 +72674,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               },
               "text/json": {
@@ -72815,7 +72833,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               }
             }
@@ -73240,7 +73261,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               },
               "application/json": {
@@ -73396,7 +73420,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               },
               "text/json": {
@@ -73552,7 +73579,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               }
             }
@@ -73819,7 +73849,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               },
               "application/json": {
@@ -73975,7 +74008,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               },
               "text/json": {
@@ -74131,7 +74167,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               }
             }
@@ -74179,7 +74218,7 @@
           "Funds"
         ],
         "summary": "[EARLY ACCESS] PatchFund: Patch a Fund.",
-        "description": "Update fields on a Fund.\r\nThe behaviour is defined by the JSON Patch specification.\r\n\r\nCurrently supported fields are: ShortCode, DisplayName, Description, BaseCurrency, PortfolioIds, FundConfigurationId, ShareClassInstruments, Type, TaxTransparency, InceptionDate, DecimalPlaces, PrimaryNavType, AdditionalNavTypes, ShareClasses, PricingMethodology, ReportingPrices, DealingEstimates, WhtParameters, ValuationTemplateId, PartnershipAccountingPortfolioId.",
+        "description": "Update fields on a Fund.\r\nThe behaviour is defined by the JSON Patch specification.\r\n\r\nCurrently supported fields are: ShortCode, DisplayName, Description, BaseCurrency, PortfolioIds, FundConfigurationId, ShareClassInstruments, Type, TaxTransparency, InceptionDate, DecimalPlaces, PrimaryNavType, AdditionalNavTypes, ShareClasses, PricingMethodology, ReportingPrices, DealingEstimates, WhtParameters, ValuationTemplateId, PartnershipAccountingPortfolioId, TimeZoneConventions.",
         "operationId": "PatchFund",
         "parameters": [
           {
@@ -74269,6 +74308,13 @@
                   "value": 2,
                   "path": "/decimalPlaces",
                   "op": "add"
+                },
+                {
+                  "value": {
+                    "primaryTimeZone": "Europe/London"
+                  },
+                  "path": "/timeZoneConventions",
+                  "op": "add"
                 }
               ]
             },
@@ -74321,6 +74367,13 @@
                 {
                   "value": 2,
                   "path": "/decimalPlaces",
+                  "op": "add"
+                },
+                {
+                  "value": {
+                    "primaryTimeZone": "Europe/London"
+                  },
+                  "path": "/timeZoneConventions",
                   "op": "add"
                 }
               ]
@@ -74375,6 +74428,13 @@
                   "value": 2,
                   "path": "/decimalPlaces",
                   "op": "add"
+                },
+                {
+                  "value": {
+                    "primaryTimeZone": "Europe/London"
+                  },
+                  "path": "/timeZoneConventions",
+                  "op": "add"
                 }
               ]
             },
@@ -74427,6 +74487,13 @@
                 {
                   "value": 2,
                   "path": "/decimalPlaces",
+                  "op": "add"
+                },
+                {
+                  "value": {
+                    "primaryTimeZone": "Europe/London"
+                  },
+                  "path": "/timeZoneConventions",
                   "op": "add"
                 }
               ]
@@ -74591,7 +74658,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               },
               "application/json": {
@@ -74747,7 +74817,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               },
               "text/json": {
@@ -74903,7 +74976,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               }
             }
@@ -75986,7 +76062,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               },
               "application/json": {
@@ -76142,7 +76221,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               },
               "text/json": {
@@ -76298,7 +76380,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               }
             }
@@ -77770,7 +77855,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               },
               "application/json": {
@@ -77926,7 +78014,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               },
               "text/json": {
@@ -78082,7 +78173,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               }
             }
@@ -83667,7 +83761,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               },
               "application/json": {
@@ -83823,7 +83920,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               },
               "text/json": {
@@ -83979,7 +84079,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               }
             }
@@ -86629,7 +86732,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               },
               "application/json": {
@@ -86785,7 +86891,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               },
               "text/json": {
@@ -86941,7 +87050,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               }
             }
@@ -87396,7 +87508,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               },
               "application/json": {
@@ -87552,7 +87667,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               },
               "text/json": {
@@ -87708,7 +87826,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               }
             }
@@ -88019,7 +88140,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               },
               "application/json": {
@@ -88175,7 +88299,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               },
               "text/json": {
@@ -88331,7 +88458,10 @@
                       "distributionPaymentType": "Gross",
                       "hedging": "None"
                     }
-                  ]
+                  ],
+                  "timeZoneConventions": {
+                    "primaryTimeZone": "Europe/London"
+                  }
                 }
               }
             }
@@ -104298,7 +104428,10 @@
                               "distributionPaymentType": "Gross",
                               "hedging": "None"
                             }
-                          ]
+                          ],
+                          "timeZoneConventions": {
+                            "primaryTimeZone": "Europe/London"
+                          }
                         }
                       ],
                       "allocationGroups": [
@@ -104528,7 +104661,10 @@
                               "distributionPaymentType": "Gross",
                               "hedging": "None"
                             }
-                          ]
+                          ],
+                          "timeZoneConventions": {
+                            "primaryTimeZone": "Europe/London"
+                          }
                         }
                       ],
                       "allocationGroups": [
@@ -104758,7 +104894,10 @@
                               "distributionPaymentType": "Gross",
                               "hedging": "None"
                             }
-                          ]
+                          ],
+                          "timeZoneConventions": {
+                            "primaryTimeZone": "Europe/London"
+                          }
                         }
                       ],
                       "allocationGroups": [
@@ -105527,7 +105666,10 @@
                           "distributionPaymentType": "Gross",
                           "hedging": "None"
                         }
-                      ]
+                      ],
+                      "timeZoneConventions": {
+                        "primaryTimeZone": "Europe/London"
+                      }
                     }
                   ],
                   "allocationGroups": [
@@ -105779,7 +105921,10 @@
                           "distributionPaymentType": "Gross",
                           "hedging": "None"
                         }
-                      ]
+                      ],
+                      "timeZoneConventions": {
+                        "primaryTimeZone": "Europe/London"
+                      }
                     }
                   ],
                   "allocationGroups": [
@@ -106031,7 +106176,10 @@
                           "distributionPaymentType": "Gross",
                           "hedging": "None"
                         }
-                      ]
+                      ],
+                      "timeZoneConventions": {
+                        "primaryTimeZone": "Europe/London"
+                      }
                     }
                   ],
                   "allocationGroups": [
@@ -106394,7 +106542,10 @@
                           "distributionPaymentType": "Gross",
                           "hedging": "None"
                         }
-                      ]
+                      ],
+                      "timeZoneConventions": {
+                        "primaryTimeZone": "Europe/London"
+                      }
                     }
                   ],
                   "allocationGroups": [
@@ -106646,7 +106797,10 @@
                           "distributionPaymentType": "Gross",
                           "hedging": "None"
                         }
-                      ]
+                      ],
+                      "timeZoneConventions": {
+                        "primaryTimeZone": "Europe/London"
+                      }
                     }
                   ],
                   "allocationGroups": [
@@ -106898,7 +107052,10 @@
                           "distributionPaymentType": "Gross",
                           "hedging": "None"
                         }
-                      ]
+                      ],
+                      "timeZoneConventions": {
+                        "primaryTimeZone": "Europe/London"
+                      }
                     }
                   ],
                   "allocationGroups": [
@@ -107701,7 +107858,10 @@
                           "distributionPaymentType": "Gross",
                           "hedging": "None"
                         }
-                      ]
+                      ],
+                      "timeZoneConventions": {
+                        "primaryTimeZone": "Europe/London"
+                      }
                     }
                   ],
                   "allocationGroups": [
@@ -107953,7 +108113,10 @@
                           "distributionPaymentType": "Gross",
                           "hedging": "None"
                         }
-                      ]
+                      ],
+                      "timeZoneConventions": {
+                        "primaryTimeZone": "Europe/London"
+                      }
                     }
                   ],
                   "allocationGroups": [
@@ -108205,7 +108368,10 @@
                           "distributionPaymentType": "Gross",
                           "hedging": "None"
                         }
-                      ]
+                      ],
+                      "timeZoneConventions": {
+                        "primaryTimeZone": "Europe/London"
+                      }
                     }
                   ],
                   "allocationGroups": [
@@ -108911,7 +109077,10 @@
                           "distributionPaymentType": "Gross",
                           "hedging": "None"
                         }
-                      ]
+                      ],
+                      "timeZoneConventions": {
+                        "primaryTimeZone": "Europe/London"
+                      }
                     }
                   ],
                   "allocationGroups": [
@@ -109163,7 +109332,10 @@
                           "distributionPaymentType": "Gross",
                           "hedging": "None"
                         }
-                      ]
+                      ],
+                      "timeZoneConventions": {
+                        "primaryTimeZone": "Europe/London"
+                      }
                     }
                   ],
                   "allocationGroups": [
@@ -109415,7 +109587,10 @@
                           "distributionPaymentType": "Gross",
                           "hedging": "None"
                         }
-                      ]
+                      ],
+                      "timeZoneConventions": {
+                        "primaryTimeZone": "Europe/London"
+                      }
                     }
                   ],
                   "allocationGroups": [
@@ -109767,7 +109942,10 @@
                           "distributionPaymentType": "Gross",
                           "hedging": "None"
                         }
-                      ]
+                      ],
+                      "timeZoneConventions": {
+                        "primaryTimeZone": "Europe/London"
+                      }
                     }
                   ],
                   "allocationGroups": [
@@ -110019,7 +110197,10 @@
                           "distributionPaymentType": "Gross",
                           "hedging": "None"
                         }
-                      ]
+                      ],
+                      "timeZoneConventions": {
+                        "primaryTimeZone": "Europe/London"
+                      }
                     }
                   ],
                   "allocationGroups": [
@@ -110271,7 +110452,10 @@
                           "distributionPaymentType": "Gross",
                           "hedging": "None"
                         }
-                      ]
+                      ],
+                      "timeZoneConventions": {
+                        "primaryTimeZone": "Europe/London"
+                      }
                     }
                   ],
                   "allocationGroups": [
@@ -317597,6 +317781,9 @@
           "partnershipAccountingPortfolioId": {
             "$ref": "#/components/schemas/ResourceId"
           },
+          "timeZoneConventions": {
+            "$ref": "#/components/schemas/TimeZoneConventions"
+          },
           "links": {
             "type": "array",
             "items": {
@@ -318781,6 +318968,9 @@
           },
           "partnershipAccountingPortfolioId": {
             "$ref": "#/components/schemas/ResourceId"
+          },
+          "timeZoneConventions": {
+            "$ref": "#/components/schemas/TimeZoneConventions"
           }
         },
         "additionalProperties": false,
@@ -321155,7 +321345,7 @@
             "maxLength": 50,
             "minLength": 0,
             "type": "string",
-            "description": "The IANA timezone identifier (e.g. \"America/New_York\", \"Asia/Hong_Kong\") to use when flooring\r\nday-based lookback windows to local midnight. When not set, day-boundary flooring uses UTC.",
+            "description": "The IANA timezone identifier (e.g. \"America/New_York\", \"Asia/Hong_Kong\") to use when flooring\r\nday-based lookback windows to local midnight. When not set, the fund's primary time zone is used,\r\nor UTC if the fund has none.",
             "nullable": true
           }
         },
