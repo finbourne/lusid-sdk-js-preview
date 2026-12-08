@@ -9,7 +9,7 @@
       "url": "https://www.finbourne.com",
       "email": "info@finbourne.com"
     },
-    "version": "2.0.1778",
+    "version": "2.0.1779",
     "x-logo": {
       "url": "https://www.lusid.com/app/assets/logo_white.png",
       "backgroundColor": "#415464"
@@ -214199,7 +214199,7 @@
         "tags": [
           "Settlement Activity"
         ],
-        "summary": "[EARLY ACCESS] QuerySettlementActivity: Query Settlement Activity",
+        "summary": "QuerySettlementActivity: Query Settlement Activity",
         "description": "Queries settlement activity (Expected and Settled) for the specified portfolios and/or portfolio groups.",
         "operationId": "QuerySettlementActivity",
         "requestBody": {
@@ -214457,7 +214457,7 @@
             "oauth2": []
           }
         ],
-        "x-fbn-apistatus": "EarlyAccess"
+        "x-fbn-apistatus": "Stable"
       }
     },
     "/api/simpleposition/{scope}": {
@@ -264481,7 +264481,8 @@
                         "RECLAIM-RECEIPT-1"
                       ],
                       "held": 0,
-                      "windfall": 0
+                      "windfall": 0,
+                      "flags": []
                     }
                   ],
                   "href": "https://example.lusid.com/api/withholdingtax/claims/$query",
@@ -264518,7 +264519,8 @@
                         "RECLAIM-RECEIPT-1"
                       ],
                       "held": 0,
-                      "windfall": 0
+                      "windfall": 0,
+                      "flags": []
                     }
                   ],
                   "href": "https://example.lusid.com/api/withholdingtax/claims/$query",
@@ -264555,7 +264557,8 @@
                         "RECLAIM-RECEIPT-1"
                       ],
                       "held": 0,
-                      "windfall": 0
+                      "windfall": 0,
+                      "flags": []
                     }
                   ],
                   "href": "https://example.lusid.com/api/withholdingtax/claims/$query",
@@ -329244,6 +329247,12 @@
                 "format": "int32",
                 "nullable": true
               },
+              "prorationRate": {
+                "type": "number",
+                "description": "The fraction of the instructed units that the issuer allocates. Defaults to 1, the whole instruction.\r\nMust be greater than 0 and less than or equal to 1. The call acts on the instructed units multiplied by\r\nthis rate, rounded down to a whole unit when the rate is less than 1. The units removed, the cash paid,\r\nthe new units and the cost follow the accepted units. The units not accepted stay on the partly-paid\r\nline at their own cost. Send the units that the holder instructed, not the units that the issuer allocated.",
+                "format": "double",
+                "default": 1
+              },
               "instrumentEventType": {
                 "enum": [
                   "TransitionEvent",
@@ -352813,7 +352822,7 @@
             "maxLength": 16384,
             "minLength": 0,
             "type": "string",
-            "description": "The formula gives the value of the property. The value must be of the property's type. A formula cannot populate an Int property, because its numbers are decimal. A null value means that the property has no value. The formula can read resultType, resultCardinality, resultLifecycle, exception.status, exception.closureType, exception.asAtClosed, exception.asAtClosureInvalidated, review.status, review.decision, review.decisionGroup.groupNumber, review.asAtDecided, review.propagateUntil and review.propagated. It can read the streak: streak.age and streak.countInstances, age and countInstances on streak.differenceStreak and streak.openStreak, streak.predecessor.streakTypes, and the fields of a RecAgedResult on streak.startResult, streak.predecessor.result and each sub-streak's startResult. An age is a period, which you compare with an ISO 8601 duration such as P5D. On a sub-streak that the predecessor does not extend, the age is zero and the count and startResult are null. A cleared result keeps the streak of its last run, so its ages stop growing. On a result without a streak, every streak field is null. In a comparison, a formula reads a null countInstances, runNumber or firstRunSeen as zero, also on a sub-streak that the predecessor does not extend. For example, streak.countInstances lt 2 is true on a result without a streak. Every other comparison on a null field is false, also inside not (...). The exception is eq when both sides are null. Use exists or not exists to check for the streak first, for example: if(streak not exists) then 'First' else if(streak.age lt P2D) then 'New' else 'Watch'. It reads rules by name as CoreRules[name] and AggregateRules[name]. Each rule has .leftValue, .rightValue and .appliedTolerance.toleranceType. Each aggregate rule also has .difference. You can compare CoreRules[name] with no side by eq, in or startswith. The comparison is true if either side matches. With neq, not in or not startswith, it is true if no side matches. Ordering comparisons must name the side. Comparisons ignore case and accents."
+            "description": "The formula gives the value of the property. The value must be of the property's type. A formula cannot populate an Int property, because its numbers are decimal. A null value means that the property has no value. The formula can read resultType, resultCardinality, resultLifecycle, exception.status, exception.closureType, exception.asAtClosed, exception.asAtClosureInvalidated, review.status, review.decision, review.decisionGroup.groupNumber, review.asAtDecided, review.propagateUntil and review.propagated. It can read the streak: streak.age, streak.countInstances and streak.countComments, age, countInstances and countComments on streak.differenceStreak and streak.openStreak, streak.predecessor.streakTypes, streak.latestComment.streakTypes, the fields of streak.latestComment.comment, and the fields of a RecAgedResult on streak.startResult, streak.predecessor.result, streak.latestComment.result and each sub-streak's startResult. An age is a period, which you compare with an ISO 8601 duration such as P5D. On a sub-streak that the predecessor does not extend, the age is zero and the count and startResult are null. A cleared result keeps the streak of its last run, so its ages stop growing. On a result without a streak, every streak field is null. In a comparison, a formula reads a null countInstances, countComments, runNumber or firstRunSeen as zero, also on a sub-streak that the predecessor does not extend. For example, streak.countInstances lt 2 is true on a result without a streak. Every other comparison on a null field is false, also inside not (...). The exception is eq when both sides are null. Use exists or not exists to check for the streak first, for example: if(streak not exists) then 'First' else if(streak.age lt P2D) then 'New' else 'Watch'. It reads rules by name as CoreRules[name] and AggregateRules[name]. Each rule has .leftValue, .rightValue and .appliedTolerance.toleranceType. Each aggregate rule also has .difference. You can compare CoreRules[name] with no side by eq, in or startswith. The comparison is true if either side matches. With neq, not in or not startswith, it is true if no side matches. Ordering comparisons must name the side. Comparisons ignore case and accents."
           },
           "overwriteManualEditsOnReRun": {
             "type": "boolean",
@@ -361013,12 +361022,12 @@
           },
           "runNumber": {
             "type": "integer",
-            "description": "The result's latest run as at the stamp, or as last recorded if the result can no longer be read.",
+            "description": "The result's latest run as at the stamp.",
             "format": "int32"
           },
           "runAsAt": {
             "type": "string",
-            "description": "The asAt datetime of the result's latest run as at the stamp, or as last recorded if the result can no longer be read.",
+            "description": "The asAt datetime of the result's latest run as at the stamp.",
             "format": "date-time"
           },
           "firstRunSeen": {
@@ -361037,16 +361046,16 @@
           "exceptionStatus": {
             "minLength": 1,
             "type": "string",
-            "description": "The result's exception status as at the stamp, or as last recorded if the result can no longer be read: Open or Closed. Available values: Open, Closed."
+            "description": "The result's exception status as at the stamp: Open or Closed. Available values: Open, Closed."
           },
           "closureType": {
             "type": "string",
-            "description": "The result's exception closure type as at the stamp, or as last recorded if the result can no longer be read. Null while the exception is open. Available values: Cleared, Accepted, ForceMatched.",
+            "description": "The result's exception closure type as at the stamp. Null while the exception is open. Available values: Cleared, Accepted, ForceMatched.",
             "nullable": true
           }
         },
         "additionalProperties": false,
-        "description": "A summary of a rec result in another instance, as at the stamp, or as last recorded if the result can no longer be read."
+        "description": "A summary of a rec result in another instance, as at the stamp."
       },
       "RecallableCapitalExpiryEvent": {
         "allOf": [
@@ -363959,6 +363968,7 @@
       "RecResultStreak": {
         "required": [
           "age",
+          "countComments",
           "countInstances",
           "differenceStreak",
           "openStreak",
@@ -363990,10 +364000,44 @@
           },
           "openStreak": {
             "$ref": "#/components/schemas/RecResultSubStreak"
+          },
+          "countComments": {
+            "type": "integer",
+            "description": "The number of comments on all earlier members of the streak, open or closed, as they stood at this result's latest run. Comments on a member whose result has since been cleared are not counted. Read from the members' current comments at the run, so a comment added, edited or deleted later shows when this instance is re-run.",
+            "format": "int32"
+          },
+          "latestComment": {
+            "$ref": "#/components/schemas/RecResultStreakComment"
           }
         },
         "additionalProperties": false,
         "description": "The run of consecutive instances, ending at this result, in which the same result was produced, with its\r\ndifference and open sub-streaks."
+      },
+      "RecResultStreakComment": {
+        "required": [
+          "comment",
+          "result",
+          "streakTypes"
+        ],
+        "type": "object",
+        "properties": {
+          "result": {
+            "$ref": "#/components/schemas/RecAgedResult"
+          },
+          "streakTypes": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "That member's streaks relative to this result: always Core, Difference if every link from that member to this result is Difference, and Open if that member is in the open sub-streak. Available values: Core, Difference, Open."
+          },
+          "comment": {
+            "$ref": "#/components/schemas/RecUserComment"
+          }
+        },
+        "additionalProperties": false,
+        "description": "The latest comment on an earlier member of a streak, with the member it was written on."
       },
       "RecResultStreakMember": {
         "required": [
@@ -364039,7 +364083,7 @@
             "items": {
               "type": "string"
             },
-            "description": "Which streaks the predecessor extends: always Core, and Difference if the aggregate rule differences are unchanged. Open is not set yet. Available values: Core, Difference, Open."
+            "description": "Which streaks the predecessor extends: always Core, Difference if the aggregate rule differences are unchanged, and Open if the exceptions of the predecessor and of this result are open. Available values: Core, Difference, Open."
           }
         },
         "additionalProperties": false,
@@ -364047,7 +364091,8 @@
       },
       "RecResultSubStreak": {
         "required": [
-          "age"
+          "age",
+          "countComments"
         ],
         "type": "object",
         "properties": {
@@ -364066,6 +364111,11 @@
           },
           "startResult": {
             "$ref": "#/components/schemas/RecAgedResult"
+          },
+          "countComments": {
+            "type": "integer",
+            "description": "The number of comments on the earlier members of the sub-streak, as they stood at this result's latest run. 0 when the predecessor does not extend the sub-streak.",
+            "format": "int32"
           }
         },
         "additionalProperties": false,
@@ -391547,7 +391597,7 @@
             "items": {
               "$ref": "#/components/schemas/AdditionalRecipeReference"
             },
-            "description": "Further recipes to value the same request under, one after another. Each is valued as if it were the recipe\r\nof a separate request and returned as one block of additionalResults. Early access: off unless enabled for the client.",
+            "description": "Further recipes to value the same request under, one after another, each returned as one block of additionalResults as if it were the recipe of a separate request. Early access: off unless enabled for the client.\r\nEach must match the recipe on every setting that changes which rows exist, and groupBy, sort and filters may only use keys whose value is the same under every recipe.",
             "nullable": true
           }
         },
@@ -393664,6 +393714,14 @@
             "type": "string",
             "description": "Why a claim that still owes money has no deadline although its portfolio has a claim deadline dataset: NoDeadlineRow when no claim deadline was in force on the pay date for the tax market of the claim, or NoTaxMarket when the claim has no tax market. The rows of one claim id owe money together, so a row can show a reason when another row of its claim owes. Null for any other claim. Available values: NoDeadlineRow, NoTaxMarket.",
             "nullable": true
+          },
+          "flags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "The reasons to look at the claim at the effective datetime of the list, in a fixed order: Expired when the claim still owes money after its deadline, NoDeadline when the claim still owes money and no claim deadline applies to it, CashHeld when a part of the claim holds cash beyond its amount, also when another part still owes money, Overreceived when a correction caused held cash, and CorrectedUp when a correction raised the claim after a write-off. A flag is for the whole claim, so every part of one dividend's claim shows the same flags. Empty when the claim has none. Available values: Expired, NoDeadline, CashHeld, Overreceived, CorrectedUp.",
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -394194,7 +394252,7 @@
             "maxLength": 512,
             "minLength": 1,
             "type": "string",
-            "description": "The name of the matching dimension this declaration populates, as it appears in the dataset field schema. A declaration naming a dimension neither dataset has is rejected. The value read for the dimension named investmentCountry is also stamped on the transaction as its tax market, in the property Transaction/system/WhtTaxMarket, so give that dimension a source that reads the instrument's country. The name is case-sensitive: a dimension with any other name gives no tax market, and a name that differs from it only in case is rejected."
+            "description": "The name of the matching dimension this declaration populates, as it appears in the dataset field schema. A declaration naming a dimension neither dataset has is rejected. The value read for the dimension named investmentCountry is also stamped on the transaction as its tax market, in the property Transaction/system/WhtTaxMarket, so give that dimension a source that reads the instrument's country. The name is case-sensitive: a dimension with any other name gives no tax market, and a name that differs from it only in case is rejected. The value read for the dimension named instrumentType is also stamped on the transaction as its instrument type, in the property Transaction/system/WhtInstrumentType, so give that dimension a source that reads your own class of the instrument. The name is case-sensitive: a dimension with any other name gives no instrument type, and a name that differs from it only in case is rejected."
           },
           "source": {
             "maxLength": 512,

@@ -1841,6 +1841,7 @@ export * from './recResultSet';
 export * from './recResultSetApprovalDecisionRequest';
 export * from './recResultSettlementActivityItem';
 export * from './recResultStreak';
+export * from './recResultStreakComment';
 export * from './recResultStreakMember';
 export * from './recResultStreakPredecessor';
 export * from './recResultSubStreak';
@@ -4469,6 +4470,7 @@ import { RecResultSet } from './recResultSet';
 import { RecResultSetApprovalDecisionRequest } from './recResultSetApprovalDecisionRequest';
 import { RecResultSettlementActivityItem } from './recResultSettlementActivityItem';
 import { RecResultStreak } from './recResultStreak';
+import { RecResultStreakComment } from './recResultStreakComment';
 import { RecResultStreakMember } from './recResultStreakMember';
 import { RecResultStreakPredecessor } from './recResultStreakPredecessor';
 import { RecResultSubStreak } from './recResultSubStreak';
@@ -7923,6 +7925,7 @@ let typeMap: {[index: string]: any} = {
     "RecResultSetApprovalDecisionRequest": RecResultSetApprovalDecisionRequest,
     "RecResultSettlementActivityItem": RecResultSettlementActivityItem,
     "RecResultStreak": RecResultStreak,
+    "RecResultStreakComment": RecResultStreakComment,
     "RecResultStreakMember": RecResultStreakMember,
     "RecResultStreakPredecessor": RecResultStreakPredecessor,
     "RecResultSubStreak": RecResultSubStreak,
