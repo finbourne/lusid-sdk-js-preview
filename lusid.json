@@ -9,7 +9,7 @@
       "url": "https://www.finbourne.com",
       "email": "info@finbourne.com"
     },
-    "version": "2.0.1779",
+    "version": "2.0.1780",
     "x-logo": {
       "url": "https://www.lusid.com/app/assets/logo_white.png",
       "backgroundColor": "#415464"
@@ -300918,16 +300918,16 @@
           "pricingMethod": {
             "minLength": 1,
             "type": "string",
-            "description": "How the legs are priced. 'AtCost' uses the cost per unit of the outgoing holding; 'AtPrice' uses the supplied TransactionPriceOut, which is then required. Available values: AtCost, AtPrice."
+            "description": "How the legs are priced. 'AtCost' uses the cost per unit of the outgoing holding; 'AtPrice' uses the supplied TransactionPriceOut, which is then required for anything but a transfer of cash. Available values: AtCost, AtPrice."
           },
           "taxLotStructure": {
             "type": "string",
-            "description": "What happens to the tax lots of the outgoing position. Defaults to 'Consolidate'. 'Preserve' carries each outgoing lot onto the incoming position; it is not supported when the incoming portfolio uses the AverageCost or Default accounting method, or across share classes in different currencies. Available values: Consolidate, Preserve.",
+            "description": "What happens to the tax lots of the outgoing position. Defaults to 'Consolidate'. 'Preserve' carries each outgoing lot onto the incoming position; it is not supported when the incoming portfolio uses the AverageCost or Default accounting method, across share classes in different currencies, or for a transfer of cash. Available values: Consolidate, Preserve.",
             "nullable": true
           },
           "unitsOut": {
             "type": "number",
-            "description": "The number of units to move out. Must be greater than zero.",
+            "description": "The number of units to move out. Must be greater than zero. A transfer of cash may move more than the outgoing portfolio holds and take it overdrawn; any other instrument may not.",
             "format": "double"
           },
           "unitsIn": {
@@ -300982,7 +300982,7 @@
           },
           "transactionPriceOut": {
             "type": "number",
-            "description": "The unit price of the outgoing leg. Required when PricingMethod is 'AtPrice', and ignored when it is 'AtCost'.",
+            "description": "The unit price of the outgoing leg. Required when PricingMethod is 'AtPrice', and ignored when it is 'AtCost'. A transfer of cash is always priced at 1: it needs no price, and any other price is refused.",
             "format": "double",
             "nullable": true
           },
@@ -301050,13 +301050,13 @@
           },
           "transactionToPortfolioRateOut": {
             "type": "number",
-            "description": "The rate from the outgoing leg's trade currency to the outgoing portfolio's base currency, applied whenever supplied.",
+            "description": "The rate from the outgoing leg's trade currency to the outgoing portfolio's base currency, applied whenever supplied. For a transfer of cash in another currency, a rate not supplied is looked up through the outgoing portfolio's recipe on the outgoing trade date.",
             "format": "double",
             "nullable": true
           },
           "transactionToPortfolioRateIn": {
             "type": "number",
-            "description": "The rate from the incoming leg's trade currency to the incoming portfolio's base currency. Required when the two portfolios have different base currencies, and applied whenever supplied.",
+            "description": "The rate from the incoming leg's trade currency to the incoming portfolio's base currency. Required when the two portfolios have different base currencies, and applied whenever supplied. For a transfer of cash in another currency, a rate not supplied is looked up through the incoming portfolio's recipe on the incoming trade date.",
             "format": "double",
             "nullable": true
           },
@@ -308780,16 +308780,16 @@
           "pricingMethod": {
             "minLength": 1,
             "type": "string",
-            "description": "How the legs are priced. 'AtCost' uses the cost per unit of the outgoing holding; 'AtPrice' uses the supplied TransactionPriceOut, which is then required. Available values: AtCost, AtPrice."
+            "description": "How the legs are priced. 'AtCost' uses the cost per unit of the outgoing holding; 'AtPrice' uses the supplied TransactionPriceOut, which is then required for anything but a transfer of cash. Available values: AtCost, AtPrice."
           },
           "taxLotStructure": {
             "type": "string",
-            "description": "What happens to the tax lots of the outgoing position. Defaults to 'Consolidate'. 'Preserve' carries each outgoing lot onto the incoming position; it is not supported when the incoming portfolio uses the AverageCost or Default accounting method, or across share classes in different currencies. Available values: Consolidate, Preserve.",
+            "description": "What happens to the tax lots of the outgoing position. Defaults to 'Consolidate'. 'Preserve' carries each outgoing lot onto the incoming position; it is not supported when the incoming portfolio uses the AverageCost or Default accounting method, across share classes in different currencies, or for a transfer of cash. Available values: Consolidate, Preserve.",
             "nullable": true
           },
           "unitsOut": {
             "type": "number",
-            "description": "The number of units to move out. Must be greater than zero.",
+            "description": "The number of units to move out. Must be greater than zero. A transfer of cash may move more than the outgoing portfolio holds and take it overdrawn; any other instrument may not.",
             "format": "double"
           },
           "unitsIn": {
@@ -308844,7 +308844,7 @@
           },
           "transactionPriceOut": {
             "type": "number",
-            "description": "The unit price of the outgoing leg. Required when PricingMethod is 'AtPrice', and ignored when it is 'AtCost'.",
+            "description": "The unit price of the outgoing leg. Required when PricingMethod is 'AtPrice', and ignored when it is 'AtCost'. A transfer of cash is always priced at 1: it needs no price, and any other price is refused.",
             "format": "double",
             "nullable": true
           },
@@ -308912,13 +308912,13 @@
           },
           "transactionToPortfolioRateOut": {
             "type": "number",
-            "description": "The rate from the outgoing leg's trade currency to the outgoing portfolio's base currency, applied whenever supplied.",
+            "description": "The rate from the outgoing leg's trade currency to the outgoing portfolio's base currency, applied whenever supplied. For a transfer of cash in another currency, a rate not supplied is looked up through the outgoing portfolio's recipe on the outgoing trade date.",
             "format": "double",
             "nullable": true
           },
           "transactionToPortfolioRateIn": {
             "type": "number",
-            "description": "The rate from the incoming leg's trade currency to the incoming portfolio's base currency. Required when the two portfolios have different base currencies, and applied whenever supplied.",
+            "description": "The rate from the incoming leg's trade currency to the incoming portfolio's base currency. Required when the two portfolios have different base currencies, and applied whenever supplied. For a transfer of cash in another currency, a rate not supplied is looked up through the incoming portfolio's recipe on the incoming trade date.",
             "format": "double",
             "nullable": true
           },
@@ -378588,7 +378588,7 @@
             "additionalProperties": {
               "$ref": "#/components/schemas/ErrorDetail"
             },
-            "description": "The identifiers of blocks that could not be swept, along with a reason for their failure.",
+            "description": "The identifiers of blocks that could not be swept, along with the reasons. The errorDetails of each block has one entry for each reason, giving the type, scope and code of the entity the reason is about, the reason, and the value it refers to.",
             "nullable": true
           }
         },
