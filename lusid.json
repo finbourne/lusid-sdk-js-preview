@@ -9,7 +9,7 @@
       "url": "https://www.finbourne.com",
       "email": "info@finbourne.com"
     },
-    "version": "2.0.1783",
+    "version": "2.0.1784",
     "x-logo": {
       "url": "https://www.lusid.com/app/assets/logo_white.png",
       "backgroundColor": "#415464"
@@ -340254,7 +340254,8 @@
           "LimitAdjustment",
           "BalanceAdjustment",
           "Deferred",
-          "CashDeferred"
+          "CashDeferred",
+          "VariationMarginAccrued"
         ],
         "type": "string"
       },
@@ -353948,6 +353949,12 @@
           },
           "custodianAccount": {
             "$ref": "#/components/schemas/CustodianAccount"
+          },
+          "variationMarginAccrued": {
+            "$ref": "#/components/schemas/CurrencyAndAmount"
+          },
+          "variationMarginAccruedPortfolioCcy": {
+            "$ref": "#/components/schemas/CurrencyAndAmount"
           }
         },
         "additionalProperties": false,
@@ -378934,6 +378941,18 @@
           },
           "chargeableGainsTakeOn": {
             "$ref": "#/components/schemas/ChargeableGainsTakeOn"
+          },
+          "variationMarginAccrued": {
+            "type": "number",
+            "description": "The accrued interest already settled through variation margin on the tax-lot, in the settlement currency.",
+            "format": "double",
+            "nullable": true
+          },
+          "variationMarginAccruedPortfolioCcy": {
+            "type": "number",
+            "description": "The accrued interest already settled through variation margin on the tax-lot, in the portfolio currency.",
+            "format": "double",
+            "nullable": true
           }
         },
         "additionalProperties": false,
@@ -379009,6 +379028,18 @@
           },
           "chargeableGainsTakeOn": {
             "$ref": "#/components/schemas/ChargeableGainsTakeOn"
+          },
+          "variationMarginAccrued": {
+            "type": "number",
+            "description": "The accrued interest already settled through variation margin on the tax-lot, in the settlement currency.",
+            "format": "double",
+            "nullable": true
+          },
+          "variationMarginAccruedPortfolioCcy": {
+            "type": "number",
+            "description": "The accrued interest already settled through variation margin on the tax-lot, in the portfolio currency.",
+            "format": "double",
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -382857,10 +382888,11 @@
               "LimitAdjustment",
               "BalanceAdjustment",
               "Deferred",
-              "CashDeferred"
+              "CashDeferred",
+              "VariationMarginAccrued"
             ],
             "type": "string",
-            "description": "Movement types determine the impact of the movement on the holdings. Available values: Settlement, Traded, StockMovement, FutureCash, Commitment, Receivable, CashSettlement, CashForward, CashCommitment, CashReceivable, Accrual, CashAccrual, ForwardFx, CashFxForward, Carry, CarryAsPnl, VariationMargin, Capital, Fee, LimitAdjustment, BalanceAdjustment, Deferred, CashDeferred."
+            "description": "Movement types determine the impact of the movement on the holdings. Available values: Settlement, Traded, StockMovement, FutureCash, Commitment, Receivable, CashSettlement, CashForward, CashCommitment, CashReceivable, Accrual, CashAccrual, ForwardFx, CashFxForward, Carry, CarryAsPnl, VariationMargin, Capital, Fee, LimitAdjustment, BalanceAdjustment, Deferred, CashDeferred, VariationMarginAccrued."
           },
           "side": {
             "minLength": 1,
@@ -382936,10 +382968,11 @@
               "LimitAdjustment",
               "BalanceAdjustment",
               "Deferred",
-              "CashDeferred"
+              "CashDeferred",
+              "VariationMarginAccrued"
             ],
             "type": "string",
-            "description": "The movement types. Available values: Settlement, Traded, StockMovement, FutureCash, Commitment, Receivable, CashSettlement, CashForward, CashCommitment, CashReceivable, Accrual, CashAccrual, ForwardFx, CashFxForward, Carry, CarryAsPnl, VariationMargin, Capital, Fee, LimitAdjustment, BalanceAdjustment, Deferred, CashDeferred."
+            "description": "The movement types. Available values: Settlement, Traded, StockMovement, FutureCash, Commitment, Receivable, CashSettlement, CashForward, CashCommitment, CashReceivable, Accrual, CashAccrual, ForwardFx, CashFxForward, Carry, CarryAsPnl, VariationMargin, Capital, Fee, LimitAdjustment, BalanceAdjustment, Deferred, CashDeferred, VariationMarginAccrued."
           },
           "side": {
             "minLength": 1,
@@ -384456,7 +384489,7 @@
           "movementTypes": {
             "minLength": 1,
             "type": "string",
-            "description": "Movement types determine the impact of the movement on the holdings. Available values: Settlement, Traded, StockMovement, FutureCash, Commitment, Receivable, CashSettlement, CashForward, CashCommitment, CashReceivable, Accrual, CashAccrual, ForwardFx, CashFxForward, Carry, CarryAsPnl, VariationMargin, Capital, Fee, LimitAdjustment, BalanceAdjustment, Deferred, CashDeferred."
+            "description": "Movement types determine the impact of the movement on the holdings. Available values: Settlement, Traded, StockMovement, FutureCash, Commitment, Receivable, CashSettlement, CashForward, CashCommitment, CashReceivable, Accrual, CashAccrual, ForwardFx, CashFxForward, Carry, CarryAsPnl, VariationMargin, Capital, Fee, LimitAdjustment, BalanceAdjustment, Deferred, CashDeferred, VariationMarginAccrued."
           },
           "side": {
             "maxLength": 64,
