@@ -9,7 +9,7 @@
       "url": "https://www.finbourne.com",
       "email": "info@finbourne.com"
     },
-    "version": "2.0.1785",
+    "version": "2.0.1786",
     "x-logo": {
       "url": "https://www.lusid.com/app/assets/logo_white.png",
       "backgroundColor": "#415464"
@@ -42565,6 +42565,7 @@
                     "scope": "Equities",
                     "code": "GlobalEquityFund"
                   },
+                  "group": "Instrument/default/Issuer=ACME Corp",
                   "type": "Failure",
                   "status": "Open",
                   "effectiveAt": "2026-11-02T18:00:00.0000000+00:00",
@@ -42607,6 +42608,7 @@
                     "scope": "Equities",
                     "code": "GlobalEquityFund"
                   },
+                  "group": "Instrument/default/Issuer=ACME Corp",
                   "type": "Failure",
                   "status": "Open",
                   "effectiveAt": "2026-11-02T18:00:00.0000000+00:00",
@@ -42649,6 +42651,7 @@
                     "scope": "Equities",
                     "code": "GlobalEquityFund"
                   },
+                  "group": "Instrument/default/Issuer=ACME Corp",
                   "type": "Failure",
                   "status": "Open",
                   "effectiveAt": "2026-11-02T18:00:00.0000000+00:00",
@@ -43143,7 +43146,8 @@
                             }
                           }
                         },
-                        "schedule": "PreAndPostTrade"
+                        "schedule": "PreAndPostTrade",
+                        "effectiveFrom": "2026-01-01T00:00:00.0000000+00:00"
                       },
                       "source": "Direct"
                     }
@@ -43198,7 +43202,8 @@
                             }
                           }
                         },
-                        "schedule": "PreAndPostTrade"
+                        "schedule": "PreAndPostTrade",
+                        "effectiveFrom": "2026-01-01T00:00:00.0000000+00:00"
                       },
                       "source": "Direct"
                     }
@@ -43253,7 +43258,8 @@
                             }
                           }
                         },
-                        "schedule": "PreAndPostTrade"
+                        "schedule": "PreAndPostTrade",
+                        "effectiveFrom": "2026-01-01T00:00:00.0000000+00:00"
                       },
                       "source": "Direct"
                     }
@@ -43728,7 +43734,8 @@
                     }
                   }
                 },
-                "schedule": "PreAndPostTrade"
+                "schedule": "PreAndPostTrade",
+                "effectiveFrom": "2026-01-01T00:00:00.0000000+00:00"
               }
             },
             "application/json": {
@@ -43771,7 +43778,8 @@
                     }
                   }
                 },
-                "schedule": "PreAndPostTrade"
+                "schedule": "PreAndPostTrade",
+                "effectiveFrom": "2026-01-01T00:00:00.0000000+00:00"
               }
             },
             "text/json": {
@@ -43814,7 +43822,8 @@
                     }
                   }
                 },
-                "schedule": "PreAndPostTrade"
+                "schedule": "PreAndPostTrade",
+                "effectiveFrom": "2026-01-01T00:00:00.0000000+00:00"
               }
             },
             "application/*+json": {
@@ -43857,7 +43866,8 @@
                     }
                   }
                 },
-                "schedule": "PreAndPostTrade"
+                "schedule": "PreAndPostTrade",
+                "effectiveFrom": "2026-01-01T00:00:00.0000000+00:00"
               }
             }
           }
@@ -43906,7 +43916,8 @@
                       }
                     }
                   },
-                  "schedule": "PreAndPostTrade"
+                  "schedule": "PreAndPostTrade",
+                  "effectiveFrom": "2026-01-01T00:00:00.0000000+00:00"
                 }
               },
               "application/json": {
@@ -43949,7 +43960,8 @@
                       }
                     }
                   },
-                  "schedule": "PreAndPostTrade"
+                  "schedule": "PreAndPostTrade",
+                  "effectiveFrom": "2026-01-01T00:00:00.0000000+00:00"
                 }
               },
               "text/json": {
@@ -43992,7 +44004,8 @@
                       }
                     }
                   },
-                  "schedule": "PreAndPostTrade"
+                  "schedule": "PreAndPostTrade",
+                  "effectiveFrom": "2026-01-01T00:00:00.0000000+00:00"
                 }
               }
             }
@@ -44210,7 +44223,8 @@
                     }
                   }
                 },
-                "schedule": "PreAndPostTrade"
+                "schedule": "PreAndPostTrade",
+                "effectiveFrom": "2026-01-01T00:00:00.0000000+00:00"
               }
             },
             "application/json": {
@@ -44253,7 +44267,8 @@
                     }
                   }
                 },
-                "schedule": "PreAndPostTrade"
+                "schedule": "PreAndPostTrade",
+                "effectiveFrom": "2026-01-01T00:00:00.0000000+00:00"
               }
             },
             "text/json": {
@@ -44296,7 +44311,8 @@
                     }
                   }
                 },
-                "schedule": "PreAndPostTrade"
+                "schedule": "PreAndPostTrade",
+                "effectiveFrom": "2026-01-01T00:00:00.0000000+00:00"
               }
             },
             "application/*+json": {
@@ -44339,7 +44355,8 @@
                     }
                   }
                 },
-                "schedule": "PreAndPostTrade"
+                "schedule": "PreAndPostTrade",
+                "effectiveFrom": "2026-01-01T00:00:00.0000000+00:00"
               }
             }
           }
@@ -44388,7 +44405,8 @@
                       }
                     }
                   },
-                  "schedule": "PreAndPostTrade"
+                  "schedule": "PreAndPostTrade",
+                  "effectiveFrom": "2026-01-01T00:00:00.0000000+00:00"
                 }
               },
               "application/json": {
@@ -44431,7 +44449,8 @@
                       }
                     }
                   },
-                  "schedule": "PreAndPostTrade"
+                  "schedule": "PreAndPostTrade",
+                  "effectiveFrom": "2026-01-01T00:00:00.0000000+00:00"
                 }
               },
               "text/json": {
@@ -44474,7 +44493,8 @@
                       }
                     }
                   },
-                  "schedule": "PreAndPostTrade"
+                  "schedule": "PreAndPostTrade",
+                  "effectiveFrom": "2026-01-01T00:00:00.0000000+00:00"
                 }
               }
             }
@@ -44606,7 +44626,8 @@
                       }
                     }
                   },
-                  "schedule": "PreAndPostTrade"
+                  "schedule": "PreAndPostTrade",
+                  "effectiveFrom": "2026-01-01T00:00:00.0000000+00:00"
                 }
               },
               "application/json": {
@@ -44649,7 +44670,8 @@
                       }
                     }
                   },
-                  "schedule": "PreAndPostTrade"
+                  "schedule": "PreAndPostTrade",
+                  "effectiveFrom": "2026-01-01T00:00:00.0000000+00:00"
                 }
               },
               "text/json": {
@@ -44692,7 +44714,8 @@
                       }
                     }
                   },
-                  "schedule": "PreAndPostTrade"
+                  "schedule": "PreAndPostTrade",
+                  "effectiveFrom": "2026-01-01T00:00:00.0000000+00:00"
                 }
               }
             }
@@ -76102,7 +76125,7 @@
           {
             "name": "auditMode",
             "in": "query",
-            "description": "When true, returns the stored valuation address keys instead of running the full aggregation engine, and returns no data if none are stored for the valuation point. Defaults to false.",
+            "description": "When true, builds the valuation from the values stored for the valuation point and does not run the valuation engine. The stored values are aggregated as the request specifies. Returns no data if none are stored, and fails if a requested metric is not among the stored values. Defaults to false.",
             "schema": {
               "type": "boolean",
               "default": false
@@ -294247,6 +294270,10 @@
           "portfolioId": {
             "$ref": "#/components/schemas/ResourceId"
           },
+          "group": {
+            "type": "string",
+            "nullable": true
+          },
           "type": {
             "type": "string",
             "description": "Available values: Warning, Failure.",
@@ -294311,7 +294338,7 @@
           }
         },
         "additionalProperties": false,
-        "description": "A post-trade compliance breach as returned by the API: one episode of a V3 compliance rule breaching for one\r\nportfolio, from the instant it was first raised, with every run that has seen it, oldest first."
+        "description": "A post-trade compliance breach as returned by the API: one episode of a V3 compliance rule breaching for one\r\nportfolio and one group of the rule's grouping, from the instant it was first raised, with every run that has seen it, oldest first."
       },
       "ComplianceBreachV3RunResponse": {
         "type": "object",
@@ -294330,7 +294357,7 @@
           }
         },
         "additionalProperties": false,
-        "description": "One compliance run that saw a breach: the run, the instant it evaluated at, and the result it had for the breach's\r\nrule and portfolio."
+        "description": "One compliance run that saw a breach: the run, the instant it evaluated at, and the result it had for the breach's\r\nrule, portfolio and group."
       },
       "ComplianceBreakdownGroupCounts": {
         "required": [
@@ -295764,6 +295791,16 @@
           "schedule": {
             "type": "string",
             "description": "Available values: PreTrade, PostTrade, PreAndPostTrade.",
+            "nullable": true
+          },
+          "effectiveFrom": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "effectiveUntil": {
+            "type": "string",
+            "format": "date-time",
             "nullable": true
           },
           "version": {
@@ -311832,6 +311869,12 @@
               "type": "string"
             },
             "description": "An array of strings denoting calendars used in calculating the option settlement date.",
+            "nullable": true
+          },
+          "underlyingFuturePointValue": {
+            "type": "number",
+            "description": "The value of one point of the underlying future's quoted price, per contract of the future, in the option's currency. Optional.\r\nThe option's contract size counts futures, so a point of the option's price is only an amount of money once it is multiplied by this.\r\nIf set, PV, gross trade amount and exposure are scaled by it as well as by the contract size.\r\nIf omitted, the option's own contract size alone scales its price. Set it only on an option whose underlying is a future.",
+            "format": "double",
             "nullable": true
           }
         },
@@ -328813,13 +328856,13 @@
               },
               "baseCPI": {
                 "type": "number",
-                "description": "BaseCPI value. This is optional, if not provided the BaseCPI value will be calculated from the BaseCPIDate,\r\nif that too is not present the StartDate will be used.\r\n            \r\nIf provided then this value will always set the BaseCPI on this bond.\r\n            \r\nThe BaseCPI of an inflation linked bond is calculated using the following logic:\r\n- If a BaseCPI value is provided, this is used.\r\n- Otherwise, if BaseCPIDate is provided, the CPI for this date is calculated and used.\r\n- Otherwise, the CPI for the StartDate is calculated and used.\r\n            \r\nNote that if both BaseCPI and BaseCPIDate are set, the BaseCPI value will be used and the BaseCPIDate\r\nwill be ignored but can still be added for informative purposes.\r\n            \r\nSome bonds are issued with a BaseCPI date that does not correspond to the StartDate CPI value, in this\r\ncase the value should be provided here or with the BaseCPIDate.",
+                "description": "BaseCPI value. This is optional, if not provided the BaseCPI value will be calculated from the BaseCPIDate,\r\nif that too is not present the StartDate will be used.\r\n            \r\nIf provided then this value will always set the BaseCPI on this bond.\r\n            \r\nThe BaseCPI of an inflation linked bond is calculated using the following logic:\r\n- If a BaseCPI value is provided, this is used.\r\n- Otherwise, if BaseCPIDate is provided, the CPI for this date is calculated and used.\r\n- Otherwise, the CPI for the StartDate is calculated and used.\r\n            \r\nNote that if both BaseCPI and BaseCPIDate are set, the BaseCPI value will be used and the BaseCPIDate\r\nwill be ignored but can still be added for informative purposes.\r\n            \r\nSome bonds are issued with a BaseCPI date that does not correspond to the StartDate CPI value, in this\r\ncase the value should be provided here or with the BaseCPIDate.\r\n            \r\nNot used for a Quarterly bond: its index ratio chains from the quarter of StartDate, so this value is accepted and has no effect.",
                 "format": "double",
                 "nullable": true
               },
               "baseCPIDate": {
                 "type": "string",
-                "description": "BaseCPIDate. This is optional. Gives the date that the BaseCPI is calculated for.\r\n            \r\nNote this is an un-lagged date (similar to StartDate) so the Bond ObservationLag will\r\nbe applied to this date when calculating the CPI.\r\n            \r\nThe BaseCPI of an inflation linked bond is calculated using the following logic:\r\n- If a BaseCPI value is provided, this is used.\r\n- Otherwise, if BaseCPIDate is provided, the CPI for this date is calculated and used.\r\n- Otherwise, the CPI for the StartDate is calculated and used.\r\n            \r\nNote that if both BaseCPI and BaseCPIDate are set, the BaseCPI value will be used and the BaseCPIDate\r\nwill be ignored but can still be added for informative purposes.\r\n            \r\nSome bonds are issued with a BaseCPI date that does not correspond to the StartDate CPI value, in this\r\ncase the value should be provided here or with the actual BaseCPI.",
+                "description": "BaseCPIDate. This is optional. Gives the date that the BaseCPI is calculated for.\r\n            \r\nNote this is an un-lagged date (similar to StartDate) so the Bond ObservationLag will\r\nbe applied to this date when calculating the CPI.\r\n            \r\nThe BaseCPI of an inflation linked bond is calculated using the following logic:\r\n- If a BaseCPI value is provided, this is used.\r\n- Otherwise, if BaseCPIDate is provided, the CPI for this date is calculated and used.\r\n- Otherwise, the CPI for the StartDate is calculated and used.\r\n            \r\nNote that if both BaseCPI and BaseCPIDate are set, the BaseCPI value will be used and the BaseCPIDate\r\nwill be ignored but can still be added for informative purposes.\r\n            \r\nSome bonds are issued with a BaseCPI date that does not correspond to the StartDate CPI value, in this\r\ncase the value should be provided here or with the actual BaseCPI.\r\n            \r\nNot used for a Quarterly bond: its index ratio chains from the quarter of StartDate, so this date is accepted and has no effect.",
                 "format": "date-time",
                 "nullable": true
               },
@@ -328827,7 +328870,7 @@
                 "maxLength": 50,
                 "minLength": 0,
                 "type": "string",
-                "description": "The calculation type applied to the bond coupon and principal amount.\r\nThe default CalculationType is `Standard`.\r\n\r\nSupported string (enumeration) values are: [Standard, Quarterly, Ratio, Brazil, StandardAccruedOnly, RatioAccruedOnly, StandardWithCappedAccruedInterest].",
+                "description": "The calculation type applied to the bond coupon and principal amount.\r\nThe default CalculationType is `Standard`.\r\nA Quarterly index ratio chains from the quarter of StartDate (index factor 100 at issue); BaseCPI and BaseCPIDate are not used.\r\n\r\nSupported string (enumeration) values are: [Standard, Quarterly, Ratio, Brazil, StandardAccruedOnly, RatioAccruedOnly, StandardWithCappedAccruedInterest].",
                 "nullable": true
               },
               "exDividendDays": {
@@ -334325,6 +334368,12 @@
             ],
             "type": "object",
             "properties": {
+              "accruedInterestPerUnit": {
+                "type": "number",
+                "description": "Optional per-unit interest paid within the distribution, on the same basis as the cash offer price, which\r\nthen carries the principal part only. Taken from the distribution notice and never calculated. If supplied\r\nand above zero, one additional cash transaction per holding of eligible units multiplied by this value is\r\nbooked as income, for both partial and final distributions. Bond and complex bond instrument types only.\r\nMust be 0 or more. If left empty or 0, no interest is booked.",
+                "format": "double",
+                "nullable": true
+              },
               "announcementDate": {
                 "type": "string",
                 "description": "The announcement date. Optional; informational only.",
@@ -353477,7 +353526,7 @@
             "maxLength": 16384,
             "minLength": 0,
             "type": "string",
-            "description": "The formula gives the value of the property. The value must be of the property's type. A formula cannot populate an Int property, because its numbers are decimal. A null value means that the property has no value. The formula can read resultType, resultCardinality, resultLifecycle, exception.status, exception.closureType, exception.asAtClosed, exception.asAtClosureInvalidated, review.status, review.decision, review.decisionGroup.groupNumber, review.asAtDecided, review.propagateUntil and review.propagated. It can read the streak: streak.age, streak.countInstances and streak.countComments, age, countInstances and countComments on streak.differenceStreak and streak.openStreak, streak.predecessor.streakTypes, streak.latestComment.streakTypes, the fields of streak.latestComment.comment, and the fields of a RecAgedResult on streak.startResult, streak.predecessor.result, streak.latestComment.result and each sub-streak's startResult. An age is a period, which you compare with an ISO 8601 duration such as P5D. On a sub-streak that the predecessor does not extend, the age is zero and the count and startResult are null. A cleared result keeps the streak of its last run, so its ages stop growing. On a result without a streak, every streak field is null. In a comparison, a formula reads a null countInstances, countComments, runNumber or firstRunSeen as zero, also on a sub-streak that the predecessor does not extend. For example, streak.countInstances lt 2 is true on a result without a streak. Every other comparison on a null field is false, also inside not (...). The exception is eq when both sides are null. Use exists or not exists to check for the streak first, for example: if(streak not exists) then 'First' else if(streak.age lt P2D) then 'New' else 'Watch'. It reads rules by name as CoreRules[name] and AggregateRules[name]. Each rule has .leftValue, .rightValue and .appliedTolerance.toleranceType. Each aggregate rule also has .difference. You can compare CoreRules[name] with no side by eq, in or startswith. The comparison is true if either side matches. With neq, not in or not startswith, it is true if no side matches. Ordering comparisons must name the side. Comparisons ignore case and accents."
+            "description": "The formula gives the value of the property. The value must be of the property's type. A formula cannot populate an Int property, because its numbers are decimal. A null value means that the property has no value. The formula can read resultType, resultCardinality, resultLifecycle, exception.status, exception.closureType, exception.asAtClosed, exception.asAtClosureInvalidated, exception.instanceNextAbsent and its instanceId, runNumber, runAsAt and datesReconciled, review.status, review.decision, review.decisionGroup.groupNumber, review.asAtDecided, review.propagateUntil and review.propagated. It can read the streak: streak.age, streak.countInstances and streak.countComments, age, countInstances and countComments on streak.differenceStreak and streak.openStreak, streak.predecessor.streakTypes, streak.latestComment.streakTypes, the fields of streak.latestComment.comment, and the fields of a RecAgedResult on streak.startResult, streak.predecessor.result, streak.latestComment.result and each sub-streak's startResult. An age is a period, which you compare with an ISO 8601 duration such as P5D. On a sub-streak that the predecessor does not extend, the age is zero and the count and startResult are null. A cleared result keeps the streak of its last run, so its ages stop growing. A run of a later instance writes exception.instanceNextAbsent, so a formula sees it only on the next run of the result's own instance. On a result without a streak, every streak field is null. In a comparison, a formula reads a null countInstances, countComments, runNumber or firstRunSeen as zero, also on a sub-streak that the predecessor does not extend. For example, streak.countInstances lt 2 is true on a result without a streak. Every other comparison on a null field is false, also inside not (...). The exception is eq when both sides are null. Use exists or not exists to check for the streak first, for example: if(streak not exists) then 'First' else if(streak.age lt P2D) then 'New' else 'Watch'. It reads rules by name as CoreRules[name] and AggregateRules[name]. Each rule has .leftValue, .rightValue and .appliedTolerance.toleranceType. Each aggregate rule also has .difference. You can compare CoreRules[name] with no side by eq, in or startswith. The comparison is true if either side matches. With neq, not in or not startswith, it is true if no side matches. Ordering comparisons must name the side. Comparisons ignore case and accents."
           },
           "overwriteManualEditsOnReRun": {
             "type": "boolean",
@@ -362465,6 +362514,7 @@
       "RecInstance": {
         "required": [
           "asAtInstantiated",
+          "currentUserCapabilities",
           "id",
           "recDefinitionDisplayName",
           "recDefinitionId",
@@ -362513,6 +362563,13 @@
             },
             "description": "The instance's run history, keyed by rec type. Contains an entry for each rec type that has produced a result set, so a run appears only once it has completed or failed. Empty while the instance's first run is still in flight."
           },
+          "currentUserCapabilities": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/RecCapability"
+            },
+            "description": "The lifecycle transitions that the calling user can try on the instance, keyed by name: reRun, lock and unlock. Every key is always present. Evaluated for the calling user at the asAt of the response, so it cannot be filtered or sorted on. The transition endpoint checks the gates again."
+          },
           "href": {
             "type": "string",
             "description": "The specific Uniform Resource Identifier (URI) for this resource at the requested effective and asAt datetime.",
@@ -362555,6 +362612,35 @@
         },
         "additionalProperties": false,
         "description": "Identifies a rec instance, and how it was created."
+      },
+      "RecInstanceNextAbsent": {
+        "required": [
+          "datesReconciled",
+          "instanceId",
+          "runAsAt",
+          "runNumber"
+        ],
+        "type": "object",
+        "properties": {
+          "instanceId": {
+            "$ref": "#/components/schemas/RecInstanceId"
+          },
+          "runNumber": {
+            "type": "integer",
+            "description": "The run of that instance that did not produce the exception.",
+            "format": "int32"
+          },
+          "runAsAt": {
+            "type": "string",
+            "description": "The asAt datetime of that run, which is when the engine found that the exception was not produced. Filterable.",
+            "format": "date-time"
+          },
+          "datesReconciled": {
+            "$ref": "#/components/schemas/RecDatesReconciled"
+          }
+        },
+        "additionalProperties": false,
+        "description": "The first later instance whose latest run did not produce an exception, and that run."
       },
       "RecInstanceSummary": {
         "required": [
@@ -363951,6 +364037,9 @@
             "description": "First-failure bookmark: the asAt at which a judgement closure's validity condition first failed against the latest run's data. The closure stays until a reviewer clears the decision, which dissolves the group. The run sets the review status to Required. You cannot affirm the decision while the condition fails.",
             "format": "date-time",
             "nullable": true
+          },
+          "instanceNextAbsent": {
+            "$ref": "#/components/schemas/RecInstanceNextAbsent"
           }
         },
         "additionalProperties": false,
@@ -364030,6 +364119,11 @@
             "description": "The impacted tax lot within the holding, where the source states one; null when the impact is known at holding level only. Opaque: compare it whole, do not parse it.",
             "nullable": true
           },
+          "holdingType": {
+            "type": "string",
+            "description": "The holding type code of the impacted holding, for example B for a cash balance and C for a cash commitment. Null on a settlement activity item, and where the impact is known at holding level only.",
+            "nullable": true
+          },
           "holdingInstrumentScope": {
             "type": "string",
             "description": "The scope of the impacted holding's instrument. Null where the source does not state one.",
@@ -364047,7 +364141,7 @@
           }
         },
         "additionalProperties": false,
-        "description": "One holding, and where known the tax lot within it, that a transaction or settlement activity item impacted.\r\nAlso holds the display names of the holding's instrument."
+        "description": "One holding, and where known the tax lot within it, that a transaction or settlement activity item impacted.\r\nAlso holds the holding type of the impacted holding and the display names of the holding's instrument."
       },
       "RecResultHoldingItem": {
         "required": [
@@ -364073,6 +364167,11 @@
           "taxLotId": {
             "type": "string",
             "description": "The tax lot the item is, where the source row was a single lot: a lot of a position read by tax lot, or a cash commitment. Null for an aggregated position and for a cash balance. Opaque: compare it whole, do not parse it.",
+            "nullable": true
+          },
+          "holdingType": {
+            "type": "string",
+            "description": "The holding type code of the source row, for example P for a position, B for a cash balance and C for a cash commitment. Null where the source row does not state one.",
             "nullable": true
           },
           "holdingInstrumentScope": {
@@ -364598,7 +364697,7 @@
             "items": {
               "$ref": "#/components/schemas/RecResultHoldingImpact"
             },
-            "description": "The holdings, and where the source states them the tax lots, the item impacted. A distinct set ordered by holdingId then taxLotId; may be empty. An input transaction has not run the movements engine and impacts nothing yet."
+            "description": "The holdings, and where the source states them the tax lots, the item impacted. A distinct set ordered by holdingId, then taxLotId, then holdingType; may be empty. An input transaction has not run the movements engine and impacts nothing yet."
           },
           "itemType": {
             "minLength": 1,
@@ -364825,7 +364924,7 @@
             "items": {
               "$ref": "#/components/schemas/RecResultHoldingImpact"
             },
-            "description": "The holdings, and where the source states them the tax lots, the item impacted. A distinct set ordered by holdingId then taxLotId; may be empty. An input transaction has not run the movements engine and impacts nothing yet."
+            "description": "The holdings, and where the source states them the tax lots, the item impacted. A distinct set ordered by holdingId, then taxLotId, then holdingType; may be empty. An input transaction has not run the movements engine and impacts nothing yet."
           },
           "itemType": {
             "minLength": 1,
@@ -364956,7 +365055,7 @@
             "maxLength": 16384,
             "minLength": 0,
             "type": "string",
-            "description": "A boolean expression over a rec result, e.g. \"resultType eq 'Cross'\". Where it holds for a result, that result is treated as the opposite of the category's reviewRequirement. Null means the requirement applies to every result in the category. Each run evaluates it after it stamps the result's streak, so a condition on streak fields sees this run's streak. Of the review it reads review.asAtDecided, review.propagateUntil and review.propagated as this run settles them, so a condition on review.propagated sees a decision this run propagated. It reads review.status, review.decision and review.decisionGroup as null, and review always exists.",
+            "description": "A boolean expression over a rec result, e.g. \"resultType eq 'Cross'\". Where it holds for a result, that result is treated as the opposite of the category's reviewRequirement. Null means the requirement applies to every result in the category. Each run evaluates it after it stamps the result's streak, so a condition on streak fields sees this run's streak. Of the review it reads review.asAtDecided, review.propagateUntil and review.propagated as this run settles them, so a condition on review.propagated sees a decision this run propagated. It reads review.status, review.decision and review.decisionGroup as null, and review always exists. A run of a later instance writes exception.instanceNextAbsent, so a condition sees it only on the next run of the result's own instance.",
             "nullable": true
           }
         },
@@ -388760,6 +388859,16 @@
             "type": "string",
             "description": "Available values: PreTrade, PostTrade, PreAndPostTrade.",
             "nullable": true
+          },
+          "effectiveFrom": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "effectiveUntil": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
           }
         },
         "additionalProperties": false,
@@ -392306,7 +392415,7 @@
             "items": {
               "$ref": "#/components/schemas/AdditionalRecipeReference"
             },
-            "description": "Further recipes to value the same request under, one after another, each returned as one block of additionalResults as if it were the recipe of a separate request. Early access: off unless enabled for the client.\r\nEach must match the recipe on every setting that changes which rows exist, and groupBy, sort and filters may only use keys whose value is the same under every recipe.",
+            "description": "Further recipes to value the same request under, one after another, each returned as one block of additionalResults as if it were the recipe of a separate request. Early access: off unless enabled for the client.\r\nEach must match the recipe on every setting that changes which rows exist, and groupBy, sort and filters may only use keys whose value is the same under every recipe.\r\n            \r\n| Shared by every block | Per recipe (taken from the block's own recipe) |\r\n| --- | --- |\r\n| portfolios and groups, effective dates, `asAt`, `reportCurrency`, metrics list, `groupBy`, `filters`, `sort`, `marketDataOverrides`, `corporateActionSourceId`, `includeOrderFlow`, `notionalDealingCostTableId`, entitlements | market data rules and scopes, quote intervals, FX source, model rules, pricing basis and named prices, rounding, partial-success tolerance, accrual definition |\r\n            \r\nHolding settings must be equal across recipes, and the call is refused when they differ. The request's `scenario` applies to each block relative to that block's own recipe. Metric aliases resolve once, against the scope of the request's recipe.\r\n            \r\n| Recipe-independent (identify a row) | Recipe-dependent |\r\n| --- | --- |\r\n| keys of the `Instrument`, `Portfolio` and `Transaction` families; `Holding/HoldingId`, `Holding/TaxLotId`, `Holding/Units`, `Holding/default/Units`, `Holding/default/SubHoldingKey`, `Holding/HoldingType`, `Holding/default/Type`, `Analytic/default/ValuationDate` | `Valuation/*`, `Quotes/*`, `Risk/*`, `Aggregation/Errors`, `Analytic/*` except `Analytic/default/ValuationDate`, and every other key (other `Holding/*`, `Commitment/*`, `LegalEntity/*`, `Counterparty/*`, `Lookthrough/*`, `ProfitAndLoss/*`, `Collateral/*`) |\r\n            \r\nJoin each block to the primary result by the groupBy key values, never by row position: blocks are not promised the same number of rows or the same order.",
             "nullable": true
           }
         },

@@ -1815,6 +1815,7 @@ export * from './recExceptionCountByResultType';
 export * from './recExecution';
 export * from './recInstance';
 export * from './recInstanceId';
+export * from './recInstanceNextAbsent';
 export * from './recInstanceSummary';
 export * from './recLinkedBy';
 export * from './recLinkedResult';
@@ -4448,6 +4449,7 @@ import { RecExceptionCountByResultType } from './recExceptionCountByResultType';
 import { RecExecution } from './recExecution';
 import { RecInstance } from './recInstance';
 import { RecInstanceId } from './recInstanceId';
+import { RecInstanceNextAbsent } from './recInstanceNextAbsent';
 import { RecInstanceSummary } from './recInstanceSummary';
 import { RecLinkedBy } from './recLinkedBy';
 import { RecLinkedResult } from './recLinkedResult';
@@ -7907,6 +7909,7 @@ let typeMap: {[index: string]: any} = {
     "RecExecution": RecExecution,
     "RecInstance": RecInstance,
     "RecInstanceId": RecInstanceId,
+    "RecInstanceNextAbsent": RecInstanceNextAbsent,
     "RecInstanceSummary": RecInstanceSummary,
     "RecLinkedBy": RecLinkedBy,
     "RecLinkedResult": RecLinkedResult,
