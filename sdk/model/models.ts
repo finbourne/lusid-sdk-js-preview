@@ -504,6 +504,9 @@ export * from './complianceTemplateParameter';
 export * from './complianceTemplateVariation';
 export * from './complianceTemplateVariationDto';
 export * from './complianceTemplateVariationRequest';
+export * from './complianceV3PortfolioAssignmentResponse';
+export * from './complianceV3ResolvedPortfolioRule';
+export * from './complianceV3ResolvedPortfolioRulesResponse';
 export * from './componentFilter';
 export * from './componentTransaction';
 export * from './compositeBreakdown';
@@ -2115,6 +2118,7 @@ export * from './seriesDefinitionRequest';
 export * from './seriesIdentifierField';
 export * from './serviceApiEndpoints';
 export * from './setAmortisationRulesRequest';
+export * from './setComplianceV3PortfolioAssignmentRequest';
 export * from './setExternalDealingEstimatesCompletenessRequest';
 export * from './setExternalDealingEstimatesCompletenessResponse';
 export * from './setHoldingsForNavTypesRequest';
@@ -3133,6 +3137,9 @@ import { ComplianceTemplateParameter } from './complianceTemplateParameter';
 import { ComplianceTemplateVariation } from './complianceTemplateVariation';
 import { ComplianceTemplateVariationDto } from './complianceTemplateVariationDto';
 import { ComplianceTemplateVariationRequest } from './complianceTemplateVariationRequest';
+import { ComplianceV3PortfolioAssignmentResponse } from './complianceV3PortfolioAssignmentResponse';
+import { ComplianceV3ResolvedPortfolioRule } from './complianceV3ResolvedPortfolioRule';
+import { ComplianceV3ResolvedPortfolioRulesResponse } from './complianceV3ResolvedPortfolioRulesResponse';
 import { ComponentFilter } from './componentFilter';
 import { ComponentTransaction } from './componentTransaction';
 import { CompositeBreakdown } from './compositeBreakdown';
@@ -4744,6 +4751,7 @@ import { SeriesDefinitionRequest } from './seriesDefinitionRequest';
 import { SeriesIdentifierField } from './seriesIdentifierField';
 import { ServiceApiEndpoints } from './serviceApiEndpoints';
 import { SetAmortisationRulesRequest } from './setAmortisationRulesRequest';
+import { SetComplianceV3PortfolioAssignmentRequest } from './setComplianceV3PortfolioAssignmentRequest';
 import { SetExternalDealingEstimatesCompletenessRequest } from './setExternalDealingEstimatesCompletenessRequest';
 import { SetExternalDealingEstimatesCompletenessResponse } from './setExternalDealingEstimatesCompletenessResponse';
 import { SetHoldingsForNavTypesRequest } from './setHoldingsForNavTypesRequest';
@@ -6629,6 +6637,9 @@ let typeMap: {[index: string]: any} = {
     "ComplianceTemplateVariation": ComplianceTemplateVariation,
     "ComplianceTemplateVariationDto": ComplianceTemplateVariationDto,
     "ComplianceTemplateVariationRequest": ComplianceTemplateVariationRequest,
+    "ComplianceV3PortfolioAssignmentResponse": ComplianceV3PortfolioAssignmentResponse,
+    "ComplianceV3ResolvedPortfolioRule": ComplianceV3ResolvedPortfolioRule,
+    "ComplianceV3ResolvedPortfolioRulesResponse": ComplianceV3ResolvedPortfolioRulesResponse,
     "ComponentFilter": ComponentFilter,
     "ComponentTransaction": ComponentTransaction,
     "CompositeBreakdown": CompositeBreakdown,
@@ -8191,6 +8202,7 @@ let typeMap: {[index: string]: any} = {
     "SeriesIdentifierField": SeriesIdentifierField,
     "ServiceApiEndpoints": ServiceApiEndpoints,
     "SetAmortisationRulesRequest": SetAmortisationRulesRequest,
+    "SetComplianceV3PortfolioAssignmentRequest": SetComplianceV3PortfolioAssignmentRequest,
     "SetExternalDealingEstimatesCompletenessRequest": SetExternalDealingEstimatesCompletenessRequest,
     "SetExternalDealingEstimatesCompletenessResponse": SetExternalDealingEstimatesCompletenessResponse,
     "SetHoldingsForNavTypesRequest": SetHoldingsForNavTypesRequest,

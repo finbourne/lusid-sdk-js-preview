@@ -9,7 +9,7 @@
       "url": "https://www.finbourne.com",
       "email": "info@finbourne.com"
     },
-    "version": "2.0.1784",
+    "version": "2.0.1785",
     "x-logo": {
       "url": "https://www.lusid.com/app/assets/logo_white.png",
       "backgroundColor": "#415464"
@@ -42672,6 +42672,592 @@
                     }
                   ],
                   "properties": {}
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "The details of the input related failure",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/LusidValidationProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LusidValidationProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LusidValidationProblemDetails"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LusidProblemDetails"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          }
+        ],
+        "x-fbn-apistatus": "Experimental"
+      }
+    },
+    "/api/compliance/v3/portfolioassignments/{portfolioScope}/{portfolioCode}": {
+      "put": {
+        "tags": [
+          "Compliance"
+        ],
+        "summary": "[EXPERIMENTAL] SetComplianceV3PortfolioAssignment: [EXPERIMENTAL] Set the V3 compliance rules attached to a portfolio.",
+        "description": "Use this endpoint to replace the V3 compliance rules attached to a portfolio with the rules given. An empty list\r\ndetaches them all. Every rule must exist. The caller must be entitled to update the portfolio.",
+        "operationId": "SetComplianceV3PortfolioAssignment",
+        "parameters": [
+          {
+            "name": "portfolioScope",
+            "in": "path",
+            "description": "The portfolio's scope.",
+            "required": true,
+            "schema": {
+              "maxLength": 64,
+              "minLength": 1,
+              "pattern": "^[a-zA-Z0-9\\-_]+$",
+              "type": "string"
+            }
+          },
+          {
+            "name": "portfolioCode",
+            "in": "path",
+            "description": "The portfolio's code.",
+            "required": true,
+            "schema": {
+              "maxLength": 64,
+              "minLength": 1,
+              "pattern": "^[a-zA-Z0-9\\-_]+$",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "The rules to attach to the portfolio.",
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SetComplianceV3PortfolioAssignmentRequest"
+              },
+              "example": {
+                "ruleIds": [
+                  {
+                    "scope": "ComplianceV3",
+                    "code": "EquityConcentration"
+                  }
+                ]
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SetComplianceV3PortfolioAssignmentRequest"
+              },
+              "example": {
+                "ruleIds": [
+                  {
+                    "scope": "ComplianceV3",
+                    "code": "EquityConcentration"
+                  }
+                ]
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SetComplianceV3PortfolioAssignmentRequest"
+              },
+              "example": {
+                "ruleIds": [
+                  {
+                    "scope": "ComplianceV3",
+                    "code": "EquityConcentration"
+                  }
+                ]
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SetComplianceV3PortfolioAssignmentRequest"
+              },
+              "example": {
+                "ruleIds": [
+                  {
+                    "scope": "ComplianceV3",
+                    "code": "EquityConcentration"
+                  }
+                ]
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "The V3 compliance rules now attached to the portfolio.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComplianceV3PortfolioAssignmentResponse"
+                },
+                "example": {
+                  "portfolioId": {
+                    "scope": "ComplianceV3",
+                    "code": "GlobalEquity"
+                  },
+                  "ruleIds": [
+                    {
+                      "scope": "ComplianceV3",
+                      "code": "EquityConcentration"
+                    }
+                  ],
+                  "asAt": "2026-12-01T07:15:00.0000000+00:00"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComplianceV3PortfolioAssignmentResponse"
+                },
+                "example": {
+                  "portfolioId": {
+                    "scope": "ComplianceV3",
+                    "code": "GlobalEquity"
+                  },
+                  "ruleIds": [
+                    {
+                      "scope": "ComplianceV3",
+                      "code": "EquityConcentration"
+                    }
+                  ],
+                  "asAt": "2026-12-01T07:15:00.0000000+00:00"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComplianceV3PortfolioAssignmentResponse"
+                },
+                "example": {
+                  "portfolioId": {
+                    "scope": "ComplianceV3",
+                    "code": "GlobalEquity"
+                  },
+                  "ruleIds": [
+                    {
+                      "scope": "ComplianceV3",
+                      "code": "EquityConcentration"
+                    }
+                  ],
+                  "asAt": "2026-12-01T07:15:00.0000000+00:00"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "The details of the input related failure",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/LusidValidationProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LusidValidationProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LusidValidationProblemDetails"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LusidProblemDetails"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          }
+        ],
+        "x-fbn-apistatus": "Experimental"
+      },
+      "get": {
+        "tags": [
+          "Compliance"
+        ],
+        "summary": "[EXPERIMENTAL] GetComplianceV3PortfolioAssignment: [EXPERIMENTAL] Get the V3 compliance rules attached to a portfolio.",
+        "description": "Use this endpoint to retrieve the ids of the V3 compliance rules attached to a portfolio. The caller must be\r\nentitled to read the portfolio.",
+        "operationId": "GetComplianceV3PortfolioAssignment",
+        "parameters": [
+          {
+            "name": "portfolioScope",
+            "in": "path",
+            "description": "The portfolio's scope.",
+            "required": true,
+            "schema": {
+              "maxLength": 64,
+              "minLength": 1,
+              "pattern": "^[a-zA-Z0-9\\-_]+$",
+              "type": "string"
+            }
+          },
+          {
+            "name": "portfolioCode",
+            "in": "path",
+            "description": "The portfolio's code.",
+            "required": true,
+            "schema": {
+              "maxLength": 64,
+              "minLength": 1,
+              "pattern": "^[a-zA-Z0-9\\-_]+$",
+              "type": "string"
+            }
+          },
+          {
+            "name": "asAt",
+            "in": "query",
+            "description": "Optional. The asAt datetime at which to retrieve the attached rules. Default: latest.",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "x-nullable": true
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The V3 compliance rules attached to the portfolio.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComplianceV3PortfolioAssignmentResponse"
+                },
+                "example": {
+                  "portfolioId": {
+                    "scope": "ComplianceV3",
+                    "code": "GlobalEquity"
+                  },
+                  "ruleIds": [
+                    {
+                      "scope": "ComplianceV3",
+                      "code": "EquityConcentration"
+                    }
+                  ],
+                  "asAt": "2026-12-01T07:15:00.0000000+00:00"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComplianceV3PortfolioAssignmentResponse"
+                },
+                "example": {
+                  "portfolioId": {
+                    "scope": "ComplianceV3",
+                    "code": "GlobalEquity"
+                  },
+                  "ruleIds": [
+                    {
+                      "scope": "ComplianceV3",
+                      "code": "EquityConcentration"
+                    }
+                  ],
+                  "asAt": "2026-12-01T07:15:00.0000000+00:00"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComplianceV3PortfolioAssignmentResponse"
+                },
+                "example": {
+                  "portfolioId": {
+                    "scope": "ComplianceV3",
+                    "code": "GlobalEquity"
+                  },
+                  "ruleIds": [
+                    {
+                      "scope": "ComplianceV3",
+                      "code": "EquityConcentration"
+                    }
+                  ],
+                  "asAt": "2026-12-01T07:15:00.0000000+00:00"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "The details of the input related failure",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/LusidValidationProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LusidValidationProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LusidValidationProblemDetails"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LusidProblemDetails"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          }
+        ],
+        "x-fbn-apistatus": "Experimental"
+      }
+    },
+    "/api/compliance/v3/portfolioassignments/{portfolioScope}/{portfolioCode}/$resolve": {
+      "get": {
+        "tags": [
+          "Compliance"
+        ],
+        "summary": "[EXPERIMENTAL] ResolveComplianceV3PortfolioRules: [EXPERIMENTAL] Resolve the V3 compliance rules that apply to a portfolio.",
+        "description": "Use this endpoint to retrieve each V3 compliance rule that applies to a portfolio, once, with its definition and\r\nhow it came to apply. A rule attached to the portfolio that no longer exists is left out. The caller must be\r\nentitled to read the portfolio.",
+        "operationId": "ResolveComplianceV3PortfolioRules",
+        "parameters": [
+          {
+            "name": "portfolioScope",
+            "in": "path",
+            "description": "The portfolio's scope.",
+            "required": true,
+            "schema": {
+              "maxLength": 64,
+              "minLength": 1,
+              "pattern": "^[a-zA-Z0-9\\-_]+$",
+              "type": "string"
+            }
+          },
+          {
+            "name": "portfolioCode",
+            "in": "path",
+            "description": "The portfolio's code.",
+            "required": true,
+            "schema": {
+              "maxLength": 64,
+              "minLength": 1,
+              "pattern": "^[a-zA-Z0-9\\-_]+$",
+              "type": "string"
+            }
+          },
+          {
+            "name": "asAt",
+            "in": "query",
+            "description": "Optional. The asAt datetime at which to resolve the rules. Default: latest.",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "x-nullable": true
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The V3 compliance rules that apply to the portfolio.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComplianceV3ResolvedPortfolioRulesResponse"
+                },
+                "example": {
+                  "portfolioId": {
+                    "scope": "ComplianceV3",
+                    "code": "GlobalEquity"
+                  },
+                  "asAt": "2026-12-01T07:15:00.0000000+00:00",
+                  "rules": [
+                    {
+                      "rule": {
+                        "id": {
+                          "scope": "ComplianceV3",
+                          "code": "EquityConcentration"
+                        },
+                        "name": "Equity concentration limit",
+                        "description": "No single equity position may exceed 10% of portfolio value.",
+                        "active": true,
+                        "subject": "Holdings",
+                        "filter": {
+                          "field": "Instrument/default/AssetClass",
+                          "operator": "Equals",
+                          "value": {
+                            "valueType": "String",
+                            "value": "Equity",
+                            "filterValueType": "ComplianceRuleV3LiteralFilterValue"
+                          },
+                          "filterNodeType": "ComplianceRuleV3FilterCondition"
+                        },
+                        "groupBy": [
+                          "Instrument/default/LusidInstrumentId"
+                        ],
+                        "measure": {
+                          "metric": "Valuation/PvInReportCcy",
+                          "aggregate": "Sum",
+                          "denominator": "PortfolioValue"
+                        },
+                        "check": {
+                          "unit": "Percentage",
+                          "upper": {
+                            "hard": {
+                              "value": 10,
+                              "inclusive": true
+                            }
+                          }
+                        },
+                        "schedule": "PreAndPostTrade"
+                      },
+                      "source": "Direct"
+                    }
+                  ]
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComplianceV3ResolvedPortfolioRulesResponse"
+                },
+                "example": {
+                  "portfolioId": {
+                    "scope": "ComplianceV3",
+                    "code": "GlobalEquity"
+                  },
+                  "asAt": "2026-12-01T07:15:00.0000000+00:00",
+                  "rules": [
+                    {
+                      "rule": {
+                        "id": {
+                          "scope": "ComplianceV3",
+                          "code": "EquityConcentration"
+                        },
+                        "name": "Equity concentration limit",
+                        "description": "No single equity position may exceed 10% of portfolio value.",
+                        "active": true,
+                        "subject": "Holdings",
+                        "filter": {
+                          "field": "Instrument/default/AssetClass",
+                          "operator": "Equals",
+                          "value": {
+                            "valueType": "String",
+                            "value": "Equity",
+                            "filterValueType": "ComplianceRuleV3LiteralFilterValue"
+                          },
+                          "filterNodeType": "ComplianceRuleV3FilterCondition"
+                        },
+                        "groupBy": [
+                          "Instrument/default/LusidInstrumentId"
+                        ],
+                        "measure": {
+                          "metric": "Valuation/PvInReportCcy",
+                          "aggregate": "Sum",
+                          "denominator": "PortfolioValue"
+                        },
+                        "check": {
+                          "unit": "Percentage",
+                          "upper": {
+                            "hard": {
+                              "value": 10,
+                              "inclusive": true
+                            }
+                          }
+                        },
+                        "schedule": "PreAndPostTrade"
+                      },
+                      "source": "Direct"
+                    }
+                  ]
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComplianceV3ResolvedPortfolioRulesResponse"
+                },
+                "example": {
+                  "portfolioId": {
+                    "scope": "ComplianceV3",
+                    "code": "GlobalEquity"
+                  },
+                  "asAt": "2026-12-01T07:15:00.0000000+00:00",
+                  "rules": [
+                    {
+                      "rule": {
+                        "id": {
+                          "scope": "ComplianceV3",
+                          "code": "EquityConcentration"
+                        },
+                        "name": "Equity concentration limit",
+                        "description": "No single equity position may exceed 10% of portfolio value.",
+                        "active": true,
+                        "subject": "Holdings",
+                        "filter": {
+                          "field": "Instrument/default/AssetClass",
+                          "operator": "Equals",
+                          "value": {
+                            "valueType": "String",
+                            "value": "Equity",
+                            "filterValueType": "ComplianceRuleV3LiteralFilterValue"
+                          },
+                          "filterNodeType": "ComplianceRuleV3FilterCondition"
+                        },
+                        "groupBy": [
+                          "Instrument/default/LusidInstrumentId"
+                        ],
+                        "measure": {
+                          "metric": "Valuation/PvInReportCcy",
+                          "aggregate": "Sum",
+                          "denominator": "PortfolioValue"
+                        },
+                        "check": {
+                          "unit": "Percentage",
+                          "upper": {
+                            "hard": {
+                              "value": 10,
+                              "inclusive": true
+                            }
+                          }
+                        },
+                        "schedule": "PreAndPostTrade"
+                      },
+                      "source": "Direct"
+                    }
+                  ]
                 }
               }
             }
@@ -295961,6 +296547,63 @@
         },
         "additionalProperties": false
       },
+      "ComplianceV3PortfolioAssignmentResponse": {
+        "type": "object",
+        "properties": {
+          "portfolioId": {
+            "$ref": "#/components/schemas/ResourceId"
+          },
+          "ruleIds": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ResourceId"
+            },
+            "nullable": true
+          },
+          "asAt": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false,
+        "description": "The V3 compliance rules attached to a portfolio."
+      },
+      "ComplianceV3ResolvedPortfolioRule": {
+        "type": "object",
+        "properties": {
+          "rule": {
+            "$ref": "#/components/schemas/ComplianceRuleV3Response"
+          },
+          "source": {
+            "type": "string",
+            "description": "Available values: Direct.",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false,
+        "description": "A V3 compliance rule that applies to a portfolio, and how it came to apply."
+      },
+      "ComplianceV3ResolvedPortfolioRulesResponse": {
+        "type": "object",
+        "properties": {
+          "portfolioId": {
+            "$ref": "#/components/schemas/ResourceId"
+          },
+          "asAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "rules": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ComplianceV3ResolvedPortfolioRule"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false,
+        "description": "The V3 compliance rules that apply to a portfolio, each with its definition and how it came to apply."
+      },
       "ComponentFilter": {
         "required": [
           "filter",
@@ -372768,6 +373411,12 @@
             "type": "number",
             "format": "double",
             "nullable": true
+          },
+          "costAllocationFactor": {
+            "type": "number",
+            "description": "Optional. The share of the cost of the old holding that is carried to this constituent, from 0 to 1. Only supported on a BankruptcyEvent. Supply it on every security constituent of the election or on none. Without a cash constituent the factors must add up to 1 (within 0.000001). With a cash constituent the cash share of the cost is 1 minus the sum of the factors. Without it the cost is split by the units each constituent delivers.",
+            "format": "double",
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -373375,6 +374024,22 @@
           }
         },
         "additionalProperties": false
+      },
+      "SetComplianceV3PortfolioAssignmentRequest": {
+        "required": [
+          "ruleIds"
+        ],
+        "type": "object",
+        "properties": {
+          "ruleIds": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ResourceId"
+            }
+          }
+        },
+        "additionalProperties": false,
+        "description": "The V3 compliance rules to attach to a portfolio, replacing those attached to it."
       },
       "SetExternalDealingEstimatesCompletenessRequest": {
         "required": [
