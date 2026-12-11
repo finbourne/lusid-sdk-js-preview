@@ -1790,6 +1790,7 @@ export * from './realisedGainLossChargeableGains';
 export * from './realisedGainLossMatchedLot';
 export * from './recActivitySinceEffectiveAt';
 export * from './recActivityWindow';
+export * from './recAdoptedResultCounts';
 export * from './recAgedResult';
 export * from './recApprovalDecision';
 export * from './recAsAtPolicy';
@@ -1825,6 +1826,7 @@ export * from './recOpenExceptionCounts';
 export * from './recRequestedResultRevision';
 export * from './recRequiredApproval';
 export * from './recResult';
+export * from './recResultAdoptedBy';
 export * from './recResultAssignmentUpdate';
 export * from './recResultCountByReviewStatus';
 export * from './recResultCounts';
@@ -1852,6 +1854,7 @@ export * from './recResultSubStreak';
 export * from './recResultTransactionItem';
 export * from './recReview';
 export * from './recReviewConfiguration';
+export * from './recReviewPreviousInstances';
 export * from './recReviewRequiredApproval';
 export * from './recReviewRequirementRule';
 export * from './recRunLog';
@@ -2085,6 +2088,7 @@ export * from './rulesInterval';
 export * from './runCheckRequest';
 export * from './runCheckResponse';
 export * from './runComplianceV3Request';
+export * from './runStandardComplianceV3Request';
 export * from './saveAllocationsRequest';
 export * from './scalingMethodology';
 export * from './scenarioDefinition';
@@ -2128,6 +2132,7 @@ export * from './setLegalEntityIdentifiersRequest';
 export * from './setLegalEntityPropertiesRequest';
 export * from './setPersonIdentifiersRequest';
 export * from './setPersonPropertiesRequest';
+export * from './setSequencePurposeRequest';
 export * from './setShareClassInstrumentsRequest';
 export * from './setTransactionConfigurationAlias';
 export * from './setTransactionConfigurationSourceRequest';
@@ -4424,6 +4429,7 @@ import { RealisedGainLossChargeableGains } from './realisedGainLossChargeableGai
 import { RealisedGainLossMatchedLot } from './realisedGainLossMatchedLot';
 import { RecActivitySinceEffectiveAt } from './recActivitySinceEffectiveAt';
 import { RecActivityWindow } from './recActivityWindow';
+import { RecAdoptedResultCounts } from './recAdoptedResultCounts';
 import { RecAgedResult } from './recAgedResult';
 import { RecApprovalDecision } from './recApprovalDecision';
 import { RecAsAtPolicy } from './recAsAtPolicy';
@@ -4459,6 +4465,7 @@ import { RecOpenExceptionCounts } from './recOpenExceptionCounts';
 import { RecRequestedResultRevision } from './recRequestedResultRevision';
 import { RecRequiredApproval } from './recRequiredApproval';
 import { RecResult } from './recResult';
+import { RecResultAdoptedBy } from './recResultAdoptedBy';
 import { RecResultAssignmentUpdate } from './recResultAssignmentUpdate';
 import { RecResultCountByReviewStatus } from './recResultCountByReviewStatus';
 import { RecResultCounts } from './recResultCounts';
@@ -4486,6 +4493,7 @@ import { RecResultSubStreak } from './recResultSubStreak';
 import { RecResultTransactionItem } from './recResultTransactionItem';
 import { RecReview } from './recReview';
 import { RecReviewConfiguration } from './recReviewConfiguration';
+import { RecReviewPreviousInstances } from './recReviewPreviousInstances';
 import { RecReviewRequiredApproval } from './recReviewRequiredApproval';
 import { RecReviewRequirementRule } from './recReviewRequirementRule';
 import { RecRunLog } from './recRunLog';
@@ -4719,6 +4727,7 @@ import { RulesInterval } from './rulesInterval';
 import { RunCheckRequest } from './runCheckRequest';
 import { RunCheckResponse } from './runCheckResponse';
 import { RunComplianceV3Request } from './runComplianceV3Request';
+import { RunStandardComplianceV3Request } from './runStandardComplianceV3Request';
 import { SaveAllocationsRequest } from './saveAllocationsRequest';
 import { ScalingMethodology } from './scalingMethodology';
 import { ScenarioDefinition } from './scenarioDefinition';
@@ -4762,6 +4771,7 @@ import { SetLegalEntityIdentifiersRequest } from './setLegalEntityIdentifiersReq
 import { SetLegalEntityPropertiesRequest } from './setLegalEntityPropertiesRequest';
 import { SetPersonIdentifiersRequest } from './setPersonIdentifiersRequest';
 import { SetPersonPropertiesRequest } from './setPersonPropertiesRequest';
+import { SetSequencePurposeRequest } from './setSequencePurposeRequest';
 import { SetShareClassInstrumentsRequest } from './setShareClassInstrumentsRequest';
 import { SetTransactionConfigurationAlias } from './setTransactionConfigurationAlias';
 import { SetTransactionConfigurationSourceRequest } from './setTransactionConfigurationSourceRequest';
@@ -7884,6 +7894,7 @@ let typeMap: {[index: string]: any} = {
     "RealisedGainLossMatchedLot": RealisedGainLossMatchedLot,
     "RecActivitySinceEffectiveAt": RecActivitySinceEffectiveAt,
     "RecActivityWindow": RecActivityWindow,
+    "RecAdoptedResultCounts": RecAdoptedResultCounts,
     "RecAgedResult": RecAgedResult,
     "RecApprovalDecision": RecApprovalDecision,
     "RecAsAtPolicy": RecAsAtPolicy,
@@ -7919,6 +7930,7 @@ let typeMap: {[index: string]: any} = {
     "RecRequestedResultRevision": RecRequestedResultRevision,
     "RecRequiredApproval": RecRequiredApproval,
     "RecResult": RecResult,
+    "RecResultAdoptedBy": RecResultAdoptedBy,
     "RecResultAssignmentUpdate": RecResultAssignmentUpdate,
     "RecResultCountByReviewStatus": RecResultCountByReviewStatus,
     "RecResultCounts": RecResultCounts,
@@ -7946,6 +7958,7 @@ let typeMap: {[index: string]: any} = {
     "RecResultTransactionItem": RecResultTransactionItem,
     "RecReview": RecReview,
     "RecReviewConfiguration": RecReviewConfiguration,
+    "RecReviewPreviousInstances": RecReviewPreviousInstances,
     "RecReviewRequiredApproval": RecReviewRequiredApproval,
     "RecReviewRequirementRule": RecReviewRequirementRule,
     "RecRunLog": RecRunLog,
@@ -8174,6 +8187,7 @@ let typeMap: {[index: string]: any} = {
     "RunCheckRequest": RunCheckRequest,
     "RunCheckResponse": RunCheckResponse,
     "RunComplianceV3Request": RunComplianceV3Request,
+    "RunStandardComplianceV3Request": RunStandardComplianceV3Request,
     "SaveAllocationsRequest": SaveAllocationsRequest,
     "ScenarioDefinition": ScenarioDefinition,
     "ScenarioDiagnostics": ScenarioDiagnostics,
@@ -8214,6 +8228,7 @@ let typeMap: {[index: string]: any} = {
     "SetLegalEntityPropertiesRequest": SetLegalEntityPropertiesRequest,
     "SetPersonIdentifiersRequest": SetPersonIdentifiersRequest,
     "SetPersonPropertiesRequest": SetPersonPropertiesRequest,
+    "SetSequencePurposeRequest": SetSequencePurposeRequest,
     "SetShareClassInstrumentsRequest": SetShareClassInstrumentsRequest,
     "SetTransactionConfigurationAlias": SetTransactionConfigurationAlias,
     "SetTransactionConfigurationSourceRequest": SetTransactionConfigurationSourceRequest,
