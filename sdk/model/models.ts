@@ -84,6 +84,7 @@ export * from './allocationEventBookingError';
 export * from './allocationEventBookingWarning';
 export * from './allocationEventComponent';
 export * from './allocationEventDealFunding';
+export * from './allocationEventDealReset';
 export * from './allocationEventDefaulter';
 export * from './allocationEventDefaulterRequest';
 export * from './allocationEventEqualisation';
@@ -197,6 +198,7 @@ export * from './batchCreateClosedPeriodsRequest';
 export * from './batchDeleteRelationalDataResponse';
 export * from './batchManageCommentRequest';
 export * from './batchManageCommentResponse';
+export * from './batchReviewAdoptedRecResult';
 export * from './batchReviewRecResultItemResult';
 export * from './batchReviewRecResultRequest';
 export * from './batchReviewRecResultResponse';
@@ -283,7 +285,12 @@ export * from './bucketSetShareClassDetails';
 export * from './bucketedCashFlowRequest';
 export * from './bucketedCashFlowResponse';
 export * from './bucketingSchedule';
+export * from './buildComplexMarketDataRequest';
+export * from './buildComplexMarketDataResponse';
 export * from './buildTransactionsForPortfoliosRequest';
+export * from './builtCurveInputDiagnostic';
+export * from './builtCurvePoint';
+export * from './builtCurveReadOptions';
 export * from './calculateOrderDatesRequest';
 export * from './calculateOrderDatesResponse';
 export * from './calculationInfo';
@@ -683,6 +690,7 @@ export * from './decreaseInValueEvent';
 export * from './decreaseInValueEventAllOf';
 export * from './deemedDisposalDefinition';
 export * from './deemedDisposalDefinitionRequest';
+export * from './deemedDisposalSelection';
 export * from './deleteAccountsResponse';
 export * from './deleteCustodianAccountsResponse';
 export * from './deleteDataQualityRule';
@@ -2730,6 +2738,7 @@ import { AllocationEventBookingError } from './allocationEventBookingError';
 import { AllocationEventBookingWarning } from './allocationEventBookingWarning';
 import { AllocationEventComponent } from './allocationEventComponent';
 import { AllocationEventDealFunding } from './allocationEventDealFunding';
+import { AllocationEventDealReset } from './allocationEventDealReset';
 import { AllocationEventDefaulter } from './allocationEventDefaulter';
 import { AllocationEventDefaulterRequest } from './allocationEventDefaulterRequest';
 import { AllocationEventEqualisation } from './allocationEventEqualisation';
@@ -2843,6 +2852,7 @@ import { BatchCreateClosedPeriodsRequest } from './batchCreateClosedPeriodsReque
 import { BatchDeleteRelationalDataResponse } from './batchDeleteRelationalDataResponse';
 import { BatchManageCommentRequest } from './batchManageCommentRequest';
 import { BatchManageCommentResponse } from './batchManageCommentResponse';
+import { BatchReviewAdoptedRecResult } from './batchReviewAdoptedRecResult';
 import { BatchReviewRecResultItemResult } from './batchReviewRecResultItemResult';
 import { BatchReviewRecResultRequest } from './batchReviewRecResultRequest';
 import { BatchReviewRecResultResponse } from './batchReviewRecResultResponse';
@@ -2929,7 +2939,12 @@ import { BucketSetShareClassDetails } from './bucketSetShareClassDetails';
 import { BucketedCashFlowRequest } from './bucketedCashFlowRequest';
 import { BucketedCashFlowResponse } from './bucketedCashFlowResponse';
 import { BucketingSchedule } from './bucketingSchedule';
+import { BuildComplexMarketDataRequest } from './buildComplexMarketDataRequest';
+import { BuildComplexMarketDataResponse } from './buildComplexMarketDataResponse';
 import { BuildTransactionsForPortfoliosRequest } from './buildTransactionsForPortfoliosRequest';
+import { BuiltCurveInputDiagnostic } from './builtCurveInputDiagnostic';
+import { BuiltCurvePoint } from './builtCurvePoint';
+import { BuiltCurveReadOptions } from './builtCurveReadOptions';
 import { CalculateOrderDatesRequest } from './calculateOrderDatesRequest';
 import { CalculateOrderDatesResponse } from './calculateOrderDatesResponse';
 import { CalculationInfo } from './calculationInfo';
@@ -3329,6 +3344,7 @@ import { DecreaseInValueEvent } from './decreaseInValueEvent';
 import { DecreaseInValueEventAllOf } from './decreaseInValueEventAllOf';
 import { DeemedDisposalDefinition } from './deemedDisposalDefinition';
 import { DeemedDisposalDefinitionRequest } from './deemedDisposalDefinitionRequest';
+import { DeemedDisposalSelection } from './deemedDisposalSelection';
 import { DeleteAccountsResponse } from './deleteAccountsResponse';
 import { DeleteCustodianAccountsResponse } from './deleteCustodianAccountsResponse';
 import { DeleteDataQualityRule } from './deleteDataQualityRule';
@@ -6251,6 +6267,7 @@ let typeMap: {[index: string]: any} = {
     "AllocationEventBookingWarning": AllocationEventBookingWarning,
     "AllocationEventComponent": AllocationEventComponent,
     "AllocationEventDealFunding": AllocationEventDealFunding,
+    "AllocationEventDealReset": AllocationEventDealReset,
     "AllocationEventDefaulter": AllocationEventDefaulter,
     "AllocationEventDefaulterRequest": AllocationEventDefaulterRequest,
     "AllocationEventEqualisation": AllocationEventEqualisation,
@@ -6362,6 +6379,7 @@ let typeMap: {[index: string]: any} = {
     "BatchDeleteRelationalDataResponse": BatchDeleteRelationalDataResponse,
     "BatchManageCommentRequest": BatchManageCommentRequest,
     "BatchManageCommentResponse": BatchManageCommentResponse,
+    "BatchReviewAdoptedRecResult": BatchReviewAdoptedRecResult,
     "BatchReviewRecResultItemResult": BatchReviewRecResultItemResult,
     "BatchReviewRecResultRequest": BatchReviewRecResultRequest,
     "BatchReviewRecResultResponse": BatchReviewRecResultResponse,
@@ -6448,7 +6466,12 @@ let typeMap: {[index: string]: any} = {
     "BucketedCashFlowRequest": BucketedCashFlowRequest,
     "BucketedCashFlowResponse": BucketedCashFlowResponse,
     "BucketingSchedule": BucketingSchedule,
+    "BuildComplexMarketDataRequest": BuildComplexMarketDataRequest,
+    "BuildComplexMarketDataResponse": BuildComplexMarketDataResponse,
     "BuildTransactionsForPortfoliosRequest": BuildTransactionsForPortfoliosRequest,
+    "BuiltCurveInputDiagnostic": BuiltCurveInputDiagnostic,
+    "BuiltCurvePoint": BuiltCurvePoint,
+    "BuiltCurveReadOptions": BuiltCurveReadOptions,
     "CalculateOrderDatesRequest": CalculateOrderDatesRequest,
     "CalculateOrderDatesResponse": CalculateOrderDatesResponse,
     "CalculationInfo": CalculationInfo,
@@ -6839,6 +6862,7 @@ let typeMap: {[index: string]: any} = {
     "DecreaseInValueEventAllOf": DecreaseInValueEventAllOf,
     "DeemedDisposalDefinition": DeemedDisposalDefinition,
     "DeemedDisposalDefinitionRequest": DeemedDisposalDefinitionRequest,
+    "DeemedDisposalSelection": DeemedDisposalSelection,
     "DeleteAccountsResponse": DeleteAccountsResponse,
     "DeleteCustodianAccountsResponse": DeleteCustodianAccountsResponse,
     "DeleteDataQualityRule": DeleteDataQualityRule,
