@@ -2168,6 +2168,7 @@ export * from './settlementSchedule';
 export * from './shareClass';
 export * from './shareClassAmount';
 export * from './shareClassBreakdown';
+export * from './shareClassClosure';
 export * from './shareClassData';
 export * from './shareClassDealingBreakdown';
 export * from './shareClassDefinition';
@@ -2200,6 +2201,11 @@ export * from './specificHoldingPricingInfo';
 export * from './spinOffEvent';
 export * from './splitMapping';
 export * from './splitRateRounding';
+export * from './spreadCurveData';
+export * from './spreadCurveDataAllOf';
+export * from './spreadCurveDependency';
+export * from './spreadCurveDependencyAllOf';
+export * from './spreadCurveReference';
 export * from './stagedModification';
 export * from './stagedModificationDecision';
 export * from './stagedModificationDecisionRequest';
@@ -4822,6 +4828,7 @@ import { SettlementSchedule } from './settlementSchedule';
 import { ShareClass } from './shareClass';
 import { ShareClassAmount } from './shareClassAmount';
 import { ShareClassBreakdown } from './shareClassBreakdown';
+import { ShareClassClosure } from './shareClassClosure';
 import { ShareClassData } from './shareClassData';
 import { ShareClassDealingBreakdown } from './shareClassDealingBreakdown';
 import { ShareClassDefinition } from './shareClassDefinition';
@@ -4854,6 +4861,11 @@ import { SpecificHoldingPricingInfo } from './specificHoldingPricingInfo';
 import { SpinOffEvent } from './spinOffEvent';
 import { SplitMapping } from './splitMapping';
 import { SplitRateRounding } from './splitRateRounding';
+import { SpreadCurveData } from './spreadCurveData';
+import { SpreadCurveDataAllOf } from './spreadCurveDataAllOf';
+import { SpreadCurveDependency } from './spreadCurveDependency';
+import { SpreadCurveDependencyAllOf } from './spreadCurveDependencyAllOf';
+import { SpreadCurveReference } from './spreadCurveReference';
 import { StagedModification } from './stagedModification';
 import { StagedModificationDecision } from './stagedModificationDecision';
 import { StagedModificationDecisionRequest } from './stagedModificationDecisionRequest';
@@ -6096,6 +6108,10 @@ let enumsMap: {[index: string]: any} = {
         "SimpleModelOptionsAllOf.ModelOptionsTypeEnum": SimpleModelOptionsAllOf.ModelOptionsTypeEnum,
         "SortOrder": SortOrder,
         "SpinOffEvent.InstrumentEventTypeEnum": SpinOffEvent.InstrumentEventTypeEnum,
+        "SpreadCurveData.MarketDataTypeEnum": SpreadCurveData.MarketDataTypeEnum,
+        "SpreadCurveDataAllOf.MarketDataTypeEnum": SpreadCurveDataAllOf.MarketDataTypeEnum,
+        "SpreadCurveDependency.DependencyTypeEnum": SpreadCurveDependency.DependencyTypeEnum,
+        "SpreadCurveDependencyAllOf.DependencyTypeEnum": SpreadCurveDependencyAllOf.DependencyTypeEnum,
         "StepSchedule.ScheduleTypeEnum": StepSchedule.ScheduleTypeEnum,
         "StepScheduleAllOf.ScheduleTypeEnum": StepScheduleAllOf.ScheduleTypeEnum,
         "StockDividendEvent.InstrumentEventTypeEnum": StockDividendEvent.InstrumentEventTypeEnum,
@@ -8296,6 +8312,7 @@ let typeMap: {[index: string]: any} = {
     "ShareClass": ShareClass,
     "ShareClassAmount": ShareClassAmount,
     "ShareClassBreakdown": ShareClassBreakdown,
+    "ShareClassClosure": ShareClassClosure,
     "ShareClassData": ShareClassData,
     "ShareClassDealingBreakdown": ShareClassDealingBreakdown,
     "ShareClassDefinition": ShareClassDefinition,
@@ -8326,6 +8343,11 @@ let typeMap: {[index: string]: any} = {
     "SpinOffEvent": SpinOffEvent,
     "SplitMapping": SplitMapping,
     "SplitRateRounding": SplitRateRounding,
+    "SpreadCurveData": SpreadCurveData,
+    "SpreadCurveDataAllOf": SpreadCurveDataAllOf,
+    "SpreadCurveDependency": SpreadCurveDependency,
+    "SpreadCurveDependencyAllOf": SpreadCurveDependencyAllOf,
+    "SpreadCurveReference": SpreadCurveReference,
     "StagedModification": StagedModification,
     "StagedModificationDecision": StagedModificationDecision,
     "StagedModificationDecisionRequest": StagedModificationDecisionRequest,
