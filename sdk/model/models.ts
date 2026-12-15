@@ -1368,6 +1368,9 @@ export * from './navTypeHoldingsRequest';
 export * from './navTypeSelection';
 export * from './nettingRecommendation';
 export * from './newInstrument';
+export * from './nextPeriodApportionment';
+export * from './nextPeriodApportionmentMember';
+export * from './nextPeriodApportionmentNode';
 export * from './nextValueInSequenceResponse';
 export * from './noticeConvention';
 export * from './numericComparisonType';
@@ -2165,6 +2168,7 @@ export * from './settlementInstructionRequest';
 export * from './settlementInstructionWithTransaction';
 export * from './settlementProblem';
 export * from './settlementSchedule';
+export * from './settlementToleranceOutcome';
 export * from './shareClass';
 export * from './shareClassAmount';
 export * from './shareClassBreakdown';
@@ -4028,6 +4032,9 @@ import { NavTypeHoldingsRequest } from './navTypeHoldingsRequest';
 import { NavTypeSelection } from './navTypeSelection';
 import { NettingRecommendation } from './nettingRecommendation';
 import { NewInstrument } from './newInstrument';
+import { NextPeriodApportionment } from './nextPeriodApportionment';
+import { NextPeriodApportionmentMember } from './nextPeriodApportionmentMember';
+import { NextPeriodApportionmentNode } from './nextPeriodApportionmentNode';
 import { NextValueInSequenceResponse } from './nextValueInSequenceResponse';
 import { NoticeConvention } from './noticeConvention';
 import { NumericComparisonType } from './numericComparisonType';
@@ -4825,6 +4832,7 @@ import { SettlementInstructionRequest } from './settlementInstructionRequest';
 import { SettlementInstructionWithTransaction } from './settlementInstructionWithTransaction';
 import { SettlementProblem } from './settlementProblem';
 import { SettlementSchedule } from './settlementSchedule';
+import { SettlementToleranceOutcome } from './settlementToleranceOutcome';
 import { ShareClass } from './shareClass';
 import { ShareClassAmount } from './shareClassAmount';
 import { ShareClassBreakdown } from './shareClassBreakdown';
@@ -7537,6 +7545,9 @@ let typeMap: {[index: string]: any} = {
     "NavTypeHoldingsRequest": NavTypeHoldingsRequest,
     "NettingRecommendation": NettingRecommendation,
     "NewInstrument": NewInstrument,
+    "NextPeriodApportionment": NextPeriodApportionment,
+    "NextPeriodApportionmentMember": NextPeriodApportionmentMember,
+    "NextPeriodApportionmentNode": NextPeriodApportionmentNode,
     "NextValueInSequenceResponse": NextValueInSequenceResponse,
     "NoticeConvention": NoticeConvention,
     "OddLotSalePurchaseEvent": OddLotSalePurchaseEvent,
@@ -8309,6 +8320,7 @@ let typeMap: {[index: string]: any} = {
     "SettlementInstructionWithTransaction": SettlementInstructionWithTransaction,
     "SettlementProblem": SettlementProblem,
     "SettlementSchedule": SettlementSchedule,
+    "SettlementToleranceOutcome": SettlementToleranceOutcome,
     "ShareClass": ShareClass,
     "ShareClassAmount": ShareClassAmount,
     "ShareClassBreakdown": ShareClassBreakdown,
