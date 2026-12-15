@@ -231,6 +231,11 @@ export * from './bondConversionSchedule';
 export * from './bondConversionScheduleAllOf';
 export * from './bondCouponEvent';
 export * from './bondCouponEventAllOf';
+export * from './bondCurveConstituent';
+export * from './bondCurveData';
+export * from './bondCurveDataAllOf';
+export * from './bondCurveOptions';
+export * from './bondCurveOptionsAllOf';
 export * from './bondDefaultEvent';
 export * from './bondDefaultEventAllOf';
 export * from './bondDefaultSuppressionDetails';
@@ -288,6 +293,8 @@ export * from './bucketingSchedule';
 export * from './buildComplexMarketDataRequest';
 export * from './buildComplexMarketDataResponse';
 export * from './buildTransactionsForPortfoliosRequest';
+export * from './builtCurveBondFit';
+export * from './builtCurveFitDiagnostics';
 export * from './builtCurveInputDiagnostic';
 export * from './builtCurvePoint';
 export * from './builtCurveReadOptions';
@@ -2200,6 +2207,7 @@ export * from './simpleModelOptionsAllOf';
 export * from './simpleRoundingConvention';
 export * from './singlePriceDealing';
 export * from './singleValuationPointQueryParameters';
+export * from './smithWilsonOptions';
 export * from './sortOrder';
 export * from './specificHoldingPricingInfo';
 export * from './spinOffEvent';
@@ -2895,6 +2903,11 @@ import { BondConversionSchedule } from './bondConversionSchedule';
 import { BondConversionScheduleAllOf } from './bondConversionScheduleAllOf';
 import { BondCouponEvent } from './bondCouponEvent';
 import { BondCouponEventAllOf } from './bondCouponEventAllOf';
+import { BondCurveConstituent } from './bondCurveConstituent';
+import { BondCurveData } from './bondCurveData';
+import { BondCurveDataAllOf } from './bondCurveDataAllOf';
+import { BondCurveOptions } from './bondCurveOptions';
+import { BondCurveOptionsAllOf } from './bondCurveOptionsAllOf';
 import { BondDefaultEvent } from './bondDefaultEvent';
 import { BondDefaultEventAllOf } from './bondDefaultEventAllOf';
 import { BondDefaultSuppressionDetails } from './bondDefaultSuppressionDetails';
@@ -2952,6 +2965,8 @@ import { BucketingSchedule } from './bucketingSchedule';
 import { BuildComplexMarketDataRequest } from './buildComplexMarketDataRequest';
 import { BuildComplexMarketDataResponse } from './buildComplexMarketDataResponse';
 import { BuildTransactionsForPortfoliosRequest } from './buildTransactionsForPortfoliosRequest';
+import { BuiltCurveBondFit } from './builtCurveBondFit';
+import { BuiltCurveFitDiagnostics } from './builtCurveFitDiagnostics';
 import { BuiltCurveInputDiagnostic } from './builtCurveInputDiagnostic';
 import { BuiltCurvePoint } from './builtCurvePoint';
 import { BuiltCurveReadOptions } from './builtCurveReadOptions';
@@ -4864,6 +4879,7 @@ import { SimpleModelOptionsAllOf } from './simpleModelOptionsAllOf';
 import { SimpleRoundingConvention } from './simpleRoundingConvention';
 import { SinglePriceDealing } from './singlePriceDealing';
 import { SingleValuationPointQueryParameters } from './singleValuationPointQueryParameters';
+import { SmithWilsonOptions } from './smithWilsonOptions';
 import { SortOrder } from './sortOrder';
 import { SpecificHoldingPricingInfo } from './specificHoldingPricingInfo';
 import { SpinOffEvent } from './spinOffEvent';
@@ -5374,6 +5390,10 @@ let enumsMap: {[index: string]: any} = {
         "BondConversionScheduleAllOf.ScheduleTypeEnum": BondConversionScheduleAllOf.ScheduleTypeEnum,
         "BondCouponEvent.InstrumentEventTypeEnum": BondCouponEvent.InstrumentEventTypeEnum,
         "BondCouponEventAllOf.InstrumentEventTypeEnum": BondCouponEventAllOf.InstrumentEventTypeEnum,
+        "BondCurveData.MarketDataTypeEnum": BondCurveData.MarketDataTypeEnum,
+        "BondCurveDataAllOf.MarketDataTypeEnum": BondCurveDataAllOf.MarketDataTypeEnum,
+        "BondCurveOptions.MarketDataOptionsTypeEnum": BondCurveOptions.MarketDataOptionsTypeEnum,
+        "BondCurveOptionsAllOf.MarketDataOptionsTypeEnum": BondCurveOptionsAllOf.MarketDataOptionsTypeEnum,
         "BondDefaultEvent.InstrumentEventTypeEnum": BondDefaultEvent.InstrumentEventTypeEnum,
         "BondDefaultEventAllOf.InstrumentEventTypeEnum": BondDefaultEventAllOf.InstrumentEventTypeEnum,
         "BondForward.InstrumentTypeEnum": BondForward.InstrumentTypeEnum,
@@ -6436,6 +6456,11 @@ let typeMap: {[index: string]: any} = {
     "BondConversionScheduleAllOf": BondConversionScheduleAllOf,
     "BondCouponEvent": BondCouponEvent,
     "BondCouponEventAllOf": BondCouponEventAllOf,
+    "BondCurveConstituent": BondCurveConstituent,
+    "BondCurveData": BondCurveData,
+    "BondCurveDataAllOf": BondCurveDataAllOf,
+    "BondCurveOptions": BondCurveOptions,
+    "BondCurveOptionsAllOf": BondCurveOptionsAllOf,
     "BondDefaultEvent": BondDefaultEvent,
     "BondDefaultEventAllOf": BondDefaultEventAllOf,
     "BondDefaultSuppressionDetails": BondDefaultSuppressionDetails,
@@ -6493,6 +6518,8 @@ let typeMap: {[index: string]: any} = {
     "BuildComplexMarketDataRequest": BuildComplexMarketDataRequest,
     "BuildComplexMarketDataResponse": BuildComplexMarketDataResponse,
     "BuildTransactionsForPortfoliosRequest": BuildTransactionsForPortfoliosRequest,
+    "BuiltCurveBondFit": BuiltCurveBondFit,
+    "BuiltCurveFitDiagnostics": BuiltCurveFitDiagnostics,
     "BuiltCurveInputDiagnostic": BuiltCurveInputDiagnostic,
     "BuiltCurvePoint": BuiltCurvePoint,
     "BuiltCurveReadOptions": BuiltCurveReadOptions,
@@ -8351,6 +8378,7 @@ let typeMap: {[index: string]: any} = {
     "SimpleRoundingConvention": SimpleRoundingConvention,
     "SinglePriceDealing": SinglePriceDealing,
     "SingleValuationPointQueryParameters": SingleValuationPointQueryParameters,
+    "SmithWilsonOptions": SmithWilsonOptions,
     "SpecificHoldingPricingInfo": SpecificHoldingPricingInfo,
     "SpinOffEvent": SpinOffEvent,
     "SplitMapping": SplitMapping,
