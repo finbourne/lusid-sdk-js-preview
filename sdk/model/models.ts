@@ -1796,6 +1796,7 @@ export * from './quoteDependency';
 export * from './quoteDependencyAllOf';
 export * from './quoteId';
 export * from './quoteInstrumentIdType';
+export * from './quoteMetadataFilter';
 export * from './quoteSeriesId';
 export * from './quoteType';
 export * from './rankMarginCallRequest';
@@ -4470,6 +4471,7 @@ import { QuoteDependency } from './quoteDependency';
 import { QuoteDependencyAllOf } from './quoteDependencyAllOf';
 import { QuoteId } from './quoteId';
 import { QuoteInstrumentIdType } from './quoteInstrumentIdType';
+import { QuoteMetadataFilter } from './quoteMetadataFilter';
 import { QuoteSeriesId } from './quoteSeriesId';
 import { QuoteType } from './quoteType';
 import { RankMarginCallRequest } from './rankMarginCallRequest';
@@ -7983,6 +7985,7 @@ let typeMap: {[index: string]: any} = {
     "QuoteDependency": QuoteDependency,
     "QuoteDependencyAllOf": QuoteDependencyAllOf,
     "QuoteId": QuoteId,
+    "QuoteMetadataFilter": QuoteMetadataFilter,
     "QuoteSeriesId": QuoteSeriesId,
     "RankMarginCallRequest": RankMarginCallRequest,
     "RateBreakdownComponent": RateBreakdownComponent,
