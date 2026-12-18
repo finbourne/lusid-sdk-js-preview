@@ -79,6 +79,7 @@ export * from './allocationBasisRule';
 export * from './allocationEvent';
 export * from './allocationEventBasisDiagnostics';
 export * from './allocationEventBasisWarning';
+export * from './allocationEventBatchReceiptRequest';
 export * from './allocationEventBookRequest';
 export * from './allocationEventBookingError';
 export * from './allocationEventBookingWarning';
@@ -492,8 +493,9 @@ export * from './complianceRuleUpsertRequest';
 export * from './complianceRuleUpsertResponse';
 export * from './complianceRuleV3Check';
 export * from './complianceRuleV3CheckBound';
+export * from './complianceRuleV3CheckLimit';
 export * from './complianceRuleV3ComputedFilter';
-export * from './complianceRuleV3DecimalBound';
+export * from './complianceRuleV3ComputedFilterCheck';
 export * from './complianceRuleV3DescribeResponse';
 export * from './complianceRuleV3FilterNode';
 export * from './complianceRuleV3Measure';
@@ -501,12 +503,18 @@ export * from './complianceRuleV3Response';
 export * from './complianceRunConfiguration';
 export * from './complianceRunInfo';
 export * from './complianceRunInfoV2';
+export * from './complianceRunV3BreakdownAdvancedFilterGroup';
+export * from './complianceRunV3BreakdownExcludedItem';
+export * from './complianceRunV3BreakdownGroup';
+export * from './complianceRunV3BreakdownItem';
+export * from './complianceRunV3BreakdownLimit';
 export * from './complianceRunV3Info';
 export * from './complianceRunV3MissingDataItem';
 export * from './complianceRunV3PortfolioGroupResult';
 export * from './complianceRunV3PortfolioOutcome';
 export * from './complianceRunV3PortfolioResultInfo';
 export * from './complianceRunV3PortfolioRuleResult';
+export * from './complianceRunV3RuleBreakdown';
 export * from './complianceStep';
 export * from './complianceStepRequest';
 export * from './complianceStepType';
@@ -1550,6 +1558,7 @@ export * from './pagedResourceListOfSequenceDefinition';
 export * from './pagedResourceListOfStagedModification';
 export * from './pagedResourceListOfStagedModificationsRequestedChangeInterval';
 export * from './pagedResourceListOfStagingRuleSet';
+export * from './pagedResourceListOfTaxChange';
 export * from './pagedResourceListOfTaxCostRecord';
 export * from './pagedResourceListOfTimeline';
 export * from './pagedResourceListOfTransactionTemplate';
@@ -1844,6 +1853,7 @@ export * from './recInstanceNextAbsent';
 export * from './recInstanceSummary';
 export * from './recLinkedBy';
 export * from './recLinkedResult';
+export * from './recLinkedResultInstance';
 export * from './recMatchCountByResultType';
 export * from './recMatchCounts';
 export * from './recOpenExceptionCounts';
@@ -1867,6 +1877,7 @@ export * from './recResultLinkKey';
 export * from './recResultRelationalDataItem';
 export * from './recResultResourceIdItem';
 export * from './recResultReview';
+export * from './recResultReviewingInstance';
 export * from './recResultSet';
 export * from './recResultSetApprovalDecisionRequest';
 export * from './recResultSettlementActivityItem';
@@ -2047,9 +2058,11 @@ export * from './resourceListOfSideDefinition';
 export * from './resourceListOfString';
 export * from './resourceListOfTaxClassification';
 export * from './resourceListOfTaxClassificationExceptionRecord';
+export * from './resourceListOfTaxClient';
 export * from './resourceListOfTaxExceptionItem';
 export * from './resourceListOfTaxProvision';
 export * from './resourceListOfTaxRuleSet';
+export * from './resourceListOfTaxTakeOnLoadedRecord';
 export * from './resourceListOfTransaction';
 export * from './resourceListOfTransactionFeeType';
 export * from './resourceListOfTransactionSettlementInstruction';
@@ -2178,6 +2191,7 @@ export * from './settlementInstructionRequest';
 export * from './settlementInstructionWithTransaction';
 export * from './settlementProblem';
 export * from './settlementSchedule';
+export * from './settlementToleranceInForce';
 export * from './settlementToleranceOutcome';
 export * from './shareClass';
 export * from './shareClassAmount';
@@ -2245,6 +2259,7 @@ export * from './strategy';
 export * from './stringComparisonType';
 export * from './stringComplianceParameter';
 export * from './stringList';
+export * from './stringListAllOf';
 export * from './stringListComplianceParameter';
 export * from './stringMapList';
 export * from './stringMapListAllOf';
@@ -2287,6 +2302,9 @@ export * from './swingTriggerEvaluation';
 export * from './targetTaxLot';
 export * from './targetTaxLotRequest';
 export * from './taxAccountingPeriod';
+export * from './taxChange';
+export * from './taxChangeCause';
+export * from './taxChangeField';
 export * from './taxClassification';
 export * from './taxClassificationDecisionStep';
 export * from './taxClassificationDetail';
@@ -2294,6 +2312,7 @@ export * from './taxClassificationException';
 export * from './taxClassificationExceptionRecord';
 export * from './taxClassificationFieldVersion';
 export * from './taxClassificationInputs';
+export * from './taxClient';
 export * from './taxCostRecord';
 export * from './taxCostRecordRequest';
 export * from './taxDeemedDisposalResponse';
@@ -2303,6 +2322,13 @@ export * from './taxExceptionRootCause';
 export * from './taxFundReconciliationHoldingResponse';
 export * from './taxFundReconciliationProxyRow';
 export * from './taxFundReconciliationResponse';
+export * from './taxLateChangeAcknowledgement';
+export * from './taxLateChangeCorrectionLine';
+export * from './taxLateChangeCorrections';
+export * from './taxLateChangeFigure';
+export * from './taxLateChangeImpact';
+export * from './taxLateChangeItemCount';
+export * from './taxLateTransaction';
 export * from './taxLedgerReconciliationHoldingResponse';
 export * from './taxLedgerReconciliationResponse';
 export * from './taxPortfolioSyncStatus';
@@ -2322,6 +2348,12 @@ export * from './taxReturnWorkflowStep';
 export * from './taxRule';
 export * from './taxRuleSet';
 export * from './taxSyncStatus';
+export * from './taxTakeOnCheckRecordRow';
+export * from './taxTakeOnCheckResponse';
+export * from './taxTakeOnCheckRow';
+export * from './taxTakeOnCheckSummary';
+export * from './taxTakeOnLoadedRecord';
+export * from './taxTakeOnReconciliationResponse';
 export * from './templateField';
 export * from './tenderEvent';
 export * from './tenderEventAllOf';
@@ -2631,7 +2663,9 @@ export * from './withholdingTaxClaim';
 export * from './withholdingTaxClaimDeadline';
 export * from './withholdingTaxClaimFutureBooking';
 export * from './withholdingTaxClaimInstruction';
+export * from './withholdingTaxClaimInstructionPart';
 export * from './withholdingTaxClaimPart';
+export * from './withholdingTaxClaimYearEnd';
 export * from './withholdingTaxConfiguration';
 export * from './withholdingTaxDataset';
 export * from './withholdingTaxDatasetDefinitions';
@@ -2754,6 +2788,7 @@ import { AllocationBasisRule } from './allocationBasisRule';
 import { AllocationEvent } from './allocationEvent';
 import { AllocationEventBasisDiagnostics } from './allocationEventBasisDiagnostics';
 import { AllocationEventBasisWarning } from './allocationEventBasisWarning';
+import { AllocationEventBatchReceiptRequest } from './allocationEventBatchReceiptRequest';
 import { AllocationEventBookRequest } from './allocationEventBookRequest';
 import { AllocationEventBookingError } from './allocationEventBookingError';
 import { AllocationEventBookingWarning } from './allocationEventBookingWarning';
@@ -3167,8 +3202,9 @@ import { ComplianceRuleUpsertRequest } from './complianceRuleUpsertRequest';
 import { ComplianceRuleUpsertResponse } from './complianceRuleUpsertResponse';
 import { ComplianceRuleV3Check } from './complianceRuleV3Check';
 import { ComplianceRuleV3CheckBound } from './complianceRuleV3CheckBound';
+import { ComplianceRuleV3CheckLimit } from './complianceRuleV3CheckLimit';
 import { ComplianceRuleV3ComputedFilter } from './complianceRuleV3ComputedFilter';
-import { ComplianceRuleV3DecimalBound } from './complianceRuleV3DecimalBound';
+import { ComplianceRuleV3ComputedFilterCheck } from './complianceRuleV3ComputedFilterCheck';
 import { ComplianceRuleV3DescribeResponse } from './complianceRuleV3DescribeResponse';
 import { ComplianceRuleV3FilterNode } from './complianceRuleV3FilterNode';
 import { ComplianceRuleV3Measure } from './complianceRuleV3Measure';
@@ -3176,12 +3212,18 @@ import { ComplianceRuleV3Response } from './complianceRuleV3Response';
 import { ComplianceRunConfiguration } from './complianceRunConfiguration';
 import { ComplianceRunInfo } from './complianceRunInfo';
 import { ComplianceRunInfoV2 } from './complianceRunInfoV2';
+import { ComplianceRunV3BreakdownAdvancedFilterGroup } from './complianceRunV3BreakdownAdvancedFilterGroup';
+import { ComplianceRunV3BreakdownExcludedItem } from './complianceRunV3BreakdownExcludedItem';
+import { ComplianceRunV3BreakdownGroup } from './complianceRunV3BreakdownGroup';
+import { ComplianceRunV3BreakdownItem } from './complianceRunV3BreakdownItem';
+import { ComplianceRunV3BreakdownLimit } from './complianceRunV3BreakdownLimit';
 import { ComplianceRunV3Info } from './complianceRunV3Info';
 import { ComplianceRunV3MissingDataItem } from './complianceRunV3MissingDataItem';
 import { ComplianceRunV3PortfolioGroupResult } from './complianceRunV3PortfolioGroupResult';
 import { ComplianceRunV3PortfolioOutcome } from './complianceRunV3PortfolioOutcome';
 import { ComplianceRunV3PortfolioResultInfo } from './complianceRunV3PortfolioResultInfo';
 import { ComplianceRunV3PortfolioRuleResult } from './complianceRunV3PortfolioRuleResult';
+import { ComplianceRunV3RuleBreakdown } from './complianceRunV3RuleBreakdown';
 import { ComplianceStep } from './complianceStep';
 import { ComplianceStepRequest } from './complianceStepRequest';
 import { ComplianceStepType } from './complianceStepType';
@@ -4225,6 +4267,7 @@ import { PagedResourceListOfSequenceDefinition } from './pagedResourceListOfSequ
 import { PagedResourceListOfStagedModification } from './pagedResourceListOfStagedModification';
 import { PagedResourceListOfStagedModificationsRequestedChangeInterval } from './pagedResourceListOfStagedModificationsRequestedChangeInterval';
 import { PagedResourceListOfStagingRuleSet } from './pagedResourceListOfStagingRuleSet';
+import { PagedResourceListOfTaxChange } from './pagedResourceListOfTaxChange';
 import { PagedResourceListOfTaxCostRecord } from './pagedResourceListOfTaxCostRecord';
 import { PagedResourceListOfTimeline } from './pagedResourceListOfTimeline';
 import { PagedResourceListOfTransactionTemplate } from './pagedResourceListOfTransactionTemplate';
@@ -4519,6 +4562,7 @@ import { RecInstanceNextAbsent } from './recInstanceNextAbsent';
 import { RecInstanceSummary } from './recInstanceSummary';
 import { RecLinkedBy } from './recLinkedBy';
 import { RecLinkedResult } from './recLinkedResult';
+import { RecLinkedResultInstance } from './recLinkedResultInstance';
 import { RecMatchCountByResultType } from './recMatchCountByResultType';
 import { RecMatchCounts } from './recMatchCounts';
 import { RecOpenExceptionCounts } from './recOpenExceptionCounts';
@@ -4542,6 +4586,7 @@ import { RecResultLinkKey } from './recResultLinkKey';
 import { RecResultRelationalDataItem } from './recResultRelationalDataItem';
 import { RecResultResourceIdItem } from './recResultResourceIdItem';
 import { RecResultReview } from './recResultReview';
+import { RecResultReviewingInstance } from './recResultReviewingInstance';
 import { RecResultSet } from './recResultSet';
 import { RecResultSetApprovalDecisionRequest } from './recResultSetApprovalDecisionRequest';
 import { RecResultSettlementActivityItem } from './recResultSettlementActivityItem';
@@ -4722,9 +4767,11 @@ import { ResourceListOfSideDefinition } from './resourceListOfSideDefinition';
 import { ResourceListOfString } from './resourceListOfString';
 import { ResourceListOfTaxClassification } from './resourceListOfTaxClassification';
 import { ResourceListOfTaxClassificationExceptionRecord } from './resourceListOfTaxClassificationExceptionRecord';
+import { ResourceListOfTaxClient } from './resourceListOfTaxClient';
 import { ResourceListOfTaxExceptionItem } from './resourceListOfTaxExceptionItem';
 import { ResourceListOfTaxProvision } from './resourceListOfTaxProvision';
 import { ResourceListOfTaxRuleSet } from './resourceListOfTaxRuleSet';
+import { ResourceListOfTaxTakeOnLoadedRecord } from './resourceListOfTaxTakeOnLoadedRecord';
 import { ResourceListOfTransaction } from './resourceListOfTransaction';
 import { ResourceListOfTransactionFeeType } from './resourceListOfTransactionFeeType';
 import { ResourceListOfTransactionSettlementInstruction } from './resourceListOfTransactionSettlementInstruction';
@@ -4853,6 +4900,7 @@ import { SettlementInstructionRequest } from './settlementInstructionRequest';
 import { SettlementInstructionWithTransaction } from './settlementInstructionWithTransaction';
 import { SettlementProblem } from './settlementProblem';
 import { SettlementSchedule } from './settlementSchedule';
+import { SettlementToleranceInForce } from './settlementToleranceInForce';
 import { SettlementToleranceOutcome } from './settlementToleranceOutcome';
 import { ShareClass } from './shareClass';
 import { ShareClassAmount } from './shareClassAmount';
@@ -4920,6 +4968,7 @@ import { Strategy } from './strategy';
 import { StringComparisonType } from './stringComparisonType';
 import { StringComplianceParameter } from './stringComplianceParameter';
 import { StringList } from './stringList';
+import { StringListAllOf } from './stringListAllOf';
 import { StringListComplianceParameter } from './stringListComplianceParameter';
 import { StringMapList } from './stringMapList';
 import { StringMapListAllOf } from './stringMapListAllOf';
@@ -4962,6 +5011,9 @@ import { SwingTriggerEvaluation } from './swingTriggerEvaluation';
 import { TargetTaxLot } from './targetTaxLot';
 import { TargetTaxLotRequest } from './targetTaxLotRequest';
 import { TaxAccountingPeriod } from './taxAccountingPeriod';
+import { TaxChange } from './taxChange';
+import { TaxChangeCause } from './taxChangeCause';
+import { TaxChangeField } from './taxChangeField';
 import { TaxClassification } from './taxClassification';
 import { TaxClassificationDecisionStep } from './taxClassificationDecisionStep';
 import { TaxClassificationDetail } from './taxClassificationDetail';
@@ -4969,6 +5021,7 @@ import { TaxClassificationException } from './taxClassificationException';
 import { TaxClassificationExceptionRecord } from './taxClassificationExceptionRecord';
 import { TaxClassificationFieldVersion } from './taxClassificationFieldVersion';
 import { TaxClassificationInputs } from './taxClassificationInputs';
+import { TaxClient } from './taxClient';
 import { TaxCostRecord } from './taxCostRecord';
 import { TaxCostRecordRequest } from './taxCostRecordRequest';
 import { TaxDeemedDisposalResponse } from './taxDeemedDisposalResponse';
@@ -4978,6 +5031,13 @@ import { TaxExceptionRootCause } from './taxExceptionRootCause';
 import { TaxFundReconciliationHoldingResponse } from './taxFundReconciliationHoldingResponse';
 import { TaxFundReconciliationProxyRow } from './taxFundReconciliationProxyRow';
 import { TaxFundReconciliationResponse } from './taxFundReconciliationResponse';
+import { TaxLateChangeAcknowledgement } from './taxLateChangeAcknowledgement';
+import { TaxLateChangeCorrectionLine } from './taxLateChangeCorrectionLine';
+import { TaxLateChangeCorrections } from './taxLateChangeCorrections';
+import { TaxLateChangeFigure } from './taxLateChangeFigure';
+import { TaxLateChangeImpact } from './taxLateChangeImpact';
+import { TaxLateChangeItemCount } from './taxLateChangeItemCount';
+import { TaxLateTransaction } from './taxLateTransaction';
 import { TaxLedgerReconciliationHoldingResponse } from './taxLedgerReconciliationHoldingResponse';
 import { TaxLedgerReconciliationResponse } from './taxLedgerReconciliationResponse';
 import { TaxPortfolioSyncStatus } from './taxPortfolioSyncStatus';
@@ -4997,6 +5057,12 @@ import { TaxReturnWorkflowStep } from './taxReturnWorkflowStep';
 import { TaxRule } from './taxRule';
 import { TaxRuleSet } from './taxRuleSet';
 import { TaxSyncStatus } from './taxSyncStatus';
+import { TaxTakeOnCheckRecordRow } from './taxTakeOnCheckRecordRow';
+import { TaxTakeOnCheckResponse } from './taxTakeOnCheckResponse';
+import { TaxTakeOnCheckRow } from './taxTakeOnCheckRow';
+import { TaxTakeOnCheckSummary } from './taxTakeOnCheckSummary';
+import { TaxTakeOnLoadedRecord } from './taxTakeOnLoadedRecord';
+import { TaxTakeOnReconciliationResponse } from './taxTakeOnReconciliationResponse';
 import { TemplateField } from './templateField';
 import { TenderEvent } from './tenderEvent';
 import { TenderEventAllOf } from './tenderEventAllOf';
@@ -5306,7 +5372,9 @@ import { WithholdingTaxClaim } from './withholdingTaxClaim';
 import { WithholdingTaxClaimDeadline } from './withholdingTaxClaimDeadline';
 import { WithholdingTaxClaimFutureBooking } from './withholdingTaxClaimFutureBooking';
 import { WithholdingTaxClaimInstruction } from './withholdingTaxClaimInstruction';
+import { WithholdingTaxClaimInstructionPart } from './withholdingTaxClaimInstructionPart';
 import { WithholdingTaxClaimPart } from './withholdingTaxClaimPart';
+import { WithholdingTaxClaimYearEnd } from './withholdingTaxClaimYearEnd';
 import { WithholdingTaxConfiguration } from './withholdingTaxConfiguration';
 import { WithholdingTaxDataset } from './withholdingTaxDataset';
 import { WithholdingTaxDatasetDefinitions } from './withholdingTaxDatasetDefinitions';
@@ -6155,6 +6223,7 @@ let enumsMap: {[index: string]: any} = {
         "StringComparisonType": StringComparisonType,
         "StringComplianceParameter.ComplianceParameterTypeEnum": StringComplianceParameter.ComplianceParameterTypeEnum,
         "StringList.ReferenceListTypeEnum": StringList.ReferenceListTypeEnum,
+        "StringListAllOf.ReferenceListTypeEnum": StringListAllOf.ReferenceListTypeEnum,
         "StringListComplianceParameter.ComplianceParameterTypeEnum": StringListComplianceParameter.ComplianceParameterTypeEnum,
         "StringMapList.ReferenceListTypeEnum": StringMapList.ReferenceListTypeEnum,
         "StringMapListAllOf.ReferenceListTypeEnum": StringMapListAllOf.ReferenceListTypeEnum,
@@ -6312,6 +6381,7 @@ let typeMap: {[index: string]: any} = {
     "AllocationEvent": AllocationEvent,
     "AllocationEventBasisDiagnostics": AllocationEventBasisDiagnostics,
     "AllocationEventBasisWarning": AllocationEventBasisWarning,
+    "AllocationEventBatchReceiptRequest": AllocationEventBatchReceiptRequest,
     "AllocationEventBookRequest": AllocationEventBookRequest,
     "AllocationEventBookingError": AllocationEventBookingError,
     "AllocationEventBookingWarning": AllocationEventBookingWarning,
@@ -6721,8 +6791,9 @@ let typeMap: {[index: string]: any} = {
     "ComplianceRuleUpsertResponse": ComplianceRuleUpsertResponse,
     "ComplianceRuleV3Check": ComplianceRuleV3Check,
     "ComplianceRuleV3CheckBound": ComplianceRuleV3CheckBound,
+    "ComplianceRuleV3CheckLimit": ComplianceRuleV3CheckLimit,
     "ComplianceRuleV3ComputedFilter": ComplianceRuleV3ComputedFilter,
-    "ComplianceRuleV3DecimalBound": ComplianceRuleV3DecimalBound,
+    "ComplianceRuleV3ComputedFilterCheck": ComplianceRuleV3ComputedFilterCheck,
     "ComplianceRuleV3DescribeResponse": ComplianceRuleV3DescribeResponse,
     "ComplianceRuleV3FilterNode": ComplianceRuleV3FilterNode,
     "ComplianceRuleV3Measure": ComplianceRuleV3Measure,
@@ -6730,12 +6801,18 @@ let typeMap: {[index: string]: any} = {
     "ComplianceRunConfiguration": ComplianceRunConfiguration,
     "ComplianceRunInfo": ComplianceRunInfo,
     "ComplianceRunInfoV2": ComplianceRunInfoV2,
+    "ComplianceRunV3BreakdownAdvancedFilterGroup": ComplianceRunV3BreakdownAdvancedFilterGroup,
+    "ComplianceRunV3BreakdownExcludedItem": ComplianceRunV3BreakdownExcludedItem,
+    "ComplianceRunV3BreakdownGroup": ComplianceRunV3BreakdownGroup,
+    "ComplianceRunV3BreakdownItem": ComplianceRunV3BreakdownItem,
+    "ComplianceRunV3BreakdownLimit": ComplianceRunV3BreakdownLimit,
     "ComplianceRunV3Info": ComplianceRunV3Info,
     "ComplianceRunV3MissingDataItem": ComplianceRunV3MissingDataItem,
     "ComplianceRunV3PortfolioGroupResult": ComplianceRunV3PortfolioGroupResult,
     "ComplianceRunV3PortfolioOutcome": ComplianceRunV3PortfolioOutcome,
     "ComplianceRunV3PortfolioResultInfo": ComplianceRunV3PortfolioResultInfo,
     "ComplianceRunV3PortfolioRuleResult": ComplianceRunV3PortfolioRuleResult,
+    "ComplianceRunV3RuleBreakdown": ComplianceRunV3RuleBreakdown,
     "ComplianceStep": ComplianceStep,
     "ComplianceStepRequest": ComplianceStepRequest,
     "ComplianceSummaryRuleResult": ComplianceSummaryRuleResult,
@@ -7749,6 +7826,7 @@ let typeMap: {[index: string]: any} = {
     "PagedResourceListOfStagedModification": PagedResourceListOfStagedModification,
     "PagedResourceListOfStagedModificationsRequestedChangeInterval": PagedResourceListOfStagedModificationsRequestedChangeInterval,
     "PagedResourceListOfStagingRuleSet": PagedResourceListOfStagingRuleSet,
+    "PagedResourceListOfTaxChange": PagedResourceListOfTaxChange,
     "PagedResourceListOfTaxCostRecord": PagedResourceListOfTaxCostRecord,
     "PagedResourceListOfTimeline": PagedResourceListOfTimeline,
     "PagedResourceListOfTransactionTemplate": PagedResourceListOfTransactionTemplate,
@@ -8030,6 +8108,7 @@ let typeMap: {[index: string]: any} = {
     "RecInstanceSummary": RecInstanceSummary,
     "RecLinkedBy": RecLinkedBy,
     "RecLinkedResult": RecLinkedResult,
+    "RecLinkedResultInstance": RecLinkedResultInstance,
     "RecMatchCountByResultType": RecMatchCountByResultType,
     "RecMatchCounts": RecMatchCounts,
     "RecOpenExceptionCounts": RecOpenExceptionCounts,
@@ -8053,6 +8132,7 @@ let typeMap: {[index: string]: any} = {
     "RecResultRelationalDataItem": RecResultRelationalDataItem,
     "RecResultResourceIdItem": RecResultResourceIdItem,
     "RecResultReview": RecResultReview,
+    "RecResultReviewingInstance": RecResultReviewingInstance,
     "RecResultSet": RecResultSet,
     "RecResultSetApprovalDecisionRequest": RecResultSetApprovalDecisionRequest,
     "RecResultSettlementActivityItem": RecResultSettlementActivityItem,
@@ -8230,9 +8310,11 @@ let typeMap: {[index: string]: any} = {
     "ResourceListOfString": ResourceListOfString,
     "ResourceListOfTaxClassification": ResourceListOfTaxClassification,
     "ResourceListOfTaxClassificationExceptionRecord": ResourceListOfTaxClassificationExceptionRecord,
+    "ResourceListOfTaxClient": ResourceListOfTaxClient,
     "ResourceListOfTaxExceptionItem": ResourceListOfTaxExceptionItem,
     "ResourceListOfTaxProvision": ResourceListOfTaxProvision,
     "ResourceListOfTaxRuleSet": ResourceListOfTaxRuleSet,
+    "ResourceListOfTaxTakeOnLoadedRecord": ResourceListOfTaxTakeOnLoadedRecord,
     "ResourceListOfTransaction": ResourceListOfTransaction,
     "ResourceListOfTransactionFeeType": ResourceListOfTransactionFeeType,
     "ResourceListOfTransactionSettlementInstruction": ResourceListOfTransactionSettlementInstruction,
@@ -8356,6 +8438,7 @@ let typeMap: {[index: string]: any} = {
     "SettlementInstructionWithTransaction": SettlementInstructionWithTransaction,
     "SettlementProblem": SettlementProblem,
     "SettlementSchedule": SettlementSchedule,
+    "SettlementToleranceInForce": SettlementToleranceInForce,
     "SettlementToleranceOutcome": SettlementToleranceOutcome,
     "ShareClass": ShareClass,
     "ShareClassAmount": ShareClassAmount,
@@ -8420,6 +8503,7 @@ let typeMap: {[index: string]: any} = {
     "Strategy": Strategy,
     "StringComplianceParameter": StringComplianceParameter,
     "StringList": StringList,
+    "StringListAllOf": StringListAllOf,
     "StringListComplianceParameter": StringListComplianceParameter,
     "StringMapList": StringMapList,
     "StringMapListAllOf": StringMapListAllOf,
@@ -8462,6 +8546,9 @@ let typeMap: {[index: string]: any} = {
     "TargetTaxLot": TargetTaxLot,
     "TargetTaxLotRequest": TargetTaxLotRequest,
     "TaxAccountingPeriod": TaxAccountingPeriod,
+    "TaxChange": TaxChange,
+    "TaxChangeCause": TaxChangeCause,
+    "TaxChangeField": TaxChangeField,
     "TaxClassification": TaxClassification,
     "TaxClassificationDecisionStep": TaxClassificationDecisionStep,
     "TaxClassificationDetail": TaxClassificationDetail,
@@ -8469,6 +8556,7 @@ let typeMap: {[index: string]: any} = {
     "TaxClassificationExceptionRecord": TaxClassificationExceptionRecord,
     "TaxClassificationFieldVersion": TaxClassificationFieldVersion,
     "TaxClassificationInputs": TaxClassificationInputs,
+    "TaxClient": TaxClient,
     "TaxCostRecord": TaxCostRecord,
     "TaxCostRecordRequest": TaxCostRecordRequest,
     "TaxDeemedDisposalResponse": TaxDeemedDisposalResponse,
@@ -8478,6 +8566,13 @@ let typeMap: {[index: string]: any} = {
     "TaxFundReconciliationHoldingResponse": TaxFundReconciliationHoldingResponse,
     "TaxFundReconciliationProxyRow": TaxFundReconciliationProxyRow,
     "TaxFundReconciliationResponse": TaxFundReconciliationResponse,
+    "TaxLateChangeAcknowledgement": TaxLateChangeAcknowledgement,
+    "TaxLateChangeCorrectionLine": TaxLateChangeCorrectionLine,
+    "TaxLateChangeCorrections": TaxLateChangeCorrections,
+    "TaxLateChangeFigure": TaxLateChangeFigure,
+    "TaxLateChangeImpact": TaxLateChangeImpact,
+    "TaxLateChangeItemCount": TaxLateChangeItemCount,
+    "TaxLateTransaction": TaxLateTransaction,
     "TaxLedgerReconciliationHoldingResponse": TaxLedgerReconciliationHoldingResponse,
     "TaxLedgerReconciliationResponse": TaxLedgerReconciliationResponse,
     "TaxPortfolioSyncStatus": TaxPortfolioSyncStatus,
@@ -8497,6 +8592,12 @@ let typeMap: {[index: string]: any} = {
     "TaxRule": TaxRule,
     "TaxRuleSet": TaxRuleSet,
     "TaxSyncStatus": TaxSyncStatus,
+    "TaxTakeOnCheckRecordRow": TaxTakeOnCheckRecordRow,
+    "TaxTakeOnCheckResponse": TaxTakeOnCheckResponse,
+    "TaxTakeOnCheckRow": TaxTakeOnCheckRow,
+    "TaxTakeOnCheckSummary": TaxTakeOnCheckSummary,
+    "TaxTakeOnLoadedRecord": TaxTakeOnLoadedRecord,
+    "TaxTakeOnReconciliationResponse": TaxTakeOnReconciliationResponse,
     "TemplateField": TemplateField,
     "TenderEvent": TenderEvent,
     "TenderEventAllOf": TenderEventAllOf,
@@ -8796,7 +8897,9 @@ let typeMap: {[index: string]: any} = {
     "WithholdingTaxClaimDeadline": WithholdingTaxClaimDeadline,
     "WithholdingTaxClaimFutureBooking": WithholdingTaxClaimFutureBooking,
     "WithholdingTaxClaimInstruction": WithholdingTaxClaimInstruction,
+    "WithholdingTaxClaimInstructionPart": WithholdingTaxClaimInstructionPart,
     "WithholdingTaxClaimPart": WithholdingTaxClaimPart,
+    "WithholdingTaxClaimYearEnd": WithholdingTaxClaimYearEnd,
     "WithholdingTaxConfiguration": WithholdingTaxConfiguration,
     "WithholdingTaxDataset": WithholdingTaxDataset,
     "WithholdingTaxDatasetDefinitions": WithholdingTaxDatasetDefinitions,
