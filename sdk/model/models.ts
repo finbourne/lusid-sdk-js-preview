@@ -150,11 +150,14 @@ export * from './allocationServiceRunWarning';
 export * from './allocationSetRequest';
 export * from './amendCommitmentEvent';
 export * from './amendCommitmentEventAllOf';
+export * from './amortisationComponents';
 export * from './amortisationEvent';
 export * from './amortisationEventAllOf';
 export * from './amortisationHorizon';
+export * from './amortisationRecognition';
 export * from './amortisationRule';
 export * from './amortisationRuleSet';
+export * from './amortisationTakeOnTrueUp';
 export * from './amount';
 export * from './annulQuotesResponse';
 export * from './annulSingleStructuredDataResponse';
@@ -1821,6 +1824,7 @@ export * from './reactivatedNavTypesResponse';
 export * from './realisedGainLoss';
 export * from './realisedGainLossChargeableGains';
 export * from './realisedGainLossMatchedLot';
+export * from './realisedGainLossRecognition';
 export * from './recActivitySinceEffectiveAt';
 export * from './recActivityWindow';
 export * from './recAdoptedResultCounts';
@@ -1907,6 +1911,7 @@ export * from './recipeValue';
 export * from './recloseClosedPeriodRequest';
 export * from './recloseClosedPeriodResponse';
 export * from './reclosedClosedPeriod';
+export * from './recognisedLotAmortisation';
 export * from './recombineStep';
 export * from './recommendedSortBy';
 export * from './reconcileDateTimeRule';
@@ -2340,6 +2345,7 @@ export * from './taxReturnDisposalRow';
 export * from './taxReturnExcludedRow';
 export * from './taxReturnLoanRelationshipRow';
 export * from './taxReturnMemoRow';
+export * from './taxReturnPriorPeriodLine';
 export * from './taxReturnResponse';
 export * from './taxReturnSpreadInstalment';
 export * from './taxReturnTransitionRequest';
@@ -2468,6 +2474,7 @@ export * from './unitsRatio';
 export * from './unknownProceedsElection';
 export * from './unmatchedBreakdown';
 export * from './unmatchedHoldingMethod';
+export * from './unresolvedCustodianAccountType';
 export * from './unsettledTransaction';
 export * from './unsettledTransactionCounterLegRevaluation';
 export * from './unsettledTransactionRevaluation';
@@ -2859,11 +2866,14 @@ import { AllocationServiceRunWarning } from './allocationServiceRunWarning';
 import { AllocationSetRequest } from './allocationSetRequest';
 import { AmendCommitmentEvent } from './amendCommitmentEvent';
 import { AmendCommitmentEventAllOf } from './amendCommitmentEventAllOf';
+import { AmortisationComponents } from './amortisationComponents';
 import { AmortisationEvent } from './amortisationEvent';
 import { AmortisationEventAllOf } from './amortisationEventAllOf';
 import { AmortisationHorizon } from './amortisationHorizon';
+import { AmortisationRecognition } from './amortisationRecognition';
 import { AmortisationRule } from './amortisationRule';
 import { AmortisationRuleSet } from './amortisationRuleSet';
+import { AmortisationTakeOnTrueUp } from './amortisationTakeOnTrueUp';
 import { Amount } from './amount';
 import { AnnulQuotesResponse } from './annulQuotesResponse';
 import { AnnulSingleStructuredDataResponse } from './annulSingleStructuredDataResponse';
@@ -4530,6 +4540,7 @@ import { ReactivatedNavTypesResponse } from './reactivatedNavTypesResponse';
 import { RealisedGainLoss } from './realisedGainLoss';
 import { RealisedGainLossChargeableGains } from './realisedGainLossChargeableGains';
 import { RealisedGainLossMatchedLot } from './realisedGainLossMatchedLot';
+import { RealisedGainLossRecognition } from './realisedGainLossRecognition';
 import { RecActivitySinceEffectiveAt } from './recActivitySinceEffectiveAt';
 import { RecActivityWindow } from './recActivityWindow';
 import { RecAdoptedResultCounts } from './recAdoptedResultCounts';
@@ -4616,6 +4627,7 @@ import { RecipeValue } from './recipeValue';
 import { RecloseClosedPeriodRequest } from './recloseClosedPeriodRequest';
 import { RecloseClosedPeriodResponse } from './recloseClosedPeriodResponse';
 import { ReclosedClosedPeriod } from './reclosedClosedPeriod';
+import { RecognisedLotAmortisation } from './recognisedLotAmortisation';
 import { RecombineStep } from './recombineStep';
 import { RecommendedSortBy } from './recommendedSortBy';
 import { ReconcileDateTimeRule } from './reconcileDateTimeRule';
@@ -5049,6 +5061,7 @@ import { TaxReturnDisposalRow } from './taxReturnDisposalRow';
 import { TaxReturnExcludedRow } from './taxReturnExcludedRow';
 import { TaxReturnLoanRelationshipRow } from './taxReturnLoanRelationshipRow';
 import { TaxReturnMemoRow } from './taxReturnMemoRow';
+import { TaxReturnPriorPeriodLine } from './taxReturnPriorPeriodLine';
 import { TaxReturnResponse } from './taxReturnResponse';
 import { TaxReturnSpreadInstalment } from './taxReturnSpreadInstalment';
 import { TaxReturnTransitionRequest } from './taxReturnTransitionRequest';
@@ -5177,6 +5190,7 @@ import { UnitsRatio } from './unitsRatio';
 import { UnknownProceedsElection } from './unknownProceedsElection';
 import { UnmatchedBreakdown } from './unmatchedBreakdown';
 import { UnmatchedHoldingMethod } from './unmatchedHoldingMethod';
+import { UnresolvedCustodianAccountType } from './unresolvedCustodianAccountType';
 import { UnsettledTransaction } from './unsettledTransaction';
 import { UnsettledTransactionCounterLegRevaluation } from './unsettledTransactionCounterLegRevaluation';
 import { UnsettledTransactionRevaluation } from './unsettledTransactionRevaluation';
@@ -6452,11 +6466,14 @@ let typeMap: {[index: string]: any} = {
     "AllocationSetRequest": AllocationSetRequest,
     "AmendCommitmentEvent": AmendCommitmentEvent,
     "AmendCommitmentEventAllOf": AmendCommitmentEventAllOf,
+    "AmortisationComponents": AmortisationComponents,
     "AmortisationEvent": AmortisationEvent,
     "AmortisationEventAllOf": AmortisationEventAllOf,
     "AmortisationHorizon": AmortisationHorizon,
+    "AmortisationRecognition": AmortisationRecognition,
     "AmortisationRule": AmortisationRule,
     "AmortisationRuleSet": AmortisationRuleSet,
+    "AmortisationTakeOnTrueUp": AmortisationTakeOnTrueUp,
     "Amount": Amount,
     "AnnulQuotesResponse": AnnulQuotesResponse,
     "AnnulSingleStructuredDataResponse": AnnulSingleStructuredDataResponse,
@@ -8076,6 +8093,7 @@ let typeMap: {[index: string]: any} = {
     "RealisedGainLoss": RealisedGainLoss,
     "RealisedGainLossChargeableGains": RealisedGainLossChargeableGains,
     "RealisedGainLossMatchedLot": RealisedGainLossMatchedLot,
+    "RealisedGainLossRecognition": RealisedGainLossRecognition,
     "RecActivitySinceEffectiveAt": RecActivitySinceEffectiveAt,
     "RecActivityWindow": RecActivityWindow,
     "RecAdoptedResultCounts": RecAdoptedResultCounts,
@@ -8162,6 +8180,7 @@ let typeMap: {[index: string]: any} = {
     "RecloseClosedPeriodRequest": RecloseClosedPeriodRequest,
     "RecloseClosedPeriodResponse": RecloseClosedPeriodResponse,
     "ReclosedClosedPeriod": ReclosedClosedPeriod,
+    "RecognisedLotAmortisation": RecognisedLotAmortisation,
     "RecombineStep": RecombineStep,
     "RecommendedSortBy": RecommendedSortBy,
     "ReconcileDateTimeRule": ReconcileDateTimeRule,
@@ -8584,6 +8603,7 @@ let typeMap: {[index: string]: any} = {
     "TaxReturnExcludedRow": TaxReturnExcludedRow,
     "TaxReturnLoanRelationshipRow": TaxReturnLoanRelationshipRow,
     "TaxReturnMemoRow": TaxReturnMemoRow,
+    "TaxReturnPriorPeriodLine": TaxReturnPriorPeriodLine,
     "TaxReturnResponse": TaxReturnResponse,
     "TaxReturnSpreadInstalment": TaxReturnSpreadInstalment,
     "TaxReturnTransitionRequest": TaxReturnTransitionRequest,
@@ -8705,6 +8725,7 @@ let typeMap: {[index: string]: any} = {
     "UnitsRatio": UnitsRatio,
     "UnknownProceedsElection": UnknownProceedsElection,
     "UnmatchedBreakdown": UnmatchedBreakdown,
+    "UnresolvedCustodianAccountType": UnresolvedCustodianAccountType,
     "UnsettledTransaction": UnsettledTransaction,
     "UnsettledTransactionCounterLegRevaluation": UnsettledTransactionCounterLegRevaluation,
     "UnsettledTransactionRevaluation": UnsettledTransactionRevaluation,
