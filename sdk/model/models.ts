@@ -1674,6 +1674,7 @@ export * from './portfolioHolding';
 export * from './portfolioHoldingDataset';
 export * from './portfolioHoldingEntitlementRequest';
 export * from './portfolioHoldingResult';
+export * from './portfolioHoldingWashSale';
 export * from './portfolioId';
 export * from './portfolioIdComplianceParameter';
 export * from './portfolioIdList';
@@ -1825,6 +1826,9 @@ export * from './realisedGainLoss';
 export * from './realisedGainLossChargeableGains';
 export * from './realisedGainLossMatchedLot';
 export * from './realisedGainLossRecognition';
+export * from './realisedGainLossWashSale';
+export * from './realisedGainLossWashSalePart';
+export * from './realisedGainLossWashSaleReplacement';
 export * from './recActivitySinceEffectiveAt';
 export * from './recActivityWindow';
 export * from './recAdoptedResultCounts';
@@ -2616,6 +2620,9 @@ export * from './valuationPointResourceListOfFundJournalEntryLine';
 export * from './valuationPointResourceListOfPnlJournalEntryLine';
 export * from './valuationPointResourceListOfTrialBalance';
 export * from './valuationPointResourceListOfUnsettledTransaction';
+export * from './valuationPointResourceListOfValuationPointSettlementActivity';
+export * from './valuationPointSettlementActivity';
+export * from './valuationPointSettlementActivityQueryParameters';
 export * from './valuationRequest';
 export * from './valuationSchedule';
 export * from './valuationsReconciliationRequest';
@@ -4390,6 +4397,7 @@ import { PortfolioHolding } from './portfolioHolding';
 import { PortfolioHoldingDataset } from './portfolioHoldingDataset';
 import { PortfolioHoldingEntitlementRequest } from './portfolioHoldingEntitlementRequest';
 import { PortfolioHoldingResult } from './portfolioHoldingResult';
+import { PortfolioHoldingWashSale } from './portfolioHoldingWashSale';
 import { PortfolioId } from './portfolioId';
 import { PortfolioIdComplianceParameter } from './portfolioIdComplianceParameter';
 import { PortfolioIdList } from './portfolioIdList';
@@ -4541,6 +4549,9 @@ import { RealisedGainLoss } from './realisedGainLoss';
 import { RealisedGainLossChargeableGains } from './realisedGainLossChargeableGains';
 import { RealisedGainLossMatchedLot } from './realisedGainLossMatchedLot';
 import { RealisedGainLossRecognition } from './realisedGainLossRecognition';
+import { RealisedGainLossWashSale } from './realisedGainLossWashSale';
+import { RealisedGainLossWashSalePart } from './realisedGainLossWashSalePart';
+import { RealisedGainLossWashSaleReplacement } from './realisedGainLossWashSaleReplacement';
 import { RecActivitySinceEffectiveAt } from './recActivitySinceEffectiveAt';
 import { RecActivityWindow } from './recActivityWindow';
 import { RecAdoptedResultCounts } from './recAdoptedResultCounts';
@@ -5332,6 +5343,9 @@ import { ValuationPointResourceListOfFundJournalEntryLine } from './valuationPoi
 import { ValuationPointResourceListOfPnlJournalEntryLine } from './valuationPointResourceListOfPnlJournalEntryLine';
 import { ValuationPointResourceListOfTrialBalance } from './valuationPointResourceListOfTrialBalance';
 import { ValuationPointResourceListOfUnsettledTransaction } from './valuationPointResourceListOfUnsettledTransaction';
+import { ValuationPointResourceListOfValuationPointSettlementActivity } from './valuationPointResourceListOfValuationPointSettlementActivity';
+import { ValuationPointSettlementActivity } from './valuationPointSettlementActivity';
+import { ValuationPointSettlementActivityQueryParameters } from './valuationPointSettlementActivityQueryParameters';
 import { ValuationRequest } from './valuationRequest';
 import { ValuationSchedule } from './valuationSchedule';
 import { ValuationsReconciliationRequest } from './valuationsReconciliationRequest';
@@ -7954,6 +7968,7 @@ let typeMap: {[index: string]: any} = {
     "PortfolioHoldingDataset": PortfolioHoldingDataset,
     "PortfolioHoldingEntitlementRequest": PortfolioHoldingEntitlementRequest,
     "PortfolioHoldingResult": PortfolioHoldingResult,
+    "PortfolioHoldingWashSale": PortfolioHoldingWashSale,
     "PortfolioId": PortfolioId,
     "PortfolioIdComplianceParameter": PortfolioIdComplianceParameter,
     "PortfolioIdList": PortfolioIdList,
@@ -8094,6 +8109,9 @@ let typeMap: {[index: string]: any} = {
     "RealisedGainLossChargeableGains": RealisedGainLossChargeableGains,
     "RealisedGainLossMatchedLot": RealisedGainLossMatchedLot,
     "RealisedGainLossRecognition": RealisedGainLossRecognition,
+    "RealisedGainLossWashSale": RealisedGainLossWashSale,
+    "RealisedGainLossWashSalePart": RealisedGainLossWashSalePart,
+    "RealisedGainLossWashSaleReplacement": RealisedGainLossWashSaleReplacement,
     "RecActivitySinceEffectiveAt": RecActivitySinceEffectiveAt,
     "RecActivityWindow": RecActivityWindow,
     "RecAdoptedResultCounts": RecAdoptedResultCounts,
@@ -8867,6 +8885,9 @@ let typeMap: {[index: string]: any} = {
     "ValuationPointResourceListOfPnlJournalEntryLine": ValuationPointResourceListOfPnlJournalEntryLine,
     "ValuationPointResourceListOfTrialBalance": ValuationPointResourceListOfTrialBalance,
     "ValuationPointResourceListOfUnsettledTransaction": ValuationPointResourceListOfUnsettledTransaction,
+    "ValuationPointResourceListOfValuationPointSettlementActivity": ValuationPointResourceListOfValuationPointSettlementActivity,
+    "ValuationPointSettlementActivity": ValuationPointSettlementActivity,
+    "ValuationPointSettlementActivityQueryParameters": ValuationPointSettlementActivityQueryParameters,
     "ValuationRequest": ValuationRequest,
     "ValuationSchedule": ValuationSchedule,
     "ValuationsReconciliationRequest": ValuationsReconciliationRequest,
