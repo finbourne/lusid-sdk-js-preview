@@ -1618,6 +1618,7 @@ export * from './paymentDetailsApplicableEntity';
 export * from './paymentDetailsReference';
 export * from './paymentDetailsReferenceResponse';
 export * from './paymentDetailsSeriesIdentifiers';
+export * from './paymentDiaryFailureMode';
 export * from './paymentInKindEvent';
 export * from './paymentInKindEventAllOf';
 export * from './paymentInstruction';
@@ -2333,6 +2334,7 @@ export * from './taxFundReconciliationHoldingResponse';
 export * from './taxFundReconciliationProxyRow';
 export * from './taxFundReconciliationResponse';
 export * from './taxLateChangeAcknowledgement';
+export * from './taxLateChangeAcknowledgementRequest';
 export * from './taxLateChangeCorrectionLine';
 export * from './taxLateChangeCorrections';
 export * from './taxLateChangeFigure';
@@ -4343,6 +4345,7 @@ import { PaymentDetailsApplicableEntity } from './paymentDetailsApplicableEntity
 import { PaymentDetailsReference } from './paymentDetailsReference';
 import { PaymentDetailsReferenceResponse } from './paymentDetailsReferenceResponse';
 import { PaymentDetailsSeriesIdentifiers } from './paymentDetailsSeriesIdentifiers';
+import { PaymentDiaryFailureMode } from './paymentDiaryFailureMode';
 import { PaymentInKindEvent } from './paymentInKindEvent';
 import { PaymentInKindEventAllOf } from './paymentInKindEventAllOf';
 import { PaymentInstruction } from './paymentInstruction';
@@ -5058,6 +5061,7 @@ import { TaxFundReconciliationHoldingResponse } from './taxFundReconciliationHol
 import { TaxFundReconciliationProxyRow } from './taxFundReconciliationProxyRow';
 import { TaxFundReconciliationResponse } from './taxFundReconciliationResponse';
 import { TaxLateChangeAcknowledgement } from './taxLateChangeAcknowledgement';
+import { TaxLateChangeAcknowledgementRequest } from './taxLateChangeAcknowledgementRequest';
 import { TaxLateChangeCorrectionLine } from './taxLateChangeCorrectionLine';
 import { TaxLateChangeCorrections } from './taxLateChangeCorrections';
 import { TaxLateChangeFigure } from './taxLateChangeFigure';
@@ -6055,6 +6059,7 @@ let enumsMap: {[index: string]: any} = {
         "PartialDefeasanceEventAllOf.InstrumentEventTypeEnum": PartialDefeasanceEventAllOf.InstrumentEventTypeEnum,
         "PartialRedemptionWithoutReductionOfNominalValueEvent.InstrumentEventTypeEnum": PartialRedemptionWithoutReductionOfNominalValueEvent.InstrumentEventTypeEnum,
         "PartialRedemptionWithoutReductionOfNominalValueEventAllOf.InstrumentEventTypeEnum": PartialRedemptionWithoutReductionOfNominalValueEventAllOf.InstrumentEventTypeEnum,
+        "PaymentDiaryFailureMode": PaymentDiaryFailureMode,
         "PaymentInKindEvent.InstrumentEventTypeEnum": PaymentInKindEvent.InstrumentEventTypeEnum,
         "PaymentInKindEventAllOf.InstrumentEventTypeEnum": PaymentInKindEventAllOf.InstrumentEventTypeEnum,
         "PercentCheckStep.ComplianceStepTypeEnum": PercentCheckStep.ComplianceStepTypeEnum,
@@ -8609,6 +8614,7 @@ let typeMap: {[index: string]: any} = {
     "TaxFundReconciliationProxyRow": TaxFundReconciliationProxyRow,
     "TaxFundReconciliationResponse": TaxFundReconciliationResponse,
     "TaxLateChangeAcknowledgement": TaxLateChangeAcknowledgement,
+    "TaxLateChangeAcknowledgementRequest": TaxLateChangeAcknowledgementRequest,
     "TaxLateChangeCorrectionLine": TaxLateChangeCorrectionLine,
     "TaxLateChangeCorrections": TaxLateChangeCorrections,
     "TaxLateChangeFigure": TaxLateChangeFigure,
