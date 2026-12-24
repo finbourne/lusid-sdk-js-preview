@@ -1253,6 +1253,7 @@ export * from './lineageMember';
 export * from './link';
 export * from './liquidationPaymentEvent';
 export * from './liquidationPaymentEventAllOf';
+export * from './liquidityScheduleRow';
 export * from './listAggregationBlock';
 export * from './listAggregationReconciliation';
 export * from './listAggregationResponse';
@@ -1535,6 +1536,7 @@ export * from './pagedResourceListOfOrderGraphPlacement';
 export * from './pagedResourceListOfOrderInstruction';
 export * from './pagedResourceListOfPackage';
 export * from './pagedResourceListOfParticipation';
+export * from './pagedResourceListOfPartnerAllocationTableSummary';
 export * from './pagedResourceListOfPaymentInstruction';
 export * from './pagedResourceListOfPerson';
 export * from './pagedResourceListOfPlacement';
@@ -1563,6 +1565,7 @@ export * from './pagedResourceListOfStagedModificationsRequestedChangeInterval';
 export * from './pagedResourceListOfStagingRuleSet';
 export * from './pagedResourceListOfTaxChange';
 export * from './pagedResourceListOfTaxCostRecord';
+export * from './pagedResourceListOfTaxpayerScope';
 export * from './pagedResourceListOfTimeline';
 export * from './pagedResourceListOfTransactionTemplate';
 export * from './pagedResourceListOfTransactionTemplateSpecification';
@@ -1594,6 +1597,13 @@ export * from './partnerAllocationPool';
 export * from './partnerAllocationPoolSources';
 export * from './partnerAllocationRunRequest';
 export * from './partnerAllocationRunResult';
+export * from './partnerAllocationTable';
+export * from './partnerAllocationTableBucketOutcome';
+export * from './partnerAllocationTableContentRequest';
+export * from './partnerAllocationTableDryRunResult';
+export * from './partnerAllocationTableRequest';
+export * from './partnerAllocationTableRow';
+export * from './partnerAllocationTableSummary';
 export * from './partnerCapitalAccount';
 export * from './partnerCapitalAccountMemo';
 export * from './partnerCapitalAccountRow';
@@ -1796,6 +1806,7 @@ export * from './queryFundCashStatementParameters';
 export * from './queryInstrumentEventsRequest';
 export * from './queryRelationalDatasetRequest';
 export * from './queryTradeTicketsRequest';
+export * from './queryWithholdingTaxClaimCorrectionsRequest';
 export * from './queryWithholdingTaxClaimsRequest';
 export * from './queryableKey';
 export * from './queryableKeysForMetricsRequest';
@@ -2082,6 +2093,7 @@ export * from './resourceListOfTransfer';
 export * from './resourceListOfValueType';
 export * from './resourceListOfVirtualTransactionOverrideRecord';
 export * from './resourceListOfWithholdingTaxClaim';
+export * from './resourceListOfWithholdingTaxClaimCorrections';
 export * from './resourceListWithPostBodiesOfSettlementActivityToSettlementActivityQuery';
 export * from './resourceListWithWarningsOfFundPartner';
 export * from './resourceListWithWarningsOfPartnerCapitalAccount';
@@ -2140,6 +2152,7 @@ export * from './runComplianceV3Request';
 export * from './runStandardComplianceV3Request';
 export * from './saveAllocationsRequest';
 export * from './scalingMethodology';
+export * from './scenarioCashFlowRule';
 export * from './scenarioDefinition';
 export * from './scenarioDiagnostics';
 export * from './scenarioPreviewAppliedShift';
@@ -2367,6 +2380,8 @@ export * from './taxTakeOnCheckRow';
 export * from './taxTakeOnCheckSummary';
 export * from './taxTakeOnLoadedRecord';
 export * from './taxTakeOnReconciliationResponse';
+export * from './taxpayerScope';
+export * from './taxpayerScopeTaxYearEnd';
 export * from './templateField';
 export * from './tenderEvent';
 export * from './tenderEventAllOf';
@@ -2590,6 +2605,7 @@ export * from './upsertStructuredResultDataRequest';
 export * from './upsertSubscriptionRequest';
 export * from './upsertTaxCostRecordsResponse';
 export * from './upsertTaxTreatmentOverrideRequest';
+export * from './upsertTaxpayerScopeRequest';
 export * from './upsertTransactionPropertiesResponse';
 export * from './upsertTransferAgencyOrderRequest';
 export * from './upsertTransferAgencyTransactionFromOrderRequest';
@@ -2668,6 +2684,7 @@ export * from './volatilitySwapAllOf';
 export * from './warning';
 export * from './warrantsExerciseEvent';
 export * from './warrantsExerciseEventAllOf';
+export * from './washSaleTakeOn';
 export * from './weekendMask';
 export * from './weightedAllocationServiceRunRequest';
 export * from './weightedInstrument';
@@ -2678,9 +2695,11 @@ export * from './wholeLoanFacilityAllOf';
 export * from './whtParameters';
 export * from './withholdingTaxAlternativeMatch';
 export * from './withholdingTaxClaim';
+export * from './withholdingTaxClaimCorrections';
 export * from './withholdingTaxClaimDeadline';
 export * from './withholdingTaxClaimFutureBooking';
 export * from './withholdingTaxClaimInstruction';
+export * from './withholdingTaxClaimInstructionCorrection';
 export * from './withholdingTaxClaimInstructionPart';
 export * from './withholdingTaxClaimPart';
 export * from './withholdingTaxClaimYearEnd';
@@ -3980,6 +3999,7 @@ import { LineageMember } from './lineageMember';
 import { Link } from './link';
 import { LiquidationPaymentEvent } from './liquidationPaymentEvent';
 import { LiquidationPaymentEventAllOf } from './liquidationPaymentEventAllOf';
+import { LiquidityScheduleRow } from './liquidityScheduleRow';
 import { ListAggregationBlock } from './listAggregationBlock';
 import { ListAggregationReconciliation } from './listAggregationReconciliation';
 import { ListAggregationResponse } from './listAggregationResponse';
@@ -4262,6 +4282,7 @@ import { PagedResourceListOfOrderGraphPlacement } from './pagedResourceListOfOrd
 import { PagedResourceListOfOrderInstruction } from './pagedResourceListOfOrderInstruction';
 import { PagedResourceListOfPackage } from './pagedResourceListOfPackage';
 import { PagedResourceListOfParticipation } from './pagedResourceListOfParticipation';
+import { PagedResourceListOfPartnerAllocationTableSummary } from './pagedResourceListOfPartnerAllocationTableSummary';
 import { PagedResourceListOfPaymentInstruction } from './pagedResourceListOfPaymentInstruction';
 import { PagedResourceListOfPerson } from './pagedResourceListOfPerson';
 import { PagedResourceListOfPlacement } from './pagedResourceListOfPlacement';
@@ -4290,6 +4311,7 @@ import { PagedResourceListOfStagedModificationsRequestedChangeInterval } from '.
 import { PagedResourceListOfStagingRuleSet } from './pagedResourceListOfStagingRuleSet';
 import { PagedResourceListOfTaxChange } from './pagedResourceListOfTaxChange';
 import { PagedResourceListOfTaxCostRecord } from './pagedResourceListOfTaxCostRecord';
+import { PagedResourceListOfTaxpayerScope } from './pagedResourceListOfTaxpayerScope';
 import { PagedResourceListOfTimeline } from './pagedResourceListOfTimeline';
 import { PagedResourceListOfTransactionTemplate } from './pagedResourceListOfTransactionTemplate';
 import { PagedResourceListOfTransactionTemplateSpecification } from './pagedResourceListOfTransactionTemplateSpecification';
@@ -4321,6 +4343,13 @@ import { PartnerAllocationPool } from './partnerAllocationPool';
 import { PartnerAllocationPoolSources } from './partnerAllocationPoolSources';
 import { PartnerAllocationRunRequest } from './partnerAllocationRunRequest';
 import { PartnerAllocationRunResult } from './partnerAllocationRunResult';
+import { PartnerAllocationTable } from './partnerAllocationTable';
+import { PartnerAllocationTableBucketOutcome } from './partnerAllocationTableBucketOutcome';
+import { PartnerAllocationTableContentRequest } from './partnerAllocationTableContentRequest';
+import { PartnerAllocationTableDryRunResult } from './partnerAllocationTableDryRunResult';
+import { PartnerAllocationTableRequest } from './partnerAllocationTableRequest';
+import { PartnerAllocationTableRow } from './partnerAllocationTableRow';
+import { PartnerAllocationTableSummary } from './partnerAllocationTableSummary';
 import { PartnerCapitalAccount } from './partnerCapitalAccount';
 import { PartnerCapitalAccountMemo } from './partnerCapitalAccountMemo';
 import { PartnerCapitalAccountRow } from './partnerCapitalAccountRow';
@@ -4523,6 +4552,7 @@ import { QueryFundCashStatementParameters } from './queryFundCashStatementParame
 import { QueryInstrumentEventsRequest } from './queryInstrumentEventsRequest';
 import { QueryRelationalDatasetRequest } from './queryRelationalDatasetRequest';
 import { QueryTradeTicketsRequest } from './queryTradeTicketsRequest';
+import { QueryWithholdingTaxClaimCorrectionsRequest } from './queryWithholdingTaxClaimCorrectionsRequest';
 import { QueryWithholdingTaxClaimsRequest } from './queryWithholdingTaxClaimsRequest';
 import { QueryableKey } from './queryableKey';
 import { QueryableKeysForMetricsRequest } from './queryableKeysForMetricsRequest';
@@ -4809,6 +4839,7 @@ import { ResourceListOfTransfer } from './resourceListOfTransfer';
 import { ResourceListOfValueType } from './resourceListOfValueType';
 import { ResourceListOfVirtualTransactionOverrideRecord } from './resourceListOfVirtualTransactionOverrideRecord';
 import { ResourceListOfWithholdingTaxClaim } from './resourceListOfWithholdingTaxClaim';
+import { ResourceListOfWithholdingTaxClaimCorrections } from './resourceListOfWithholdingTaxClaimCorrections';
 import { ResourceListWithPostBodiesOfSettlementActivityToSettlementActivityQuery } from './resourceListWithPostBodiesOfSettlementActivityToSettlementActivityQuery';
 import { ResourceListWithWarningsOfFundPartner } from './resourceListWithWarningsOfFundPartner';
 import { ResourceListWithWarningsOfPartnerCapitalAccount } from './resourceListWithWarningsOfPartnerCapitalAccount';
@@ -4867,6 +4898,7 @@ import { RunComplianceV3Request } from './runComplianceV3Request';
 import { RunStandardComplianceV3Request } from './runStandardComplianceV3Request';
 import { SaveAllocationsRequest } from './saveAllocationsRequest';
 import { ScalingMethodology } from './scalingMethodology';
+import { ScenarioCashFlowRule } from './scenarioCashFlowRule';
 import { ScenarioDefinition } from './scenarioDefinition';
 import { ScenarioDiagnostics } from './scenarioDiagnostics';
 import { ScenarioPreviewAppliedShift } from './scenarioPreviewAppliedShift';
@@ -5094,6 +5126,8 @@ import { TaxTakeOnCheckRow } from './taxTakeOnCheckRow';
 import { TaxTakeOnCheckSummary } from './taxTakeOnCheckSummary';
 import { TaxTakeOnLoadedRecord } from './taxTakeOnLoadedRecord';
 import { TaxTakeOnReconciliationResponse } from './taxTakeOnReconciliationResponse';
+import { TaxpayerScope } from './taxpayerScope';
+import { TaxpayerScopeTaxYearEnd } from './taxpayerScopeTaxYearEnd';
 import { TemplateField } from './templateField';
 import { TenderEvent } from './tenderEvent';
 import { TenderEventAllOf } from './tenderEventAllOf';
@@ -5317,6 +5351,7 @@ import { UpsertStructuredResultDataRequest } from './upsertStructuredResultDataR
 import { UpsertSubscriptionRequest } from './upsertSubscriptionRequest';
 import { UpsertTaxCostRecordsResponse } from './upsertTaxCostRecordsResponse';
 import { UpsertTaxTreatmentOverrideRequest } from './upsertTaxTreatmentOverrideRequest';
+import { UpsertTaxpayerScopeRequest } from './upsertTaxpayerScopeRequest';
 import { UpsertTransactionPropertiesResponse } from './upsertTransactionPropertiesResponse';
 import { UpsertTransferAgencyOrderRequest } from './upsertTransferAgencyOrderRequest';
 import { UpsertTransferAgencyTransactionFromOrderRequest } from './upsertTransferAgencyTransactionFromOrderRequest';
@@ -5395,6 +5430,7 @@ import { VolatilitySwapAllOf } from './volatilitySwapAllOf';
 import { Warning } from './warning';
 import { WarrantsExerciseEvent } from './warrantsExerciseEvent';
 import { WarrantsExerciseEventAllOf } from './warrantsExerciseEventAllOf';
+import { WashSaleTakeOn } from './washSaleTakeOn';
 import { WeekendMask } from './weekendMask';
 import { WeightedAllocationServiceRunRequest } from './weightedAllocationServiceRunRequest';
 import { WeightedInstrument } from './weightedInstrument';
@@ -5405,9 +5441,11 @@ import { WholeLoanFacilityAllOf } from './wholeLoanFacilityAllOf';
 import { WhtParameters } from './whtParameters';
 import { WithholdingTaxAlternativeMatch } from './withholdingTaxAlternativeMatch';
 import { WithholdingTaxClaim } from './withholdingTaxClaim';
+import { WithholdingTaxClaimCorrections } from './withholdingTaxClaimCorrections';
 import { WithholdingTaxClaimDeadline } from './withholdingTaxClaimDeadline';
 import { WithholdingTaxClaimFutureBooking } from './withholdingTaxClaimFutureBooking';
 import { WithholdingTaxClaimInstruction } from './withholdingTaxClaimInstruction';
+import { WithholdingTaxClaimInstructionCorrection } from './withholdingTaxClaimInstructionCorrection';
 import { WithholdingTaxClaimInstructionPart } from './withholdingTaxClaimInstructionPart';
 import { WithholdingTaxClaimPart } from './withholdingTaxClaimPart';
 import { WithholdingTaxClaimYearEnd } from './withholdingTaxClaimYearEnd';
@@ -7572,6 +7610,7 @@ let typeMap: {[index: string]: any} = {
     "Link": Link,
     "LiquidationPaymentEvent": LiquidationPaymentEvent,
     "LiquidationPaymentEventAllOf": LiquidationPaymentEventAllOf,
+    "LiquidityScheduleRow": LiquidityScheduleRow,
     "ListAggregationBlock": ListAggregationBlock,
     "ListAggregationReconciliation": ListAggregationReconciliation,
     "ListAggregationResponse": ListAggregationResponse,
@@ -7840,6 +7879,7 @@ let typeMap: {[index: string]: any} = {
     "PagedResourceListOfOrderInstruction": PagedResourceListOfOrderInstruction,
     "PagedResourceListOfPackage": PagedResourceListOfPackage,
     "PagedResourceListOfParticipation": PagedResourceListOfParticipation,
+    "PagedResourceListOfPartnerAllocationTableSummary": PagedResourceListOfPartnerAllocationTableSummary,
     "PagedResourceListOfPaymentInstruction": PagedResourceListOfPaymentInstruction,
     "PagedResourceListOfPerson": PagedResourceListOfPerson,
     "PagedResourceListOfPlacement": PagedResourceListOfPlacement,
@@ -7868,6 +7908,7 @@ let typeMap: {[index: string]: any} = {
     "PagedResourceListOfStagingRuleSet": PagedResourceListOfStagingRuleSet,
     "PagedResourceListOfTaxChange": PagedResourceListOfTaxChange,
     "PagedResourceListOfTaxCostRecord": PagedResourceListOfTaxCostRecord,
+    "PagedResourceListOfTaxpayerScope": PagedResourceListOfTaxpayerScope,
     "PagedResourceListOfTimeline": PagedResourceListOfTimeline,
     "PagedResourceListOfTransactionTemplate": PagedResourceListOfTransactionTemplate,
     "PagedResourceListOfTransactionTemplateSpecification": PagedResourceListOfTransactionTemplateSpecification,
@@ -7899,6 +7940,13 @@ let typeMap: {[index: string]: any} = {
     "PartnerAllocationPoolSources": PartnerAllocationPoolSources,
     "PartnerAllocationRunRequest": PartnerAllocationRunRequest,
     "PartnerAllocationRunResult": PartnerAllocationRunResult,
+    "PartnerAllocationTable": PartnerAllocationTable,
+    "PartnerAllocationTableBucketOutcome": PartnerAllocationTableBucketOutcome,
+    "PartnerAllocationTableContentRequest": PartnerAllocationTableContentRequest,
+    "PartnerAllocationTableDryRunResult": PartnerAllocationTableDryRunResult,
+    "PartnerAllocationTableRequest": PartnerAllocationTableRequest,
+    "PartnerAllocationTableRow": PartnerAllocationTableRow,
+    "PartnerAllocationTableSummary": PartnerAllocationTableSummary,
     "PartnerCapitalAccount": PartnerCapitalAccount,
     "PartnerCapitalAccountMemo": PartnerCapitalAccountMemo,
     "PartnerCapitalAccountRow": PartnerCapitalAccountRow,
@@ -8091,6 +8139,7 @@ let typeMap: {[index: string]: any} = {
     "QueryInstrumentEventsRequest": QueryInstrumentEventsRequest,
     "QueryRelationalDatasetRequest": QueryRelationalDatasetRequest,
     "QueryTradeTicketsRequest": QueryTradeTicketsRequest,
+    "QueryWithholdingTaxClaimCorrectionsRequest": QueryWithholdingTaxClaimCorrectionsRequest,
     "QueryWithholdingTaxClaimsRequest": QueryWithholdingTaxClaimsRequest,
     "QueryableKey": QueryableKey,
     "QueryableKeysForMetricsRequest": QueryableKeysForMetricsRequest,
@@ -8370,6 +8419,7 @@ let typeMap: {[index: string]: any} = {
     "ResourceListOfValueType": ResourceListOfValueType,
     "ResourceListOfVirtualTransactionOverrideRecord": ResourceListOfVirtualTransactionOverrideRecord,
     "ResourceListOfWithholdingTaxClaim": ResourceListOfWithholdingTaxClaim,
+    "ResourceListOfWithholdingTaxClaimCorrections": ResourceListOfWithholdingTaxClaimCorrections,
     "ResourceListWithPostBodiesOfSettlementActivityToSettlementActivityQuery": ResourceListWithPostBodiesOfSettlementActivityToSettlementActivityQuery,
     "ResourceListWithWarningsOfFundPartner": ResourceListWithWarningsOfFundPartner,
     "ResourceListWithWarningsOfPartnerCapitalAccount": ResourceListWithWarningsOfPartnerCapitalAccount,
@@ -8425,6 +8475,7 @@ let typeMap: {[index: string]: any} = {
     "RunComplianceV3Request": RunComplianceV3Request,
     "RunStandardComplianceV3Request": RunStandardComplianceV3Request,
     "SaveAllocationsRequest": SaveAllocationsRequest,
+    "ScenarioCashFlowRule": ScenarioCashFlowRule,
     "ScenarioDefinition": ScenarioDefinition,
     "ScenarioDiagnostics": ScenarioDiagnostics,
     "ScenarioPreviewAppliedShift": ScenarioPreviewAppliedShift,
@@ -8647,6 +8698,8 @@ let typeMap: {[index: string]: any} = {
     "TaxTakeOnCheckSummary": TaxTakeOnCheckSummary,
     "TaxTakeOnLoadedRecord": TaxTakeOnLoadedRecord,
     "TaxTakeOnReconciliationResponse": TaxTakeOnReconciliationResponse,
+    "TaxpayerScope": TaxpayerScope,
+    "TaxpayerScopeTaxYearEnd": TaxpayerScopeTaxYearEnd,
     "TemplateField": TemplateField,
     "TenderEvent": TenderEvent,
     "TenderEventAllOf": TenderEventAllOf,
@@ -8863,6 +8916,7 @@ let typeMap: {[index: string]: any} = {
     "UpsertSubscriptionRequest": UpsertSubscriptionRequest,
     "UpsertTaxCostRecordsResponse": UpsertTaxCostRecordsResponse,
     "UpsertTaxTreatmentOverrideRequest": UpsertTaxTreatmentOverrideRequest,
+    "UpsertTaxpayerScopeRequest": UpsertTaxpayerScopeRequest,
     "UpsertTransactionPropertiesResponse": UpsertTransactionPropertiesResponse,
     "UpsertTransferAgencyOrderRequest": UpsertTransferAgencyOrderRequest,
     "UpsertTransferAgencyTransactionFromOrderRequest": UpsertTransferAgencyTransactionFromOrderRequest,
@@ -8938,6 +8992,7 @@ let typeMap: {[index: string]: any} = {
     "Warning": Warning,
     "WarrantsExerciseEvent": WarrantsExerciseEvent,
     "WarrantsExerciseEventAllOf": WarrantsExerciseEventAllOf,
+    "WashSaleTakeOn": WashSaleTakeOn,
     "WeekendMask": WeekendMask,
     "WeightedAllocationServiceRunRequest": WeightedAllocationServiceRunRequest,
     "WeightedInstrument": WeightedInstrument,
@@ -8948,9 +9003,11 @@ let typeMap: {[index: string]: any} = {
     "WhtParameters": WhtParameters,
     "WithholdingTaxAlternativeMatch": WithholdingTaxAlternativeMatch,
     "WithholdingTaxClaim": WithholdingTaxClaim,
+    "WithholdingTaxClaimCorrections": WithholdingTaxClaimCorrections,
     "WithholdingTaxClaimDeadline": WithholdingTaxClaimDeadline,
     "WithholdingTaxClaimFutureBooking": WithholdingTaxClaimFutureBooking,
     "WithholdingTaxClaimInstruction": WithholdingTaxClaimInstruction,
+    "WithholdingTaxClaimInstructionCorrection": WithholdingTaxClaimInstructionCorrection,
     "WithholdingTaxClaimInstructionPart": WithholdingTaxClaimInstructionPart,
     "WithholdingTaxClaimPart": WithholdingTaxClaimPart,
     "WithholdingTaxClaimYearEnd": WithholdingTaxClaimYearEnd,

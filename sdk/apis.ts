@@ -91,6 +91,7 @@ import {StructuredResultDataApi} from './api/structuredResultDataApi';
 import {SubscriptionsApi} from './api/subscriptionsApi';
 import {SystemConfigurationApi} from './api/systemConfigurationApi';
 import {TaxClassificationsApi} from './api/taxClassificationsApi';
+import {TaxpayerScopesApi} from './api/taxpayerScopesApi';
 import {TaxRuleSetsApi} from './api/taxRuleSetsApi';
 import {TimelinesApi} from './api/timelinesApi';
 import {TransactionConfigurationApi} from './api/transactionConfigurationApi';
@@ -197,6 +198,7 @@ export class Api {
     public subscriptions:  SubscriptionsApi
     public systemConfiguration:  SystemConfigurationApi
     public taxClassifications:  TaxClassificationsApi
+    public taxpayerScopes:  TaxpayerScopesApi
     public taxRuleSets:  TaxRuleSetsApi
     public timelines:  TimelinesApi
     public transactionConfiguration:  TransactionConfigurationApi
