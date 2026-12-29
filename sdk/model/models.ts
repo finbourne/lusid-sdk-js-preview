@@ -2152,6 +2152,7 @@ export * from './runComplianceV3Request';
 export * from './runStandardComplianceV3Request';
 export * from './saveAllocationsRequest';
 export * from './scalingMethodology';
+export * from './scenarioCashFlowForecastOverride';
 export * from './scenarioCashFlowRule';
 export * from './scenarioDefinition';
 export * from './scenarioDiagnostics';
@@ -4898,6 +4899,7 @@ import { RunComplianceV3Request } from './runComplianceV3Request';
 import { RunStandardComplianceV3Request } from './runStandardComplianceV3Request';
 import { SaveAllocationsRequest } from './saveAllocationsRequest';
 import { ScalingMethodology } from './scalingMethodology';
+import { ScenarioCashFlowForecastOverride } from './scenarioCashFlowForecastOverride';
 import { ScenarioCashFlowRule } from './scenarioCashFlowRule';
 import { ScenarioDefinition } from './scenarioDefinition';
 import { ScenarioDiagnostics } from './scenarioDiagnostics';
@@ -8475,6 +8477,7 @@ let typeMap: {[index: string]: any} = {
     "RunComplianceV3Request": RunComplianceV3Request,
     "RunStandardComplianceV3Request": RunStandardComplianceV3Request,
     "SaveAllocationsRequest": SaveAllocationsRequest,
+    "ScenarioCashFlowForecastOverride": ScenarioCashFlowForecastOverride,
     "ScenarioCashFlowRule": ScenarioCashFlowRule,
     "ScenarioDefinition": ScenarioDefinition,
     "ScenarioDiagnostics": ScenarioDiagnostics,
