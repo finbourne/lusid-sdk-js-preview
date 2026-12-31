@@ -9,7 +9,7 @@
       "url": "https://www.finbourne.com",
       "email": "info@finbourne.com"
     },
-    "version": "2.0.1853",
+    "version": "2.0.1854",
     "x-logo": {
       "url": "https://www.lusid.com/app/assets/logo_white.png",
       "backgroundColor": "#415464"
@@ -253466,7 +253466,7 @@
           "Transaction Portfolios"
         ],
         "summary": "PatchPortfolioDetails: Patch portfolio details",
-        "description": "Create or update certain details for a particular transaction portfolio.\r\nNote that not all elements of a transaction portfolio definition are\r\nmodifiable once it has been created due to the potential implications for data already stored.\r\nThe behaviour is defined by the JSON Patch specification.\r\n\r\nCurrently supported fields are: BaseCurrency, AccountingMethod, SubHoldingKeys, AmortisationMethod, TransactionTypeScope, CashGainLossCalculationDate, InstrumentEventConfiguration, AmortisationRuleSetId, TaxRuleSetScope, SettlementConfiguration, TransactionExclusionFilter, TaxLotSelectionCostBasis, FractionalUnitsTrueUpConfiguration, HoldingsFungibility, ChargeableGainsRegime, LossDeferralRegime, AmortisationHorizon, WhtParameters, TimeZoneConventions.",
+        "description": "Create or update certain details for a particular transaction portfolio.\r\nNote that not all elements of a transaction portfolio definition are\r\nmodifiable once it has been created due to the potential implications for data already stored.\r\nThe behaviour is defined by the JSON Patch specification.\r\n\r\nCurrently supported fields are: BaseCurrency, AccountingMethod, SubHoldingKeys, AmortisationMethod, TransactionTypeScope, CashGainLossCalculationDate, InstrumentEventConfiguration, AmortisationRuleSetId, TaxRuleSetScope, SettlementConfiguration, TransactionExclusionFilter, TaxLotSelectionCostBasis, FractionalUnitsTrueUpConfiguration, HoldingsFungibility, ChargeableGainsRegime, LossDeferralRegime, AmortisationHorizon, AmortisationRecognitionSchedule, WhtParameters, TimeZoneConventions.",
         "operationId": "PatchPortfolioDetails",
         "parameters": [
           {
@@ -288668,6 +288668,28 @@
         "additionalProperties": false,
         "description": "The amortisation a holding recognised on a recognition date of its NAV type's schedule, one row per tax lot."
       },
+      "AmortisationRecognitionSchedule": {
+        "type": "object",
+        "properties": {
+          "frequency": {
+            "type": "string",
+            "description": "Available values: Continuous, Daily, Weekly, Fortnightly, Monthly, Quarterly, SemiAnnual, Annual, DisposalOnly.",
+            "nullable": true
+          },
+          "referenceDay": {
+            "type": "string",
+            "description": "Available values: Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday.",
+            "nullable": true
+          },
+          "yearEndMonth": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false,
+        "description": "The points at which a portfolio recognises the amortisation its holdings accrue. Between two of them a holding\r\nkeeps the amortised cost of the last one, and what it has accrued since is reported as unrecognised. A disposal\r\nrecognises what the units disposed of had accrued. A schedule applies from the effective date it is set at, and\r\na later change leaves the recognition dates before it as they were."
+      },
       "AmortisationRule": {
         "required": [
           "amortisationMethod",
@@ -311093,6 +311115,9 @@
           "amortisationHorizon": {
             "$ref": "#/components/schemas/AmortisationHorizon"
           },
+          "amortisationRecognitionSchedule": {
+            "$ref": "#/components/schemas/AmortisationRecognitionSchedule"
+          },
           "timeZoneConventions": {
             "$ref": "#/components/schemas/PortfolioTimeZoneConventions"
           }
@@ -311536,6 +311561,9 @@
           },
           "amortisationHorizon": {
             "$ref": "#/components/schemas/AmortisationHorizon"
+          },
+          "amortisationRecognitionSchedule": {
+            "$ref": "#/components/schemas/AmortisationRecognitionSchedule"
           },
           "whtParameters": {
             "$ref": "#/components/schemas/WhtParameters"
@@ -312838,6 +312866,9 @@
           },
           "amortisationHorizon": {
             "$ref": "#/components/schemas/AmortisationHorizon"
+          },
+          "amortisationRecognitionSchedule": {
+            "$ref": "#/components/schemas/AmortisationRecognitionSchedule"
           },
           "whtParameters": {
             "$ref": "#/components/schemas/WhtParameters"
@@ -366349,6 +366380,9 @@
           "amortisationHorizon": {
             "$ref": "#/components/schemas/AmortisationHorizon"
           },
+          "amortisationRecognitionSchedule": {
+            "$ref": "#/components/schemas/AmortisationRecognitionSchedule"
+          },
           "whtParameters": {
             "$ref": "#/components/schemas/WhtParameters"
           },
@@ -366692,6 +366726,9 @@
           },
           "amortisationHorizon": {
             "$ref": "#/components/schemas/AmortisationHorizon"
+          },
+          "amortisationRecognitionSchedule": {
+            "$ref": "#/components/schemas/AmortisationRecognitionSchedule"
           },
           "whtParameters": {
             "$ref": "#/components/schemas/WhtParameters"
@@ -368571,6 +368608,9 @@
           },
           "amortisationHorizon": {
             "$ref": "#/components/schemas/AmortisationHorizon"
+          },
+          "amortisationRecognitionSchedule": {
+            "$ref": "#/components/schemas/AmortisationRecognitionSchedule"
           },
           "whtParameters": {
             "$ref": "#/components/schemas/WhtParameters"
